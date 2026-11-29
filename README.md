@@ -21,6 +21,12 @@ Pada Tahap 2, normalisasi nama bahan memakai pustaka dan leksikon open-source: s
 ### Berkas
 | Berkas | Isi |
 |---|---|
+| **Tahap 1 (pilot)** | |
+| `notebook.ipynb` | Kode scraping pilot, normalisasi awal, pembentukan jaringan, dan statistik pilot |
+| `recipes_raw.json` | Data mentah rendang: url, judul, dan daftar bahan per resep |
+| `recipes_multidaerah.json` | Uji 5 masakan daerah lain (gudeg, rawon, woku, ayam betutu, soto betawi), 10 resep per masakan |
+| `nodes.csv`, `edges.csv` | Jaringan pilot rendang (label mentah) |
+| `output_clean/` | Jaringan pilot setelah normalisasi awal: `nodes_clean.csv`, `edges_clean.csv`, `mapping_bahan.csv`, `ringkasan_normalisasi.csv` |
 | **Tahap 2** | |
 | `tahap2/notebook_tahap2.ipynb` | Notebook final Tahap 2: scraping (Bianka), normalisasi open-source, jaringan, metrik, komunitas, visualisasi, dan datasheet (Rosa) |
 | `tahap2/output_penuh/recipes_penuh.json` | Data mentah scraping penuh: 516 resep dari 45 masakan |
@@ -31,12 +37,6 @@ Pada Tahap 2, normalisasi nama bahan memakai pustaka dan leksikon open-source: s
 | `tahap2/output_final/jaringan_tahap2.gexf` | Jaringan untuk dibuka di Gephi |
 | `tahap2/output_final/*.csv` lainnya | Mapping normalisasi, kandidat sinonim, statistik dasar, uji power-law, sentralitas, komunitas |
 | `tahap2/figures/` | Gambar hasil: tahapan normalisasi, jaringan, distribusi derajat, sentralitas, komunitas × provinsi |
-| **Tahap 1 (pilot)** | |
-| `notebook.ipynb` | Kode scraping pilot, normalisasi awal, pembentukan jaringan, dan statistik pilot |
-| `recipes_raw.json` | Data mentah rendang: url, judul, dan daftar bahan per resep |
-| `recipes_multidaerah.json` | Uji 5 masakan daerah lain (gudeg, rawon, woku, ayam betutu, soto betawi), 10 resep per masakan |
-| `nodes.csv`, `edges.csv` | Jaringan pilot rendang (label mentah) |
-| `output_clean/` | Jaringan pilot setelah normalisasi awal: `nodes_clean.csv`, `edges_clean.csv`, `mapping_bahan.csv`, `ringkasan_normalisasi.csv` |
 
 ### Cara menjalankan
 1. Buka `tahap2/notebook_tahap2.ipynb` di Google Colab (tombol **Open in Colab** di sel pertama), lalu pilih *Runtime → Run all*. Notebook mengambil data dari repositori ini, memasang pustaka yang dibutuhkan, dan mengunduh leksikon open-source ke `tahap2/sumber_eksternal/`.
@@ -64,6 +64,10 @@ Stage 2 (30 Nov 2026) covers 625 recipes (626 minus 1 duplicate) from 51 dishes 
 ### Files
 | File | Contents |
 |---|---|
+| **Stage 1 (pilot)** | |
+| `notebook.ipynb` | Pilot scraping, early normalization, network construction, pilot statistics |
+| `recipes_raw.json`, `recipes_multidaerah.json` | Raw pilot recipes (rendang) and the five-dish test scrape |
+| `nodes.csv`, `edges.csv`, `output_clean/` | Pilot network (raw labels) and pilot network after early normalization |
 | **Stage 2** | |
 | `tahap2/notebook_tahap2.ipynb` | Final Stage 2 notebook: scraping, open-source normalization, network, metrics, communities, visualization, datasheet |
 | `tahap2/output_penuh/recipes_penuh.json` | Raw full scrape: 516 recipes from 45 dishes |
@@ -71,10 +75,6 @@ Stage 2 (30 Nov 2026) covers 625 recipes (626 minus 1 duplicate) from 51 dishes 
 | `tahap2/output_final/datasheet_draft.md` | Draft datasheet (7 sections) |
 | `tahap2/output_final/jaringan_tahap2.gexf` | Network for Gephi |
 | `tahap2/figures/` | Result figures |
-| **Stage 1 (pilot)** | |
-| `notebook.ipynb` | Pilot scraping, early normalization, network construction, pilot statistics |
-| `recipes_raw.json`, `recipes_multidaerah.json` | Raw pilot recipes (rendang) and the five-dish test scrape |
-| `nodes.csv`, `edges.csv`, `output_clean/` | Pilot network (raw labels) and pilot network after early normalization |
 
 ### Usage
 1. Open `tahap2/notebook_tahap2.ipynb` in Google Colab (the **Open in Colab** badge in the first cell) and run all cells. Missing packages are installed and the open-source lexicons are downloaded to `tahap2/sumber_eksternal/`.
