@@ -1,0 +1,9 @@
+Ukuran,Nilai
+alpha (eksponen power-law),2.082
+x_min,16
+simpul di ekor (derajat >= x_min),544
+KS distance D,0.0318
+"power-law vs lognormal: R, p","-2.166, 0.030"
+"power-law vs eksponensial: R, p","5.576, 0.000"
+"power-law vs truncated power-law: R, p","-3.277, 0.000"
+median derajat,20

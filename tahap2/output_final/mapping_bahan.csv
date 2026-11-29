@@ -1,0 +1,2202 @@
+label_mentah,jumlah_resep,langkah1_baku,langkah2_reduksi,langkah3_sinonim,langkah4_entity_resolution,label_bersih
+garam,419,garam,garam,garam,-,garam
+bawang putih,314,bawang putih,bawang putih,bawang putih,-,bawang putih
+bawang merah,291,bawang merah,bawang merah,bawang merah,-,bawang merah
+air,279,air,air,air,-,air
+daun jeruk,179,daun jeruk,daun jeruk,daun jeruk,-,daun jeruk
+daun salam,165,daun salam,daun salam,daun salam,-,daun salam
+jahe,147,jahe,jahe,jahe,-,jahe
+gula pasir,133,gula pasir,gula pasir,gula pasir,-,gula pasir
+kemiri,131,kemiri,kemiri,kemiri,-,kemiri
+serai,108,serai,serai,serai,-,serai
+lengkuas,103,lengkuas,lengkuas,lengkuas,-,lengkuas
+kunyit,101,kunyit,kunyit,kunyit,-,kunyit
+minyak goreng,84,minyak goreng,minyak goreng,minyak goreng,-,minyak goreng
+gula merah,81,gula merah,gula merah,gula merah,-,gula merah
+cabe rawit,79,cabai rawit,cabai rawit,cabai rawit,-,cabai rawit
+jeruk nipis,73,jeruk nipis,jeruk nipis,jeruk nipis,-,jeruk nipis
+kaldu bubuk,72,kaldu bubuk,kaldu bubuk,kaldu bubuk,-,kaldu bubuk
+daun bawang,70,daun bawang,daun bawang,daun bawang,-,daun bawang
+sereh,67,serai,serai,serai,-,serai
+ketumbar,60,ketumbar,ketumbar,ketumbar,-,ketumbar
+cabe merah keriting,59,cabai merah keriting,cabai merah keriting,cabai merah keriting,-,cabai merah keriting
+tomat,56,tomat,tomat,tomat,-,tomat
+telur,54,telur,telur,telur,-,telur
+bumbu halus,53,"(judul bagian, dibuang)",,,,
+gula,52,gula,gula,gula,-,gula
+lada bubuk,51,lada bubuk,lada,lada,-,lada
+kencur,51,kencur,kencur,kencur,-,kencur
+ketumbar bubuk,50,ketumbar bubuk,ketumbar,ketumbar,-,ketumbar
+bawang goreng,48,bawang goreng,bawang,bawang,-,bawang
+kaldu jamur,46,kaldu jamur,kaldu jamur,kaldu jamur,-,kaldu jamur
+daging sapi,43,daging sapi,daging sapi,daging sapi,-,daging sapi
+cabe rawit merah,42,cabai rawit merah,cabai rawit,cabai rawit,-,cabai rawit
+daun pandan,39,daun pandan,daun pandan,daun pandan,-,daun pandan
+terasi,39,terasi,terasi,terasi,-,terasi
+daun kemangi,35,daun kemangi,daun kemangi,daun kemangi,-,daun kemangi
+kacang panjang,35,kacang panjang,kacang panjang,kacang panjang,-,kacang panjang
+kacang tanah,34,kacang tanah,kacang tanah,kacang tanah,-,kacang tanah
+santan,33,santan,santan,santan,-,santan
+tepung tapioka,33,tepung tapioka,tepung tapioka,tepung tapioka,-,tepung tapioka
+kelapa parut,32,kelapa parut,kelapa parut,kelapa parut,-,kelapa parut
+merica,32,merica,merica,lada,-,lada
+santan kental,31,santan kental,santan,santan,-,santan
+merica bubuk,31,merica bubuk,merica,lada,-,lada
+kemangi,30,kemangi,kemangi,kemangi,-,kemangi
+cabe merah,29,cabai merah,cabai merah,cabai merah,-,cabai merah
+cabai rawit,28,cabai rawit,cabai rawit,cabai rawit,-,cabai rawit
+kecap manis,28,kecap manis,kecap manis,kecap manis,-,kecap manis
+santan instan,27,santan instan,santan instan,santan instan,-,santan instan
+pala,27,pala,pala,pala,-,pala
+ayam,26,ayam,ayam,ayam,-,ayam
+gula pasir rose brand,26,gula pasir rose brand,gula pasir,gula pasir,-,gula pasir
+daun kunyit,26,daun kunyit,daun kunyit,daun kunyit,-,daun kunyit
+kayu manis,26,kayu manis,kayu manis,kayu manis,-,kayu manis
+minyak goreng rose brand,26,minyak goreng rose brand,minyak goreng,minyak goreng,-,minyak goreng
+kangkung,26,kangkung,kangkung,kangkung,-,kangkung
+cengkeh,25,cengkih,cengkih,cengkih,-,cengkih
+penyedap rasa,25,penyedap rasa,penyedap rasa,penyedap rasa,-,penyedap rasa
+tepung beras,25,tepung beras,tepung beras,tepung beras,-,tepung beras
+cabai merah keriting,24,cabai merah keriting,cabai merah keriting,cabai merah keriting,-,cabai merah keriting
+kunyit bubuk,24,kunyit bubuk,kunyit,kunyit,-,kunyit
+kapulaga,24,kapulaga,kapulaga,kapulaga,-,kapulaga
+bawang merah goreng,23,bawang merah goreng,bawang merah,bawang merah,-,bawang merah
+cabe merah besar,23,cabai merah besar,cabai merah,cabai merah,-,cabai merah
+kemiri sangrai,23,kemiri sangrai,kemiri,kemiri,-,kemiri
+beras,23,beras,beras,beras,-,beras
+tepung terigu,22,tepung terigu,tepung terigu,tepung terigu,-,tepung terigu
+margarin,22,margarin,margarin,margarin,-,margarin
+jinten,22,jinten,jinten,jinten,-,jinten
+terasi bakar,22,terasi bakar,terasi,terasi,-,terasi
+minyak,21,minyak,minyak,minyak,-,minyak
+minyak untuk menumis,20,minyak menumis,minyak,minyak,-,minyak
+pelengkap,20,"(judul bagian, dibuang)",,,,
+sambal,20,sambal,sambal,sambal,-,sambal
+asam jawa,19,asam jawa,asam jawa,asam jawa,-,asam jawa
+bunga lawang,18,bunga lawang,bunga lawang,bunga lawang,-,bunga lawang
+air asam jawa,18,air asam jawa,air asam jawa,air asam jawa,-,air asam jawa
+lada,18,lada,lada,lada,-,lada
+penyedap,18,penyedap,penyedap,penyedap,-,penyedap
+seledri,18,seledri,seledri,seledri,-,seledri
+lengkuas geprek,17,lengkuas geprek,lengkuas,lengkuas,-,lengkuas
+timun,17,mentimun,mentimun,mentimun,-,mentimun
+santan rose brand,16,santan rose brand,santan,santan,-,santan
+telur rebus,16,telur rebus,telur,telur,-,telur
+cabai merah,16,cabai merah,cabai merah,cabai merah,-,cabai merah
+cabai rawit merah,16,cabai rawit merah,cabai rawit,cabai rawit,-,cabai rawit
+jagung manis,16,jagung manis,jagung manis,jagung manis,-,jagung manis
+telur ayam,15,telur ayam,telur ayam,telur ayam,-,telur ayam
+kacang tanah goreng,15,kacang tanah goreng,kacang tanah,kacang tanah,-,kacang tanah
+cabe keriting,14,cabai keriting,cabai keriting,cabai keriting,-,cabai keriting
+cabe rawit hijau,14,cabai rawit hijau,cabai rawit,cabai rawit,-,cabai rawit
+micin,14,micin,micin,micin,-,micin
+jeruk limau,14,jeruk limau,jeruk limau,jeruk limau,-,jeruk limau
+es batu,14,es batu,es batu,es batu,-,es batu
+tepung beras rose brand,14,tepung beras rose brand,tepung beras,tepung beras,-,tepung beras
+bayam,14,bayam,bayam,bayam,-,bayam
+serai geprek,13,serai geprek,serai,serai,-,serai
+daun pisang,13,daun pisang,daun pisang,daun pisang,-,daun pisang
+kol,13,kol,kol,kol,-,kol
+ikan patin,13,ikan patin,ikan patin,ikan patin,-,ikan patin
+air hangat,13,air hangat,air,air,-,air
+tauge,12,taoge,taoge,taoge,-,taoge
+tempe,12,tempe,tempe,tempe,-,tempe
+santan encer,11,santan encer,santan,santan,-,santan
+tomat merah,11,tomat merah,tomat,tomat,-,tomat
+bumbu cemplung,11,"(judul bagian, dibuang)",,,,
+tepung tapioka rose brand,11,tepung tapioka rose brand,tepung tapioka,tepung tapioka,-,tepung tapioka
+lontong,11,lontong,lontong,lontong,-,lontong
+labu kuning,11,labu kuning,labu kuning,labu kuning,-,labu kuning
+jagung,11,jagung,jagung,jagung,-,jagung
+tepung ketan rose brand,11,tepung ketan rose brand,tepung ketan,tepung ketan,-,tepung ketan
+bumbu rendang instan,10,bumbu rendang instan,bumbu,bumbu,-,bumbu
+minyak goreng untuk menumis,10,minyak goreng menumis,minyak goreng,minyak goreng,-,minyak goreng
+minyak sayur,10,minyak sayur,minyak sayur,minyak sayur,-,minyak sayur
+tepung ketan,10,tepung ketan,tepung ketan,tepung ketan,-,tepung ketan
+kentang,9,kentang,kentang,kentang,-,kentang
+wortel,9,wortel,wortel,wortel,-,wortel
+pala bubuk,9,pala bubuk,pala,pala,-,pala
+minyak kelapa,9,minyak kelapa,minyak kelapa,minyak kelapa,-,minyak kelapa
+bahan sambal,9,"(judul bagian, dibuang)",,,,
+tempoyak,9,tempoyak,tempoyak,tempoyak,-,tempoyak
+air matang,9,air matang,air matang,air matang,-,air matang
+bawang putih goreng,9,bawang putih goreng,bawang putih,bawang putih,-,bawang putih
+kacang tanah sangrai,9,kacang tanah sangrai,kacang tanah,kacang tanah,-,kacang tanah
+daun jeruk purut,8,daun jeruk purut,daun jeruk purut,daun jeruk purut,-,daun jeruk purut
+sereh geprek,8,serai geprek,serai,serai,-,serai
+bawang bombay,8,bawang bombay,bawang bombay,bawang bombay,-,bawang bombay
+tahu putih,8,tahu putih,tahu,tahu,-,tahu
+garam halus,8,garam halus,garam halus,garam halus,-,garam halus
+baput,8,baput,baput,baput,-,baput
+kacang goreng,8,kacang goreng,kacang goreng,kacang goreng,-,kacang goreng
+minyak untuk menggoreng,8,minyak menggoreng,minyak,minyak,-,minyak
+bumbu,8,"(judul bagian, dibuang)",,,,
+andaliman,8,andaliman,andaliman,andaliman,-,andaliman
+ikan mas,8,ikan mas,ikan mas,ikan mas,-,ikan mas
+terasi abc,8,terasi abc,terasi abc,terasi abc,-,terasi abc
+putih telur,8,putih telur,putih telur,putih telur,-,putih telur
+minyak wijen,8,minyak wijen,minyak wijen,minyak wijen,-,minyak wijen
+nasi,8,nasi,nasi,nasi,-,nasi
+air panas,8,air panas,air,air,-,air
+ikan kembung,8,ikan kembung,ikan kembung,ikan kembung,-,ikan kembung
+tepung maizena,8,tepung maizena,tepung maizena,tepung maizena,-,tepung maizena
+tape singkong,8,tapai singkong,tapai singkong,tapai singkong,-,tapai singkong
+kental manis cap enaak,8,kental manis cap enaak,kental manis cap enaak,kental manis cap enaak,-,kental manis cap enaak
+air bersih,7,air bersih,air bersih,air bersih,-,air bersih
+sajiku rendang,7,sajiku rendang,sajiku rendang,sajiku rendang,-,sajiku rendang
+laos,7,laos,laos,lengkuas,-,lengkuas
+cabai merah besar,7,cabai merah besar,cabai merah,cabai merah,-,cabai merah
+santan cair,7,santan cair,santan,santan,-,santan
+kaldu sapi bubuk,7,kaldu sapi bubuk,kaldu sapi,kaldu sapi,-,kaldu sapi
+bahan lainnya,7,"(judul bagian, dibuang)",,,,
+bamer,7,bamer,bamer,bamer,-,bamer
+cabai rawit hijau,7,cabai rawit hijau,cabai rawit,cabai rawit,-,cabai rawit
+jintan,7,jintan,jintan,jintan,-,jintan
+nangka muda,7,nangka muda,nangka,nangka,-,nangka
+tempe goreng,7,tempe goreng,tempe,tempe,-,tempe
+air untuk merebus,7,air merebus,air,air,-,air
+belimbing wuluh,7,belimbing wuluh,belimbing wuluh,belimbing wuluh,-,belimbing wuluh
+kaldu ayam bubuk,7,kaldu ayam bubuk,kaldu ayam,kaldu ayam,-,kaldu ayam
+bawang putih bubuk,7,bawang putih bubuk,bawang putih,bawang putih,-,bawang putih
+cabe rawit utuh,7,cabai rawit utuh,cabai rawit,cabai rawit,-,cabai rawit
+micin asatu,7,micin asatu,micin,micin,-,micin
+gula halus,7,gula halus,gula halus,gula halus,-,gula halus
+kepiting soka,7,kepiting soka,kepiting soka,kepiting soka,-,kepiting soka
+saus tiram,7,saus tiram,saus tiram,saus tiram,-,saus tiram
+pewarna merah,7,pewarna merah,pewarna,pewarna,-,pewarna
+pasta pandan,7,pasta pandan,pasta pandan,pasta pandan,-,pasta pandan
+gula halus rose brand,7,gula halus rose brand,gula halus,gula halus,-,gula halus
+bumbu rendang,6,bumbu rendang,bumbu,bumbu,-,bumbu
+air es,6,air es,air es,air es,-,air es
+kecap asin,6,kecap asin,kecap asin,kecap asin,-,kecap asin
+santan kara,6,santan kara,santan kara,santan kara,-,santan kara
+kelapa,6,kelapa,kelapa,kelapa,-,kelapa
+gula merah sisir,6,gula merah sisir,gula merah,gula merah,-,gula merah
+beras putih,6,beras putih,beras putih,beras putih,-,beras putih
+kaldu ayam,6,kaldu ayam,kaldu ayam,kaldu ayam,-,kaldu ayam
+bahan utama,6,"(judul bagian, dibuang)",,,,
+ayam kampung,6,ayam kampung,ayam kampung,ayam kampung,-,ayam kampung
+susu cair,6,susu cair,susu,susu,-,susu
+emping,6,emping,emping,emping,-,emping
+gula aren,6,gula aren,gula aren,gula aren,-,gula aren
+daging ayam,6,daging ayam,daging ayam,daging ayam,-,daging ayam
+air mendidih,6,air mendidih,air,air,-,air
+mentimun,6,mentimun,mentimun,mentimun,-,mentimun
+daun seledri,6,daun seledri,daun seledri,daun seledri,-,daun seledri
+adas manis,6,adas manis,adas manis,adas manis,-,adas manis
+bawang merah iris,6,bawang merah iris,bawang merah,bawang merah,-,bawang merah
+air dingin,6,air dingin,air,air,-,air
+tepung tapioka cap pak tani gunung,6,tepung tapioka cap pak tani gunung,tepung tapioka cap pak tani gunung,tepung tapioka cap pak tani gunung,-,tepung tapioka cap pak tani gunung
+garam dan penyedap rasa,6,garam; penyedap rasa,garam; penyedap rasa,garam; penyedap rasa,-; -,garam; penyedap rasa
+ikan teri,6,ikan teri,ikan teri,ikan teri,-,ikan teri
+tepung sagu,6,tepung sagu,tepung sagu,tepung sagu,-,tepung sagu
+saus tomat,6,saus tomat,saus tomat,saus tomat,-,saus tomat
+vanili,6,vanili,vanili,vanili,-,vanili
+maizena,6,maizena,maizena,maizena,-,maizena
+tahu goreng,6,tahu goreng,tahu,tahu,-,tahu
+bahan pelengkap,6,"(judul bagian, dibuang)",,,,
+sagu,6,sagu,sagu,sagu,-,sagu
+wijen,6,wijen,wijen,wijen,-,wijen
+susu bubuk,5,susu bubuk,susu bubuk,susu bubuk,-,susu bubuk
+daging,5,daging,daging,daging,-,daging
+micin asatu rose brand,5,micin asatu rose brand,micin,micin,-,micin
+b putih,5,b putih,b,b,-,
+spaghetti,5,spaghetti,spaghetti,spaghetti,-,spaghetti
+bawang putih cincang,5,bawang putih cincang,bawang putih,bawang putih,-,bawang putih
+ayam fillet,5,ayam fillet,ayam,ayam,-,ayam
+saos tiram,5,saus tiram,saus tiram,saus tiram,-,saus tiram
+terasi matang,5,terasi matang,terasi,terasi,-,terasi
+susu evaporasi,5,susu evaporasi,susu evaporasi,susu evaporasi,-,susu evaporasi
+cabai keriting,5,cabai keriting,cabai keriting,cabai keriting,-,cabai keriting
+gula jawa,5,gula jawa,gula jawa,gula jawa,-,gula jawa
+tahu,5,tahu,tahu,tahu,-,tahu
+sambal terasi,5,sambal terasi,sambal terasi,sambal terasi,-,sambal terasi
+telur asin,5,telur asin,telur asin,telur asin,-,telur asin
+taoge,5,taoge,taoge,taoge,-,taoge
+cabai keriting merah,5,cabai keriting merah,cabai keriting,cabai keriting,-,cabai keriting
+jari kunyit,5,jari kunyit,jari kunyit,jari kunyit,-,jari kunyit
+jawa,5,jawa,jawa,jawa,-,jawa
+tiga sapi susu evaporasi,5,tiga sapi susu evaporasi,tiga sapi susu evaporasi,tiga sapi susu evaporasi,-,tiga sapi susu evaporasi
+garam dan penyedap,5,garam; penyedap,garam; penyedap,garam; penyedap,-; -,garam; penyedap
+nasi putih,5,nasi putih,nasi putih,nasi putih,-,nasi putih
+kecap,5,kecap,kecap,kecap,-,kecap
+kacang hijau kupas,5,kacang hijau kupas,kacang hijau,kacang hijau,-,kacang hijau
+coklat bubuk,5,cokelat bubuk,cokelat bubuk,cokelat bubuk,-,cokelat bubuk
+ubi ungu,5,ubi ungu,ubi,ubi,-,ubi
+cingur sapi,5,cingur sapi,cingur sapi,cingur sapi,-,cingur sapi
+kas kas,5,kas kas,kas kas,kas kas,-,kas kas
+perkedel kentang,5,perkedel kentang,perkedel kentang,perkedel kentang,-,perkedel kentang
+ketupat,5,ketupat,ketupat,ketupat,-,ketupat
+santan bubuk,5,santan bubuk,santan bubuk,santan bubuk,-,santan bubuk
+pewarna hijau,5,pewarna hijau,pewarna,pewarna,-,pewarna
+tepung maizena rose brand,5,tepung maizena rose brand,tepung maizena,tepung maizena,-,tepung maizena
+tepung ketan putih rose brand,5,tepung ketan putih rose brand,tepung ketan,tepung ketan,-,tepung ketan
+sagu mutiara,5,sagu mutiara,sagu mutiara,sagu mutiara,-,sagu mutiara
+ragi instan,4,ragi instan,ragi instan,ragi instan,-,ragi instan
+dada ayam,4,dada ayam,dada ayam,dada ayam,-,dada ayam
+salam,4,salam,salam,salam,-,salam
+b merah,4,b merah,b,b,-,
+nanas,4,nanas,nanas,nanas,-,nanas
+seasoning,4,"(judul bagian, dibuang)",,,,
+bawang bombai,4,bawang bombai,bawang bombai,bawang bombai,-,bawang bombai
+bumbu instan rendang,4,bumbu instan rendang,bumbu,bumbu,-,bumbu
+santan instant,4,santan instant,santan,santan,-,santan
+baking powder,4,baking powder,baking powder,baking powder,-,baking powder
+cabe merah giling,4,cabai merah giling,cabai merah,cabai merah,-,cabai merah
+paha ayam,4,paha ayam,paha ayam,paha ayam,-,paha ayam
+cabe keriting merah,4,cabai keriting merah,cabai keriting,cabai keriting,-,cabai keriting
+pete,4,petai,petai,petai,-,petai
+putih,4,"(judul bagian, dibuang)",,,,
+bumbu aromatik,4,"(judul bagian, dibuang)",,,,
+rawit,4,rawit,rawit,rawit,-,rawit
+kunyit bakar,4,kunyit bakar,kunyit,kunyit,-,kunyit
+emping goreng,4,emping goreng,emping,emping,-,emping
+lada putih,4,lada putih,lada putih,lada putih,-,lada putih
+soda kue,4,soda kue,soda kue,soda kue,-,soda kue
+mie kuning,4,mi kuning,mi,mi,-,mi
+bubuk kari,4,bubuk kari,bubuk kari,bubuk kari,-,bubuk kari
+pakcoy,4,pakcoy,pakcoy,pakcoy,-,pakcoy
+udang,4,udang,udang,udang,-,udang
+kaldu,4,kaldu,kaldu,kaldu,-,kaldu
+bawang batak,4,bawang batak,bawang batak,bawang batak,-,bawang batak
+asam kandis,4,asam kandis,asam kandis,asam kandis,-,asam kandis
+bawang merah besar,4,bawang merah besar,bawang merah,bawang merah,-,bawang merah
+cabai rawit utuh,4,cabai rawit utuh,cabai rawit,cabai rawit,-,cabai rawit
+ketumbar sangrai,4,ketumbar sangrai,ketumbar,ketumbar,-,ketumbar
+garam dan kaldu jamur,4,garam; kaldu jamur,garam; kaldu jamur,garam; kaldu jamur,-; -,garam; kaldu jamur
+saos sambal,4,saus sambal,saus sambal,saus sambal,-,saus sambal
+ikan bandeng,4,ikan bandeng,ikan bandeng,ikan bandeng,-,ikan bandeng
+air jeruk nipis,4,air jeruk nipis,air jeruk nipis,air jeruk nipis,-,air jeruk nipis
+teri,4,teri,teri,teri,-,teri
+tapioka,4,tapioka,tapioka,tapioka,-,tapioka
+kelapa parut sangrai,4,kelapa parut sangrai,kelapa parut,kelapa parut,-,kelapa parut
+minyak goreng panas,4,minyak goreng panas,minyak goreng,minyak goreng,-,minyak goreng
+jari jahe,4,jari jahe,jari jahe,jari jahe,-,jari jahe
+serundeng kelapa,4,serundeng kelapa,serundeng kelapa,serundeng kelapa,-,serundeng kelapa
+kaldu jamur bubuk,4,kaldu jamur bubuk,kaldu jamur,kaldu jamur,-,kaldu jamur
+leunca,4,leunca,leunca,leunca,-,leunca
+bumbu kacang,4,bumbu kacang,bumbu,bumbu,-,bumbu
+tepung terigu protein sedang,4,tepung terigu protein sedang,tepung terigu protein sedang,tepung terigu protein sedang,-,tepung terigu protein sedang
+kuning telur,4,kuning telur,kuning telur,kuning telur,-,kuning telur
+petis,4,petis,petis,petis,-,petis
+himsalt,4,himsalt,himsalt,himsalt,-,himsalt
+sei sapi,4,sei sapi,sei sapi,sei sapi,-,sei sapi
+ikan kakap,4,ikan kakap,ikan kakap,ikan kakap,-,ikan kakap
+ikan asin,4,ikan asin,ikan asin,ikan asin,-,ikan asin
+umbut rotan,4,umbut rotan,umbut rotan,umbut rotan,-,umbut rotan
+telur bebek rebus,4,telur bebek rebus,telur,telur,-,telur
+sambal rawit,4,sambal rawit,sambal,sambal,-,sambal
+perasan jeruk nipis,4,perasan jeruk nipis,perasan jeruk nipis,perasan jeruk nipis,-,perasan jeruk nipis
+singkong rebus,4,singkong rebus,singkong,singkong,-,singkong
+air suhu ruang,4,air suhu ruang,air suhu ruang,air suhu ruang,-,air suhu ruang
+jantung pisang,4,jantung pisang,jantung pisang,jantung pisang,-,jantung pisang
+pewarna makanan,4,pewarna makanan,pewarna makanan,pewarna makanan,-,pewarna makanan
+skm,4,skm,skm,skm,-,skm
+sirup cocopandan,4,sirop cocopandan,sirop cocopandan,sirop cocopandan,-,sirop cocopandan
+air untuk merebus ronde,4,air merebus ronde,air merebus ronde,air merebus ronde,-,air merebus ronde
+bebek,4,bebek,bebek,bebek,-,bebek
+daging rendang,3,daging rendang,daging,daging,-,daging
+santan instan rose brand,3,santan instan rose brand,santan instan,santan instan,-,santan instan
+sereh digeprek,3,serai digeprek,serai,serai,-,serai
+sajiku bumbu rendang,3,sajiku bumbu rendang,bumbu,bumbu,-,bumbu
+cabe giling,3,cabai giling,cabai,cabai,-,cabai
+cengkih,3,cengkih,cengkih,cengkih,-,cengkih
+kaldu sapi,3,kaldu sapi,kaldu sapi,kaldu sapi,-,kaldu sapi
+kentang ukuran besar,3,kentang ukuran besar,kentang ukuran besar,kentang ukuran besar,-,kentang ukuran besar
+garam secukupnya,3,garam secukupnya,garam,garam,-,garam
+daging sapi tanpa lemak,3,daging sapi lemak,daging sapi lemak,daging sapi lemak,-,daging sapi lemak
+beras ketan putih,3,beras ketan putih,beras ketan,beras ketan,-,beras ketan
+aromatik,3,"(judul bagian, dibuang)",,,,
+lawang,3,lawang,lawang,lawang,-,lawang
+minyak goreng rose brand untuk menumis,3,minyak goreng rose brand menumis,minyak goreng,minyak goreng,-,minyak goreng
+minyak panas,3,minyak panas,minyak,minyak,-,minyak
+iga sapi,3,iga sapi,iga sapi,iga sapi,-,iga sapi
+jintan bubuk,3,jintan bubuk,jintan,jintan,-,jintan
+memarkan serai,3,memarkan serai,serai,serai,-,serai
+serai memarkan,3,serai memarkan,serai,serai,-,serai
+gula putih,3,gula putih,gula,gula,-,gula
+penyedap rasa sapi,3,penyedap rasa sapi,penyedap rasa sapi,penyedap rasa sapi,-,penyedap rasa sapi
+cabe,3,cabai,cabai,cabai,-,cabai
+bawang daun,3,bawang daun,bawang daun,bawang daun,-,bawang daun
+kluwek,3,kluwek,kluwek,kluwek,-,kluwek
+jahe geprek,3,jahe geprek,jahe,jahe,-,jahe
+ebi,3,ebi,ebi,ebi,-,ebi
+toge,3,taoge,taoge,taoge,-,taoge
+kecap ikan,3,kecap ikan,kecap ikan,kecap ikan,-,kecap ikan
+saus sambal,3,saus sambal,saus sambal,saus sambal,-,saus sambal
+asam gelugur,3,asam gelugur,asam gelugur,asam gelugur,-,asam gelugur
+kecombrang,3,kecombrang,kecombrang,kecombrang,-,kecombrang
+bunga kecombrang,3,bunga kecombrang,bunga kecombrang,bunga kecombrang,-,bunga kecombrang
+jeruk nipis ambil airnya,3,jeruk nipis ambil airnya,jeruk nipis ambil airnya,jeruk nipis ambil airnya,-,jeruk nipis ambil airnya
+santan kekentalan sedang,3,santan kekentalan sedang,santan kekentalan sedang,santan kekentalan sedang,-,santan kekentalan sedang
+santan kental instan,3,santan kental instan,santan,santan,-,santan
+daun kari,3,daun kari,daun kari,daun kari,-,daun kari
+daging ikan tenggiri giling,3,daging ikan tenggiri giling,daging ikan tenggiri giling,daging ikan tenggiri giling,-,daging ikan tenggiri giling
+ikan tenggiri giling,3,ikan tenggiri giling,ikan tenggiri giling,ikan tenggiri giling,-,ikan tenggiri giling
+sagu tani,3,sagu tani,sagu tani,sagu tani,-,sagu tani
+bahan isian,3,"(judul bagian, dibuang)",,,,
+ikan,3,ikan,ikan,ikan,-,ikan
+lengkuas digeprek,3,lengkuas digeprek,lengkuas,lengkuas,-,lengkuas
+terong,3,terung,terung,terung,-,terung
+ikan nila,3,ikan nila,ikan nila,ikan nila,-,ikan nila
+bandeng,3,bandeng,bandeng,bandeng,-,bandeng
+beras ketan,3,beras ketan,beras ketan,beras ketan,-,beras ketan
+terong bulat,3,terung bulat,terung,terung,-,terung
+kecambah,3,kecambah,kecambah,kecambah,-,kecambah
+kerupuk,3,kerupuk,kerupuk,kerupuk,-,kerupuk
+vanili bubuk,3,vanili bubuk,vanili,vanili,-,vanili
+sp,3,"(judul bagian, dibuang)",,,,
+krupuk,3,krupuk,krupuk,krupuk,-,krupuk
+petis udang,3,petis udang,petis udang,petis udang,-,petis udang
+kangkung rebus,3,kangkung rebus,kangkung,kangkung,-,kangkung
+air asam,3,air asam,air asam,air asam,-,air asam
+bahan,3,"(judul bagian, dibuang)",,,,
+rawit merah,3,rawit merah,rawit,rawit,-,rawit
+bawang bombay iris tipis,3,bawang bombay iris tipis,bawang bombay,bawang bombay,-,bawang bombay
+royco,3,royco,royco,royco,-,royco
+ceker ayam,3,ceker ayam,ceker ayam,ceker ayam,-,ceker ayam
+terong asam,3,terung asam,terung asam,terung asam,-,terung asam
+geganti,3,geganti,geganti,geganti,-,geganti
+soun,3,soun,soun,soun,-,soun
+kunyit tua,3,kunyit tua,kunyit,kunyit,-,kunyit
+beras pulen,3,beras pulen,beras pulen,beras pulen,-,beras pulen
+air mineral,3,air mineral,air mineral,air mineral,-,air mineral
+susu bubuk full cream,3,susu bubuk full cream,susu bubuk full cream,susu bubuk full cream,-,susu bubuk full cream
+daun bayam,3,daun bayam,daun bayam,daun bayam,-,daun bayam
+singkong,3,singkong,singkong,singkong,-,singkong
+msg,3,msg,msg,msg,-,msg
+sckpnya garam,3,sckpnya garam,garam,garam,-,garam
+sckpnya penyedap rasa,3,sckpnya penyedap rasa,penyedap rasa,penyedap rasa,-,penyedap rasa
+bawang merah iris tipis,3,bawang merah iris tipis,bawang merah,bawang merah,-,bawang merah
+tepung ketan putih,3,tepung ketan putih,tepung ketan,tepung ketan,-,tepung ketan
+susu uht,3,susu uht,susu uht,susu uht,-,susu uht
+indomilk kental manis creamy matcha,3,indomilk kental manis creamy matcha,indomilk kental manis creamy matcha,indomilk kental manis creamy matcha,-,indomilk kental manis creamy matcha
+roti tawar,3,roti tawar,roti tawar,roti tawar,-,roti tawar
+saos tomat,3,saus tomat,saus tomat,saus tomat,-,saus tomat
+daging sapi potong,2,daging sapi potong,daging sapi potong,daging sapi potong,awalan token kanonik,daging sapi
+tepung panir,2,tepung panir,tepung panir,tepung panir,awalan token kanonik,tepung
+tepung terigu pro sedang,2,tepung terigu pro sedang,tepung terigu pro sedang,tepung terigu pro sedang,rapidfuzz ratio 92,tepung terigu protein sedang
+fillet dada ayam,2,fillet dada ayam,dada ayam,dada ayam,-,dada ayam
+kayumanis,2,kayumanis,kayumanis,kayumanis,rapidfuzz ratio 95,kayu manis
+daging sapi has dalam,2,daging sapi has,daging sapi has,daging sapi has,awalan token kanonik,daging sapi
+santan instan kecil,2,santan instan kecil,santan instan,santan instan,-,santan instan
+bumbu rempah,2,bumbu rempah,bumbu rempah,bumbu rempah,awalan token kanonik,bumbu
+bumbu rendang sajiku,2,bumbu rendang sajiku,bumbu rendang sajiku,bumbu rendang sajiku,awalan token kanonik,bumbu
+telur puyuh,2,telur puyuh,telur puyuh,telur puyuh,awalan token kanonik,telur
+tambahan,2,"(judul bagian, dibuang)",,,,
+daging sapi sengkel,2,daging sapi sengkel,daging sapi sengkel,daging sapi sengkel,awalan token kanonik,daging sapi
+daun sereh,2,daun serai,daun serai,daun serai,-,daun serai
+besar serai,2,besar serai,serai,serai,-,serai
+minyak goreng rose brand untuk menumis bumbu,2,minyak goreng rose brand menumis bumbu,minyak goreng,minyak goreng,-,minyak goreng
+cabe rawit setan,2,cabai rawit setan,cabai rawit setan,cabai rawit setan,-,cabai rawit setan
+sere,2,serai,serai,serai,-,serai
+royco rasa ayam,2,royco rasa ayam,royco rasa ayam,royco rasa ayam,awalan token kanonik,royco
+kelapa gongseng,2,kelapa gongseng,kelapa gongseng,kelapa gongseng,awalan token kanonik,kelapa
+cumi,2,cumi,cumi,cumi,-,cumi
+bumbu dasar putih,2,bumbu dasar putih,bumbu dasar putih,bumbu dasar putih,awalan token kanonik,bumbu dasar
+sereh bagian putih,2,serai bagian putih,serai bagian putih,serai bagian putih,awalan token kanonik,serai
+adas,2,adas,adas,adas,-,adas
+mentega,2,mentega,mentega,mentega,-,mentega
+pandan,2,pandan,pandan,pandan,-,pandan
+dada ayam fillet,2,dada ayam fillet,dada ayam,dada ayam,-,dada ayam
+bawang prei,2,bawang prei,bawang prei,bawang prei,awalan token kanonik,bawang
+jempol lengkuas,2,jempol lengkuas,jempol lengkuas,jempol lengkuas,-,jempol lengkuas
+himalayan salt,2,himalayan salt,himalayan salt,himalayan salt,-,himalayan salt
+ayam pejantan,2,ayam pejantan,ayam pejantan,ayam pejantan,awalan token kanonik,ayam
+ayam potong,2,ayam potong,ayam potong,ayam potong,-,ayam potong
+merica bulat,2,merica bulat,merica,lada,-,lada
+bumbu iris,2,"(judul bagian, dibuang)",,,,
+kaldu bubuk ayam,2,kaldu bubuk ayam,kaldu bubuk ayam,kaldu bubuk ayam,awalan token kanonik,kaldu bubuk
+sambal rebus,2,sambal rebus,sambal,sambal,-,sambal
+ayam bagian dada,2,ayam bagian dada,ayam bagian dada,ayam bagian dada,awalan token kanonik,ayam
+kentang goreng,2,kentang goreng,kentang,kentang,-,kentang
+kayu manis kecil,2,kayu manis kecil,kayu manis,kayu manis,-,kayu manis
+susu full cream,2,susu full cream,susu full cream,susu full cream,awalan token kanonik,susu
+kaldu bubuk sapi,2,kaldu bubuk sapi,kaldu bubuk sapi,kaldu bubuk sapi,awalan token kanonik,kaldu bubuk
+msg asatu rose brand,2,msg asatu rose brand,msg,msg,-,msg
+gori nangka muda,2,gori nangka muda,gori nangka muda,gori nangka muda,-,gori nangka muda
+gula aren sisir,2,gula aren sisir,gula aren,gula aren,-,gula aren
+bumbu dihaluskan,2,"(judul bagian, dibuang)",,,,
+nasi putih hangat,2,nasi putih hangat,nasi putih,nasi putih,-,nasi putih
+kecambah pendek,2,kecambah pendek,kecambah pendek,kecambah pendek,awalan token kanonik,kecambah
+kluwak,2,keluak,keluak,keluak,-,keluak
+kerupuk udang,2,kerupuk udang,kerupuk udang,kerupuk udang,awalan token kanonik,kerupuk
+labu siam,2,labu siam,labu siam,labu siam,-,labu siam
+acar,2,acar,acar,acar,-,acar
+cuka,2,cuka,cuka,cuka,-,cuka
+cabai kering,2,cabai kering,cabai,cabai,-,cabai
+acar bawang merah,2,acar bawang merah,acar bawang merah,acar bawang merah,-,acar bawang merah
+tomat merah ukuran sedang,2,tomat merah ukuran sedang,tomat merah ukuran sedang,tomat merah ukuran sedang,awalan token kanonik,tomat
+cabai rawit dan merah,2,cabai rawit; merah,cabai rawit; merah,cabai rawit; merah,-; -,cabai rawit; merah
+sawi putih,2,sawi putih,sawi putih,sawi putih,-,sawi putih
+telur bebek,2,telur bebek,telur,telur,-,telur
+jinten bubuk,2,jinten bubuk,jinten,jinten,-,jinten
+daun serai,2,daun serai,daun serai,daun serai,-,daun serai
+cabai rawit merah utuh,2,cabai rawit merah utuh,cabai rawit,cabai rawit,-,cabai rawit
+asam galugur,2,asam galugur,asam galugur,asam galugur,-,asam galugur
+masako,2,masako,masako,masako,-,masako
+asam potong,2,asam potong,asam potong,asam potong,-,asam potong
+air rebusan daging,2,air rebusan daging,air rebusan daging,air rebusan daging,awalan token kanonik,air
+asam jawa tanpa biji,2,asam jawa biji,asam jawa biji,asam jawa biji,awalan token kanonik,asam jawa
+bahan rebusan daging,2,"(judul bagian, dibuang)",,,,
+jahe bubuk,2,jahe bubuk,jahe,jahe,-,jahe
+cabe merah mix hijau keriting,2,cabai merah mix hijau keriting,cabai merah mix hijau keriting,cabai merah mix hijau keriting,awalan token kanonik,cabai merah
+ruku,2,ruku,ruku,ruku,-,ruku
+patin,2,patin,patin,patin,-,patin
+bahan a,2,"(judul bagian, dibuang)",,,,
+bahan b,2,"(judul bagian, dibuang)",,,,
+santan sedang,2,santan sedang,santan,santan,-,santan
+lb daun jeruk,2,lb daun jeruk,daun jeruk,daun jeruk,-,daun jeruk
+gula secukupnya,2,gula secukupnya,gula,gula,-,gula
+cabe rawit merah utuh,2,cabai rawit merah utuh,cabai rawit,cabai rawit,-,cabai rawit
+ikan bandeng segar,2,ikan bandeng segar,ikan bandeng,ikan bandeng,-,ikan bandeng
+teri medan,2,teri medan,teri medan,teri medan,-,teri medan
+cabe rawit ijo,2,cabai rawit ijo,cabai rawit ijo,cabai rawit ijo,awalan token kanonik,cabai rawit
+centong nasi,2,centong nasi,centong nasi,centong nasi,-,centong nasi
+masako ayam,2,masako ayam,ayam,ayam,-,ayam
+kimpul,2,kimpul,kimpul,kimpul,-,kimpul
+nasi sisa,2,nasi sisa,nasi sisa,nasi sisa,awalan token kanonik,nasi
+terigu,2,terigu,terigu,terigu,-,terigu
+terigu pro sedang,2,terigu pro sedang,terigu pro sedang,terigu pro sedang,-,terigu pro sedang
+kaldu jamur penyedap,2,kaldu jamur penyedap,kaldu jamur,kaldu jamur,-,kaldu jamur
+santan dari kelapa,2,santan kelapa,santan kelapa,santan kelapa,awalan token kanonik,santan
+rampai,2,rampai,rampai,rampai,-,rampai
+jeruk kunci,2,jeruk kunci,jeruk kunci,jeruk kunci,-,jeruk kunci
+cabe setan,2,cabai setan,cabai setan,cabai setan,awalan token kanonik,cabai
+garam dan micin,2,garam; micin,garam; micin,garam; micin,-; -,garam; micin
+serai ambil putihnya,2,serai ambil putihnya,serai ambil putihnya,serai ambil putihnya,awalan token kanonik,serai
+bumbu pelengkap,2,bumbu pelengkap,bumbu pelengkap,bumbu pelengkap,awalan token kanonik,bumbu
+daging ikan bandeng,2,daging ikan bandeng,daging ikan bandeng,daging ikan bandeng,awalan token kanonik,daging
+kelingking jahe,2,kelingking jahe,kelingking jahe,kelingking jahe,-,kelingking jahe
+saus cabe,2,saus cabai,saus cabai,saus cabai,-,saus cabai
+penyedap asatu rose brand,2,penyedap asatu rose brand,penyedap,penyedap,-,penyedap
+serundeng,2,serundeng,serundeng,serundeng,-,serundeng
+bahan serundeng,2,"(judul bagian, dibuang)",,,,
+ebi sangrai,2,ebi sangrai,ebi,ebi,-,ebi
+bahan sayuran,2,"(judul bagian, dibuang)",,,,
+garam dan kaldu bubuk,2,garam; kaldu bubuk,garam; kaldu bubuk,garam; kaldu bubuk,-; -,garam; kaldu bubuk
+terasi goreng,2,terasi goreng,terasi,terasi,-,terasi
+lemon,2,lemon,lemon,lemon,-,lemon
+kubis,2,kubis,kubis,kubis,-,kubis
+stevia,2,stevia,stevia,stevia,-,stevia
+labu siam ukuran besar,2,labu siam ukuran besar,labu siam ukuran besar,labu siam ukuran besar,awalan token kanonik,labu siam
+taburan,2,taburan,taburan,taburan,-,taburan
+tempe masem,2,tempe masem,tempe masem,tempe masem,awalan token kanonik,tempe
+isian,2,"(judul bagian, dibuang)",,,,
+keju parut,2,keju parut,keju parut,keju parut,-,keju parut
+pasta coklat,2,pasta cokelat,pasta cokelat,pasta cokelat,-,pasta cokelat
+mentega cair,2,mentega cair,mentega,mentega,-,mentega
+ubi,2,ubi,ubi,ubi,-,ubi
+cabe rawit sesuai selera,2,cabai rawit sesuai selera,cabai rawit sesuai selera,cabai rawit sesuai selera,awalan token kanonik,cabai rawit
+air secukupnya,2,air secukupnya,air,air,-,air
+tauge rebus,2,taoge rebus,taoge,taoge,-,taoge
+bengkuang,2,bengkuang,bengkuang,bengkuang,-,bengkuang
+lontong ketupat,2,lontong ketupat,lontong ketupat,lontong ketupat,awalan token kanonik,lontong
+cingur,2,cingur,cingur,cingur,-,cingur
+terasi bakar goreng,2,terasi bakar goreng,terasi,terasi,-,terasi
+tepung serbaguna,2,tepung serbaguna,tepung,tepung,-,tepung
+minyak ayam,2,minyak ayam,minyak ayam,minyak ayam,awalan token kanonik,minyak
+tusuk sate,2,tusuk satai,tusuk satai,tusuk satai,-,tusuk satai
+gula merah aren,2,gula merah aren,gula merah aren,gula merah aren,awalan token kanonik,gula merah
+gula palem,2,gula palm,gula palm,gula palm,awalan token kanonik,gula
+se i sapi,2,se i sapi,se i sapi,se i sapi,rapidfuzz ratio 94,sei sapi
+kembang kol,2,kembang kol,kembang kol,kembang kol,-,kembang kol
+bawang putih halus,2,bawang putih halus,bawang putih,bawang putih,-,bawang putih
+aluminium foil,2,aluminium foil,aluminium foil,aluminium foil,-,aluminium foil
+coconut sugar,2,coconut sugar,coconut sugar,coconut sugar,-,coconut sugar
+rawit ijo,2,rawit ijo,rawit ijo,rawit ijo,awalan token kanonik,rawit
+ubi kuning,2,ubi kuning,ubi,ubi,-,ubi
+daun gedi,2,daun gedi,daun gedi,daun gedi,-,daun gedi
+air kaldu,2,air kaldu,air kaldu,air kaldu,awalan token kanonik,air
+cakue,2,cakue,cakue,cakue,-,cakue
+daun pre iris tipis,2,daun pre iris tipis,daun pre iris tipis,daun pre iris tipis,-,daun pre iris tipis
+jagung manis pipil,2,jagung manis pipil,jagung manis pipil,jagung manis pipil,awalan token kanonik,jagung manis
+pelengkap topping,2,"(judul bagian, dibuang)",,,,
+sambal soto,2,sambal soto,sambal soto,sambal soto,awalan token kanonik,sambal
+umbut kelapa,2,umbut kelapa,umbut kelapa,umbut kelapa,-,umbut kelapa
+jinten sangrai,2,jinten sangrai,jinten,jinten,-,jinten
+secukupnya garam,2,secukupnya garam,secukupnya garam,secukupnya garam,-,secukupnya garam
+merica butiran,2,merica butiran,merica butiran,merica butiran,-,merica butiran
+sohun,2,sohun,sohun,sohun,-,sohun
+telur ayam rebus,2,telur ayam rebus,telur ayam,telur ayam,-,telur ayam
+kentang rebus,2,kentang rebus,kentang,kentang,-,kentang
+bahan bumbu halus,2,"(judul bagian, dibuang)",,,,
+bumbu kuah,2,bumbu kuah,bumbu kuah,bumbu kuah,awalan token kanonik,bumbu
+kentang kukus,2,kentang kukus,kentang,kentang,-,kentang
+sambal bawang,2,sambal bawang,sambal bawang,sambal bawang,awalan token kanonik,sambal
+kenari,2,kenari,kenari,kenari,-,kenari
+daun sop,2,daun sup,daun sup,daun sup,-,daun sup
+bawang putih cincang kasar,2,bawang putih cincang kasar,bawang putih,bawang putih,-,bawang putih
+gula singkong,2,gula singkong,gula singkong,gula singkong,awalan token kanonik,gula
+halawa kaldu rasa ayam,2,halawa kaldu rasa ayam,halawa kaldu rasa ayam,halawa kaldu rasa ayam,-,halawa kaldu rasa ayam
+cabe rawit kering,2,cabai rawit kering,cabai rawit,cabai rawit,-,cabai rawit
+butter,2,butter,butter,butter,-,butter
+daun bawang iris,2,daun bawang iris,daun bawang,daun bawang,-,daun bawang
+sambal roa,2,sambal roa,sambal roa,sambal roa,awalan token kanonik,sambal
+ubi jalar,2,ubi jalar,ubi jalar,ubi jalar,-,ubi jalar
+labu kuning potong dadu,2,labu kuning potong dadu,labu kuning potong dadu,labu kuning potong dadu,awalan token kanonik,labu kuning
+ikan cakalang,2,ikan cakalang,ikan cakalang,ikan cakalang,awalan token kanonik,ikan
+bawang putih geprek,2,bawang putih geprek,bawang putih,bawang putih,-,bawang putih
+kaki sapi di potong,2,kaki sapi potong,kaki sapi potong,kaki sapi potong,-,kaki sapi potong
+kaki sapi,2,kaki sapi,kaki sapi,kaki sapi,-,kaki sapi
+asam,2,asam,asam,asam,-,asam
+air cucian beras,2,air cucian beras,air cucian beras,air cucian beras,-,air cucian beras
+sambal tauco,2,sambal taoco,sambal taoco,sambal taoco,awalan token kanonik,sambal
+buras ketupat,2,buras ketupat,buras ketupat,buras ketupat,-,buras ketupat
+sambel,2,sambal,sambal,sambal,-,sambal
+bumbu masak,2,bumbu masak,bumbu,bumbu,-,bumbu
+sayur bayam,2,sayur bayam,sayur bayam,sayur bayam,awalan token kanonik,sayur
+mangga muda,2,mangga muda,mangga,mangga,-,mangga
+terasi udang,2,terasi udang,terasi udang,terasi udang,awalan token kanonik,terasi
+asam mangga,2,asam mangga,asam mangga,asam mangga,-,asam mangga
+bahan kuah ikan,2,"(judul bagian, dibuang)",,,,
+bahan tambahan,2,"(judul bagian, dibuang)",,,,
+bubuk kunyit,2,bubuk kunyit,bubuk kunyit,bubuk kunyit,-,bubuk kunyit
+bwg merah,2,bwg merah,bwg merah,bwg merah,-,bwg merah
+bwg putih,2,bwg putih,bwg putih,bwg putih,-,bwg putih
+bumbu rajang,2,bumbu rajang,bumbu,bumbu,-,bumbu
+kaldu penyedap,2,kaldu penyedap,kaldu,kaldu,-,kaldu
+jeruk limo,2,jeruk limo,jeruk limo,jeruk limo,-,jeruk limo
+tomat hijau,2,tomat hijau,tomat,tomat,-,tomat
+bahan papeda,2,"(judul bagian, dibuang)",,,,
+minyak untuk menumis bumbu,2,minyak menumis bumbu,minyak,minyak,-,minyak
+tumis kangkung,2,tumis kangkung,tumis kangkung,tumis kangkung,-,tumis kangkung
+jeruk nipis lemon,2,jeruk nipis lemon,jeruk nipis lemon,jeruk nipis lemon,awalan token kanonik,jeruk nipis
+jeruk kunci lemon cui,2,jeruk kunci lemon cui,jeruk kunci lemon cui,jeruk kunci lemon cui,-,jeruk kunci lemon cui
+ikan tongkol segar,2,ikan tongkol segar,ikan tongkol segar,ikan tongkol segar,awalan token kanonik,ikan
+bumbu marinasi,2,bumbu marinasi,bumbu marinasi,bumbu marinasi,awalan token kanonik,bumbu
+ikan mujair,2,ikan mujair,ikan mujair,ikan mujair,awalan token kanonik,ikan
+alumunium foil,2,aluminium foil,aluminium foil,aluminium foil,-,aluminium foil
+cabe rawit orange,2,cabai rawit oranye,cabai rawit oranye,cabai rawit oranye,-,cabai rawit oranye
+kelapa parut kukus,2,kelapa parut kukus,kelapa parut,kelapa parut,-,kelapa parut
+pewarna kuning,2,pewarna kuning,pewarna,pewarna,-,pewarna
+tepung ketan putih asli rose brand,2,tepung ketan putih asli rose brand,tepung ketan putih asli rose brand,tepung ketan putih asli rose brand,awalan token kanonik,tepung ketan
+minuman serbuk rasa matcha,2,minuman serbuk rasa matcha,minuman serbuk rasa matcha,minuman serbuk rasa matcha,-,minuman serbuk rasa matcha
+kental manis rasa matcha,2,kental manis rasa matcha,kental manis rasa matcha,kental manis rasa matcha,-,kental manis rasa matcha
+coklat meses untuk isian,2,cokelat meses isian,cokelat meses isian,cokelat meses isian,-,cokelat meses isian
+wijen untuk baluran,2,wijen baluran,wijen,wijen,-,wijen
+telur utuh,2,telur utuh,telur,telur,-,telur
+pewarna makanan merah,2,pewarna makanan merah,pewarna makanan,pewarna makanan,-,pewarna makanan
+pewarna makanan hijau,2,pewarna makanan hijau,pewarna makanan,pewarna makanan,-,pewarna makanan
+jus pandan,2,jus pandan,jus pandan,jus pandan,-,jus pandan
+cendol kecebong,2,cendol kecebong,cendol kecebong,cendol kecebong,-,cendol kecebong
+nutrijell cincau,2,nutrijell cincau,nutrijell cincau,nutrijell cincau,-,nutrijell cincau
+daging kelapa muda,2,daging kelapa muda,daging kelapa muda,daging kelapa muda,awalan token kanonik,daging
+jelly rasa cincau,2,jelly rasa cincau,jelly rasa cincau,jelly rasa cincau,-,jelly rasa cincau
+sirup gula aren,2,sirop gula aren,sirop gula aren,sirop gula aren,-,sirop gula aren
+evaporated,2,evaporated,evaporated,evaporated,-,evaporated
+evaporasi,2,evaporasi,evaporasi,evaporasi,-,evaporasi
+naga,2,naga,naga,naga,-,naga
+kelapa muda,2,kelapa muda,kelapa muda,kelapa muda,awalan token kanonik,kelapa
+nangka,2,nangka,nangka,nangka,-,nangka
+pasta es doger,2,pasta es doger,pasta es doger,pasta es doger,-,pasta es doger
+cincau hitam,2,cincau hitam,cincau hitam,cincau hitam,-,cincau hitam
+pacar cina,2,pacar cina,pacar cina,pacar cina,-,pacar cina
+perasa es doger,2,perasa es doger,perasa es doger,perasa es doger,-,perasa es doger
+ketan hitam,2,ketan hitam,ketan hitam,ketan hitam,-,ketan hitam
+alpukat,2,avokad,avokad,avokad,-,avokad
+jahe bakar,2,jahe bakar,jahe,jahe,-,jahe
+air kapur sirih,2,air kapur sirih,air kapur sirih,air kapur sirih,awalan token kanonik,air
+lidah sapi,2,lidah sapi,lidah sapi,lidah sapi,-,lidah sapi
+bumbu kambing,2,bumbu kambing,bumbu kambing,bumbu kambing,awalan token kanonik,bumbu
+pemasak sate,2,pemasak satai,pemasak satai,pemasak satai,-,pemasak satai
+bumbu dasar,2,bumbu dasar,bumbu dasar,bumbu dasar,-,bumbu dasar
+bawang perai daun bawang,2,bawang perai daun bawang,bawang perai daun bawang,bawang perai daun bawang,awalan token kanonik,bawang
+pemasak sate pekak,2,pemasak satai pekak,pemasak satai pekak,pemasak satai pekak,-,pemasak satai pekak
+merica putih,2,merica putih,merica putih,merica putih,-,merica putih
+lalapan,2,lalapan,lalapan,lalapan,-,lalapan
+bebek peking,2,bebek peking,bebek peking,bebek peking,awalan token kanonik,bebek
+bebek utuh,2,bebek utuh,bebek,bebek,-,bebek
+lengkoas,2,lengkoas,lengkoas,lengkoas,-,lengkoas
+garam kaldu,1,garam kaldu,garam kaldu,garam kaldu,awalan token kanonik,garam
+santan instan ml,1,santan instan ml,santan instan ml,santan instan ml,awalan token kanonik,santan instan
+bumbu rendang daging sajiku,1,bumbu rendang daging sajiku,bumbu rendang daging sajiku,bumbu rendang daging sajiku,awalan token kanonik,bumbu
+larutan maizena untuk mengentalkan,1,larutan maizena mengentalkan,larutan maizena mengentalkan,larutan maizena mengentalkan,-,larutan maizena mengentalkan
+tepung terigu pro tinggi,1,tepung terigu pro tinggi,tepung terigu pro tinggi,tepung terigu pro tinggi,awalan token kanonik,tepung terigu
+daging giling,1,daging giling,daging giling,daging giling,awalan token kanonik,daging
+santan kental perasan pertama,1,santan kental perasan pertama,santan kental perasan pertama,santan kental perasan pertama,awalan token kanonik,santan
+santan perasan kedua,1,santan perasan kedua,santan perasan kedua,santan perasan kedua,awalan token kanonik,santan
+sachet bumbu rendang instan,1,sachet bumbu rendang instan,bumbu,bumbu,-,bumbu
+daging sapi bagian top side gandik bagian luar dari paha belakang sapi,1,daging sapi bagian top side gandik bagian luar paha belakang sapi,daging sapi bagian top side gandik bagian luar paha belakang sapi,daging sapi bagian top side gandik bagian luar paha belakang sapi,awalan token kanonik,daging sapi
+santan kental siap pakai,1,santan kental siap pakai,santan,santan,-,santan
+lawang lawang,1,lawang lawang,lawang lawang,lawang lawang,awalan token kanonik,lawang
+bumbu rendang kemasan,1,bumbu rendang kemasan,bumbu,bumbu,-,bumbu
+kelapa tua parut,1,kelapa tua parut,kelapa tua parut,kelapa tua parut,awalan token kanonik,kelapa
+bumbu biji rendang,1,bumbu biji rendang,bumbu biji rendang,bumbu biji rendang,awalan token kanonik,bumbu
+pasta elbows,1,pasta elbows,pasta elbows,pasta elbows,-,pasta elbows
+daging sapi topside,1,daging sapi topside,daging sapi topside,daging sapi topside,awalan token kanonik,daging sapi
+cabai teropong,1,cabai teropong,cabai teropong,cabai teropong,awalan token kanonik,cabai
+pakis,1,pakis,pakis,pakis,-,pakis
+kacang rendang,1,kacang rendang,kacang,kacang,-,kacang
+ikan tongkol bagian daging aja,1,ikan tongkol bagian daging aja,ikan tongkol bagian daging aja,ikan tongkol bagian daging aja,awalan token kanonik,ikan
+bumbu rendang lengkuas,1,bumbu rendang lengkuas,bumbu rendang lengkuas,bumbu rendang lengkuas,awalan token kanonik,bumbu
+bumbu rendang giling,1,bumbu rendang giling,bumbu,bumbu,-,bumbu
+daging sapi bagian top side bagian terluar dari paha belakang sapi,1,daging sapi bagian top side bagian terluar paha belakang sapi,daging sapi bagian top side bagian terluar paha belakang sapi,daging sapi bagian top side bagian terluar paha belakang sapi,awalan token kanonik,daging sapi
+gula merah putih,1,gula merah putih,gula merah,gula merah,-,gula merah
+bungkus plastik santan murni,1,bungkus plastik santan murni,bungkus plastik santan murni,bungkus plastik santan murni,-,bungkus plastik santan murni
+minyak goreng secukupnya untuk menumis,1,minyak goreng secukupnya menumis,minyak goreng,minyak goreng,-,minyak goreng
+santan perasan pertama,1,santan perasan pertama,santan perasan pertama,santan perasan pertama,awalan token kanonik,santan
+air kaldu sapi,1,air kaldu sapi,air kaldu sapi,air kaldu sapi,awalan token kanonik,air
+bumbu rendang giling siap pakai,1,bumbu rendang giling siap pakai,bumbu,bumbu,-,bumbu
+ayam fillet paha,1,ayam fillet paha,ayam fillet paha,ayam fillet paha,awalan token kanonik,ayam
+daun jeruk disobek buang tulang daunnya,1,daun jeruk disobek buang tulang daunnya,daun jeruk disobek buang tulang daunnya,daun jeruk disobek buang tulang daunnya,awalan token kanonik,daun jeruk
+penyedap rasa dan garam,1,penyedap rasa; garam,penyedap rasa; garam,penyedap rasa; garam,-; -,penyedap rasa; garam
+santan sasa ukuran kecil,1,santan sasa ukuran kecil,santan sasa ukuran kecil,santan sasa ukuran kecil,awalan token kanonik,santan
+bumbu instan bamboe rendang,1,bumbu instan bamboe rendang,bumbu instan bamboe rendang,bumbu instan bamboe rendang,awalan token kanonik,bumbu
+kikil sapi,1,kikil sapi,kikil sapi,kikil sapi,-,kikil sapi
+bumbu sajiku rendang,1,bumbu sajiku rendang,bumbu sajiku rendang,bumbu sajiku rendang,awalan token kanonik,bumbu
+daging sapi bagian top side gandik paha belakang,1,daging sapi bagian top side gandik paha belakang,daging sapi bagian top side gandik paha belakang,daging sapi bagian top side gandik paha belakang,awalan token kanonik,daging sapi
+santan kental murni,1,santan kental murni,santan kental murni,santan kental murni,awalan token kanonik,santan
+cabe giling tambahkan jadi gr jika suka pedas,1,cabai giling tambahkan jadi gr suka pedas,cabai giling tambahkan jadi gr suka pedas,cabai giling tambahkan jadi gr suka pedas,awalan token kanonik,cabai
+santan instan ukuran,1,santan instan ukuran,santan instan ukuran,santan instan ukuran,awalan token kanonik,santan instan
+daging kornet,1,daging kornet,daging kornet,daging kornet,awalan token kanonik,daging
+daging sapi cincang,1,daging sapi cincang,daging sapi,daging sapi,-,daging sapi
+minyak goreng sampai semua adonan terendam semua,1,minyak goreng semua adonan terendam semua,minyak goreng semua adonan terendam semua,minyak goreng semua adonan terendam semua,awalan token kanonik,minyak goreng
+tepung terigu protein tinggi,1,tepung terigu protein tinggi,tepung terigu protein tinggi,tepung terigu protein tinggi,awalan token kanonik,tepung terigu
+kelapa parut untuk dijadikan kelapa gongseng,1,kelapa parut dijadikan kelapa gongseng,kelapa parut dijadikan kelapa gongseng,kelapa parut dijadikan kelapa gongseng,awalan token kanonik,kelapa parut
+santan kental dari,1,santan kental,santan,santan,-,santan
+santan encer dari,1,santan encer,santan,santan,-,santan
+kaldu bubuk rasa sapi,1,kaldu bubuk rasa sapi,kaldu bubuk rasa sapi,kaldu bubuk rasa sapi,awalan token kanonik,kaldu bubuk
+santan instant rose brand,1,santan instant rose brand,santan,santan,-,santan
+bumbu instant sajiku rendang,1,bumbu instant sajiku rendang,bumbu instant sajiku rendang,bumbu instant sajiku rendang,awalan token kanonik,bumbu
+bumbu praktis rendang,1,bumbu praktis rendang,bumbu praktis rendang,bumbu praktis rendang,awalan token kanonik,bumbu
+ayam potong sedang kecil,1,ayam potong sedang kecil,ayam potong,ayam potong,-,ayam potong
+sekitar,1,"(judul bagian, dibuang)",,,,
+santan rose brand kemasan,1,santan rose brand kemasan,santan,santan,-,santan
+resep isian ayam suwir,1,"(judul bagian, dibuang)",,,,
+bahan adonan tepung,1,"(judul bagian, dibuang)",,,,
+telur itik,1,telur itik,telur itik,telur itik,awalan token kanonik,telur
+air biasa air kelapa,1,air biasa air kelapa,air biasa air kelapa,air biasa air kelapa,awalan token kanonik,air
+five spice,1,five spice,five spice,five spice,-,five spice
+masako rasa ayam,1,masako rasa ayam,masako rasa ayam,masako rasa ayam,-,masako rasa ayam
+daging ayam bagian paha atas,1,daging ayam bagian paha atas,daging ayam bagian paha atas,daging ayam bagian paha atas,awalan token kanonik,daging ayam
+dada ayam rebus,1,dada ayam rebus,dada ayam,dada ayam,-,dada ayam
+ayam giling,1,ayam giling,ayam,ayam,-,ayam
+air yang diperuntukkan membuat santan encer dan santan kental,1,air diperuntukkan membuat santan encer; santan kental,air diperuntukkan membuat santan encer; santan,air diperuntukkan membuat santan encer; santan,awalan token kanonik; -,air; santan
+bumbu sajiku rendang kemasan,1,bumbu sajiku rendang kemasan,bumbu sajiku rendang kemasan,bumbu sajiku rendang kemasan,awalan token kanonik,bumbu
+bumbu basah pasar,1,bumbu basah pasar,bumbu basah pasar,bumbu basah pasar,awalan token kanonik,bumbu
+kacang merah,1,kacang merah,kacang merah,kacang merah,awalan token kanonik,kacang
+baby potato,1,baby potato,baby potato,baby potato,-,baby potato
+bumbu aromatik daun salam,1,"(judul bagian, dibuang)",,,,
+santan peras dari kelapa asli,1,santan peras kelapa asli,santan peras kelapa asli,santan peras kelapa asli,awalan token kanonik,santan
+daging cincang bumbu rendang untuk isian,1,daging cincang bumbu rendang isian,daging cincang bumbu rendang isian,daging cincang bumbu rendang isian,awalan token kanonik,daging
+daun pandan simpulkan,1,daun pandan simpulkan,daun pandan simpulkan,daun pandan simpulkan,awalan token kanonik,daun pandan
+daun pisang untuk membungkus,1,daun pisang membungkus,daun pisang,daun pisang,-,daun pisang
+garam kasar,1,garam kasar,garam kasar,garam kasar,awalan token kanonik,garam
+santan rose brand dijadikan ditambah air,1,santan rose brand dijadikan ditambah air,santan rose brand dijadikan ditambah air,santan rose brand dijadikan ditambah air,awalan token kanonik,santan
+garam dan kaldu,1,garam; kaldu,garam; kaldu,garam; kaldu,-; -,garam; kaldu
+jamur tiram,1,jamur tiram,jamur tiram,jamur tiram,-,jamur tiram
+cabai merah giling,1,cabai merah giling,cabai merah,cabai merah,-,cabai merah
+jengkol,1,jengkol,jengkol,jengkol,-,jengkol
+bumbu keraton rendang,1,bumbu keraton rendang,bumbu keraton rendang,bumbu keraton rendang,awalan token kanonik,bumbu
+bumbu munik rendang,1,bumbu munik rendang,bumbu munik rendang,bumbu munik rendang,awalan token kanonik,bumbu
+ayam fillet potong dadu,1,ayam fillet potong dadu,ayam fillet potong dadu,ayam fillet potong dadu,awalan token kanonik,ayam
+bumbu racik rendang,1,bumbu racik rendang,bumbu racik rendang,bumbu racik rendang,awalan token kanonik,bumbu
+kentang ukuran sedang potong dadu,1,kentang ukuran sedang potong dadu,kentang ukuran sedang potong dadu,kentang ukuran sedang potong dadu,awalan token kanonik,kentang
+jengkol rebus,1,jengkol rebus,jengkol,jengkol,-,jengkol
+bumbu rendang instant,1,bumbu rendang instant,bumbu,bumbu,-,bumbu
+garam gula dan kaldu bubuk,1,garam gula; kaldu bubuk,garam gula; kaldu bubuk,garam gula; kaldu bubuk,-; -,garam gula; kaldu bubuk
+cabe rawit merah dan hijau,1,cabai rawit merah,cabai rawit,cabai rawit,-,cabai rawit
+tuna,1,tuna,tuna,tuna,-,tuna
+ayam tanpa ceker kepala potong,1,ayam ceker kepala potong,ayam ceker kepala potong,ayam ceker kepala potong,awalan token kanonik,ayam
+air untuk memblender bumbu saya parut bumbu halus nya,1,air memblender bumbu parut bumbu halus nya,air memblender bumbu parut bumbu halus nya,air memblender bumbu parut bumbu halus nya,awalan token kanonik,air
+topping,1,"(judul bagian, dibuang)",,,,
+ikan tuna,1,ikan tuna,ikan tuna,ikan tuna,awalan token kanonik,ikan
+daun bawang di iris iris,1,daun bawang iris iris,daun bawang,daun bawang,-,daun bawang
+serai dimemarkan,1,serai dimemarkan,serai,serai,-,serai
+tomat merah yang besar diiris,1,tomat merah besar diiris,tomat,tomat,-,tomat
+telunjuk kunyit,1,telunjuk kunyit,telunjuk kunyit,telunjuk kunyit,-,telunjuk kunyit
+cabe hijau besar,1,cabai hijau besar,cabai,cabai,-,cabai
+beras merah,1,beras merah,beras merah,beras merah,awalan token kanonik,beras
+resep woku tuna,1,"(judul bagian, dibuang)",,,,
+palm sugar,1,palm sugar,palm sugar,palm sugar,-,palm sugar
+kaldu non msg,1,kaldu non msg,kaldu non msg,kaldu non msg,awalan token kanonik,kaldu
+santan kelapa rose brand,1,santan kelapa rose brand,santan kelapa rose brand,santan kelapa rose brand,awalan token kanonik,santan
+kencur wajib,1,kencur wajib,kencur wajib,kencur wajib,awalan token kanonik,kencur
+daun jeruk sobek,1,daun jeruk sobek,daun jeruk sobek,daun jeruk sobek,awalan token kanonik,daun jeruk
+jempol jahe,1,jempol jahe,jempol jahe,jempol jahe,-,jempol jahe
+ketumbar bulat,1,ketumbar bulat,ketumbar,ketumbar,-,ketumbar
+bonggol kencur,1,bonggol kencur,bonggol kencur,bonggol kencur,-,bonggol kencur
+kencur geprek,1,kencur geprek,kencur,kencur,-,kencur
+garam gula pasir,1,garam gula pasir,garam gula pasir,garam gula pasir,awalan token kanonik,garam gula
+bumbu base genep,1,bumbu base genep,bumbu base genep,bumbu base genep,awalan token kanonik,bumbu
+daun singkong rebus hingga empuk,1,daun singkong rebus hingga empuk,daun singkong rebus hingga empuk,daun singkong rebus hingga empuk,-,daun singkong rebus hingga empuk
+serai ambil bagian putihnya saja,1,serai ambil bagian putihnya,serai ambil bagian putihnya,serai ambil bagian putihnya,-,serai ambil bagian putihnya
+sereh iris tipis garam gulpas,1,serai iris tipis garam gulpas,serai iris tipis garam gulpas,serai iris tipis garam gulpas,awalan token kanonik,serai
+gula pasir dan garam disesuaikan rasa,1,gula pasir; garam disesuaikan rasa,gula pasir; garam disesuaikan rasa,gula pasir; garam disesuaikan rasa,-; awalan token kanonik,gula pasir; garam
+ayam dipotong,1,ayam dipotong,ayam,ayam,-,ayam
+air putih,1,air putih,air putih,air putih,awalan token kanonik,air
+daun singkong direbus beri garam dan sdm minyak,1,daun singkong direbus beri garam; sdm minyak,daun singkong direbus beri garam; sdm minyak,daun singkong direbus beri garam; sdm minyak,-; -,daun singkong direbus beri garam; sdm minyak
+kunyit bubuk saset ladaku terasi sdm ketumbar bubuk,1,kunyit bubuk saset ladaku terasi sdm ketumbar bubuk,kunyit bubuk saset ladaku terasi sdm ketumbar bubuk,kunyit bubuk saset ladaku terasi sdm ketumbar bubuk,awalan token kanonik,kunyit
+cabe merah iris,1,cabai merah iris,cabai merah,cabai merah,-,cabai merah
+bawang merah bawang putih,1,bawang merah bawang putih,bawang merah bawang putih,bawang merah bawang putih,awalan token kanonik,bawang merah
+paha utuh,1,paha utuh,paha,paha,-,paha
+bumbu chopper,1,"(judul bagian, dibuang)",,,,
+ayam me ayam broiler utuh bersih,1,ayam me ayam broiler utuh bersih,ayam me ayam broiler utuh bersih,ayam me ayam broiler utuh bersih,awalan token kanonik,ayam
+laruran fibercreme,1,laruran fibercreme,laruran fibercreme,laruran fibercreme,-,laruran fibercreme
+bumbu halus ayam,1,"(judul bagian, dibuang)",,,,
+sereh bagian putihnya,1,serai bagian putihnya,serai bagian putihnya,serai bagian putihnya,awalan token kanonik,serai
+tahu coklat pong,1,tahu cokelat pong,tahu cokelat pong,tahu cokelat pong,awalan token kanonik,tahu
+santan instan yang kecil,1,santan instan kecil,santan instan,santan instan,-,santan instan
+bahan aromatic,1,"(judul bagian, dibuang)",,,,
+air untuk menghaluskan,1,air menghaluskan,air,air,-,air
+susu plain putih,1,susu plain putih,susu,susu,-,susu
+tetelan,1,tetelan,tetelan,tetelan,-,tetelan
+kentang digoreng dipotong kotak,1,kentang digoreng dipotong kotak,kentang digoreng dipotong kotak,kentang digoreng dipotong kotak,awalan token kanonik,kentang
+daging sapi berlemak,1,daging sapi berlemak,daging sapi berlemak,daging sapi berlemak,awalan token kanonik,daging sapi
+daun jeruk angka,1,daun jeruk angka,daun jeruk angka,daun jeruk angka,awalan token kanonik,daun jeruk
+air putih utk merebus daging,1,air putih utk merebus daging,air putih utk merebus daging,air putih utk merebus daging,awalan token kanonik,air
+irisan daun bawang,1,irisan daun bawang,irisan daun bawang,irisan daun bawang,-,irisan daun bawang
+ayam bagian dada tulangan,1,ayam bagian dada tulangan,ayam bagian dada tulangan,ayam bagian dada tulangan,awalan token kanonik,ayam
+irisan tomat,1,irisan tomat,irisan tomat,irisan tomat,-,irisan tomat
+micin a satu,1,micin a satu,micin a satu,micin a satu,awalan token kanonik,micin
+daun bawang bawang prei,1,daun bawang bawang prei,daun bawang bawang prei,daun bawang bawang prei,awalan token kanonik,daun bawang
+susu uht plain,1,susu uht plain,susu uht,susu uht,-,susu uht
+daging aku pake has dalam,1,daging aku pake has,daging aku pake has,daging aku pake has,awalan token kanonik,daging
+cecek,1,cecek,cecek,cecek,-,cecek
+tomat iris bulat,1,tomat iris bulat,tomat,tomat,-,tomat
+vetsin kaldu sapi,1,vetsin kaldu sapi,vetsin kaldu sapi,vetsin kaldu sapi,-,vetsin kaldu sapi
+daging sapi tetelan,1,daging sapi tetelan,daging sapi tetelan,daging sapi tetelan,awalan token kanonik,daging sapi
+bumbu instant soto betawi,1,bumbu instant soto betawi,bumbu instant soto betawi,bumbu instant soto betawi,awalan token kanonik,bumbu
+paprika bubuk manis,1,paprika bubuk manis,paprika,paprika,-,paprika
+tomat merah matang,1,tomat merah matang,tomat,tomat,-,tomat
+potong tomat merah,1,potong tomat merah,potong tomat merah,potong tomat merah,-,potong tomat merah
+sangrai kemiri,1,sangrai kemiri,sangrai kemiri,sangrai kemiri,-,sangrai kemiri
+buang bijinya cabai merah besar,1,buang bijinya cabai merah besar,buang bijinya cabai merah besar,buang bijinya cabai merah besar,-,buang bijinya cabai merah besar
+bila perlu kaldu ayam,1,bila perlu kaldu ayam,bila perlu kaldu ayam,bila perlu kaldu ayam,-,bila perlu kaldu ayam
+memarkan lengkuas,1,memarkan lengkuas,lengkuas,lengkuas,-,lengkuas
+potong dadu,1,potong dadu,potong,potong,-,potong
+lengkuas memarkan,1,lengkuas memarkan,lengkuas,lengkuas,-,lengkuas
+tomat potong potong,1,tomat potong potong,tomat potong potong,tomat potong potong,awalan token kanonik,tomat
+seledri potong,1,seledri potong,seledri potong,seledri potong,awalan token kanonik,seledri
+urat tunjang opsional,1,urat tunjang opsional,urat tunjang opsional,urat tunjang opsional,-,urat tunjang opsional
+kentang potong dadu,1,kentang potong dadu,kentang potong dadu,kentang potong dadu,awalan token kanonik,kentang
+tetelan sapi,1,tetelan sapi,tetelan sapi,tetelan sapi,-,tetelan sapi
+bahan rebus gori,1,"(judul bagian, dibuang)",,,,
+micin kaldu,1,micin kaldu,micin kaldu,micin kaldu,awalan token kanonik,micin
+teh celup hitam,1,teh celup hitam,teh celup,teh celup,-,teh celup
+daging tetelan,1,daging tetelan,daging tetelan,daging tetelan,awalan token kanonik,daging
+bahan utk merebus nangka agar warnanya merah,1,"(judul bagian, dibuang)",,,,
+teh hitam celup original,1,teh hitam celup original,teh hitam celup original,teh hitam celup original,-,teh hitam celup original
+air untuk rebusan awal,1,air rebusan awal,air rebusan awal,air rebusan awal,awalan token kanonik,air
+santan kara ml,1,santan kara ml,santan kara ml,santan kara ml,awalan token kanonik,santan kara
+telur rebus kupas kulitnya,1,telur rebus kupas kulitnya,telur rebus kupas kulitnya,telur rebus kupas kulitnya,awalan token kanonik,telur
+bumbu cemplung aromatik,1,"(judul bagian, dibuang)",,,,
+nangka muda yg sudah di potong potong,1,nangka muda yg potong potong,nangka muda yg potong potong,nangka muda yg potong potong,awalan token kanonik,nangka
+telur bulat rebus,1,telur bulat rebus,telur,telur,-,telur
+santan cair instan,1,santan cair instan,santan,santan,-,santan
+secukupnya kencur,1,secukupnya kencur,secukupnya kencur,secukupnya kencur,-,secukupnya kencur
+nangka muda kupas campur daun so,1,nangka muda kupas campur daun so,nangka muda kupas campur daun so,nangka muda kupas campur daun so,awalan token kanonik,nangka
+kemiri yang sudah digoreng,1,kemiri digoreng,kemiri,kemiri,-,kemiri
+balungan ayam,1,balungan ayam,balungan ayam,balungan ayam,-,balungan ayam
+santan kental rose brand,1,santan kental rose brand,santan,santan,-,santan
+nangka ukuran besar,1,nangka ukuran besar,nangka ukuran besar,nangka ukuran besar,awalan token kanonik,nangka
+sendok teh penyedap rasa,1,sendok teh penyedap rasa,sendok teh penyedap rasa,sendok teh penyedap rasa,-,sendok teh penyedap rasa
+kecap hitam manis,1,kecap hitam manis,kecap,kecap,-,kecap
+teh celup,1,teh celup,teh celup,teh celup,-,teh celup
+air utk rebus nangka dan ayam,1,air utk rebus nangka; ayam,air utk rebus nangka; ayam,air utk rebus nangka; ayam,awalan token kanonik; -,air; ayam
+bahan sambal goreng tahu krecek,1,"(judul bagian, dibuang)",,,,
+bahan nasi,1,"(judul bagian, dibuang)",,,,
+teh hitam,1,teh hitam,teh hitam,teh hitam,-,teh hitam
+bahan tahu tempe bacem,1,"(judul bagian, dibuang)",,,,
+bahan ayam goreng kalasan,1,"(judul bagian, dibuang)",,,,
+bahan pindang telur,1,"(judul bagian, dibuang)",,,,
+gula kelapa,1,gula kelapa,gula kelapa,gula jawa,-,gula jawa
+bahan gudeg,1,"(judul bagian, dibuang)",,,,
+air untuk blender,1,air blender,air blender,air blender,awalan token kanonik,air
+garam tahap awal,1,garam tahap awal,garam tahap awal,garam tahap awal,awalan token kanonik,garam
+buntut sapi,1,buntut sapi,buntut sapi,buntut sapi,-,buntut sapi
+air panas cadangan untuk tambah kuah jika menyusut saat perebusan daging,1,air panas cadangan tambah kuah menyusut perebusan daging,air panas cadangan tambah kuah menyusut perebusan daging,air panas cadangan tambah kuah menyusut perebusan daging,awalan token kanonik,air
+bumbu tambahan,1,"(judul bagian, dibuang)",,,,
+kluwek besar,1,kluwek besar,kluwek,kluwek,-,kluwek
+air untuk rebusan pertama,1,air rebusan pertama,air rebusan pertama,air rebusan pertama,awalan token kanonik,air
+air baru untuk kaldu utama,1,air baru kaldu utama,air baru kaldu utama,air baru kaldu utama,awalan token kanonik,air
+jahe untuk rebusan kaldu,1,jahe rebusan kaldu,jahe rebusan kaldu,jahe rebusan kaldu,awalan token kanonik,jahe
+daun jeruk serai,1,daun jeruk serai,daun jeruk serai,daun jeruk serai,awalan token kanonik,daun jeruk
+penuh kemiri,1,penuh kemiri,kemiri,kemiri,-,kemiri
+bumbu racik rawon,1,bumbu racik rawon,bumbu racik rawon,bumbu racik rawon,awalan token kanonik,bumbu
+bawang goreng merah putih,1,bawang goreng merah putih,bawang,bawang,-,bawang
+daun bawang prey,1,daun bawang prey,daun bawang prey,daun bawang prey,awalan token kanonik,daun bawang
+asam jawa kupas,1,asam jawa kupas,asam jawa,asam jawa,-,asam jawa
+bumbu tambahan agar lebih mantap,1,"(judul bagian, dibuang)",,,,
+bumbu rawon bamboe,1,bumbu rawon bamboe,bumbu rawon bamboe,bumbu rawon bamboe,awalan token kanonik,bumbu
+taoge pendek,1,taoge pendek,taoge pendek,taoge pendek,awalan token kanonik,taoge
+nasi hangat,1,nasi hangat,nasi,nasi,-,nasi
+bumbu rawon instant,1,bumbu rawon instant,bumbu rawon instant,bumbu rawon instant,awalan token kanonik,bumbu
+daging sapi bagian sandung lamur atau sengkel khusus untuk rawon,1,daging sapi bagian sandung lamur; sengkel khusus rawon,daging sapi bagian sandung lamur; sengkel khusus rawon,daging sapi bagian sandung lamur; sengkel khusus rawon,awalan token kanonik; -,daging sapi; sengkel khusus rawon
+bumbu bamboe,1,bumbu bamboe,bumbu bamboe,bumbu bamboe,awalan token kanonik,bumbu
+daun bawang merah,1,daun bawang merah,daun bawang,daun bawang,-,daun bawang
+daging sapi rebus,1,daging sapi rebus,daging sapi,daging sapi,-,daging sapi
+kecambah tauge pendek,1,kecambah taoge pendek,kecambah taoge pendek,kecambah taoge pendek,awalan token kanonik,kecambah
+taburan bawang merah goreng,1,taburan bawang merah goreng,taburan bawang merah goreng,taburan bawang merah goreng,-,taburan bawang merah goreng
+sambal bawang encer,1,sambal bawang encer,sambal bawang encer,sambal bawang encer,awalan token kanonik,sambal
+daun bawang ambil bagian hijaunya,1,daun bawang ambil bagian hijaunya,daun bawang ambil bagian hijaunya,daun bawang ambil bagian hijaunya,awalan token kanonik,daun bawang
+kemangi ambil daunnya,1,kemangi ambil daunnya,kemangi ambil daunnya,kemangi ambil daunnya,awalan token kanonik,kemangi
+bumbu rawon instan,1,bumbu rawon instan,bumbu rawon instan,bumbu rawon instan,awalan token kanonik,bumbu
+garam penyedap dan lada,1,garam penyedap; lada,garam; lada,garam; lada,-; -,garam; lada
+mi putih rendam air hangat seduh,1,mi putih rendam air hangat seduh,mi putih rendam air hangat seduh,mi putih rendam air hangat seduh,awalan token kanonik,mi
+penuh bumbu kari bubuk,1,penuh bumbu kari bubuk,penuh bumbu kari bubuk,penuh bumbu kari bubuk,-,penuh bumbu kari bubuk
+ayam suwir matang,1,ayam suwir matang,ayam,ayam,-,ayam
+udang dengan kulit,1,udang kulit,udang kulit,udang kulit,awalan token kanonik,udang
+ati ampela,1,ati ampela,ati ampela,ati ampela,-,ati ampela
+lada putih utuh atau lada bubuk,1,lada putih utuh; lada bubuk,lada putih; lada,lada putih; lada,-; -,lada putih; lada
+bumbu tumis,1,bumbu tumis,bumbu,bumbu,-,bumbu
+bakso sapi,1,bakso sapi,bakso sapi,bakso sapi,-,bakso sapi
+ayam goreng,1,ayam goreng,ayam,ayam,-,ayam
+bumbu kari,1,bumbu kari,bumbu kari,bumbu kari,awalan token kanonik,bumbu
+sosis,1,sosis,sosis,sosis,-,sosis
+mie aceh instan,1,mi aceh instan,mi aceh,mi aceh,awalan token kanonik,mi
+mie goreng aceh,1,mi goreng aceh,mi goreng,mi goreng,awalan token kanonik,mi
+udang segar,1,udang segar,udang,udang,-,udang
+bubuk kari kambing,1,bubuk kari kambing,bubuk kari kambing,bubuk kari kambing,awalan token kanonik,bubuk kari
+indomie goreng aceh,1,indomie goreng aceh,indomie goreng aceh,indomie goreng aceh,-,indomie goreng aceh
+udang kecil dengan kulit,1,udang kecil kulit,udang kecil kulit,udang kecil kulit,awalan token kanonik,udang
+kol iris,1,kol iris,kol,kol,-,kol
+bahan yang dihaluskan,1,"(judul bagian, dibuang)",,,,
+bumbu mie aceh yang sudah jadi,1,bumbu mi aceh jadi,bumbu mi aceh jadi,bumbu mi aceh jadi,awalan token kanonik,bumbu
+bakso ikan,1,bakso ikan,bakso ikan,bakso ikan,-,bakso ikan
+shirataki kering,1,shirataki kering,shirataki kering,shirataki kering,-,shirataki kering
+kekian,1,kekian,kekian,kekian,-,kekian
+bawang merah dirajang,1,bawang merah dirajang,bawang merah,bawang merah,-,bawang merah
+mie instan aceh,1,mi instan aceh,mi instan,mi instan,awalan token kanonik,mi
+ketumbar bubuk campur,1,ketumbar bubuk campur,ketumbar,ketumbar,-,ketumbar
+bawang goreng untuk taburan,1,bawang goreng taburan,bawang,bawang,-,bawang
+mie kering,1,mi kering,mi,mi,-,mi
+bakso,1,bakso,bakso,bakso,-,bakso
+cabe bubuk,1,cabai bubuk,cabai,cabai,-,cabai
+kayu manis bubuk,1,kayu manis bubuk,kayu manis,kayu manis,-,kayu manis
+ikan mas potong,1,ikan mas potong,ikan mas potong,ikan mas potong,awalan token kanonik,ikan mas
+kacang panjang potong panjang,1,kacang panjang potong panjang,kacang panjang potong panjang,kacang panjang potong panjang,awalan token kanonik,kacang panjang
+bawang batak lokio,1,bawang batak lokio,bawang batak lokio,bawang batak lokio,awalan token kanonik,bawang batak
+cikala geprek,1,cikala geprek,cikala geprek,cikala geprek,-,cikala geprek
+kecombrang bunga rias potong,1,kecombrang bunga rias potong,kecombrang bunga rias potong,kecombrang bunga rias potong,awalan token kanonik,kecombrang
+asam sunti,1,asam sunti,asam sunti,asam sunti,-,asam sunti
+garam dan msg,1,garam; msg,garam; msg,garam; msg,-; -,garam; msg
+kemiri secukupnya,1,kemiri secukupnya,kemiri,kemiri,-,kemiri
+cabai lombok merah keiring merah,1,cabai lombok merah keiring merah,cabai lombok merah keiring merah,cabai lombok merah keiring merah,awalan token kanonik,cabai
+kacang panjang secukupnya,1,kacang panjang secukupnya,kacang panjang,kacang panjang,-,kacang panjang
+bawang batak lungkio,1,bawang batak lungkio,bawang batak lungkio,bawang batak lungkio,awalan token kanonik,bawang batak
+asam kecombrang,1,asam kecombrang,asam kecombrang,asam kecombrang,-,asam kecombrang
+bawang batak lengkio,1,bawang batak lengkio,bawang batak lengkio,bawang batak lengkio,awalan token kanonik,bawang batak
+ikan mas merah,1,ikan mas merah,ikan mas,ikan mas,-,ikan mas
+andalima,1,andalima,andalima,andalima,rapidfuzz ratio 94,andaliman
+cabai lombok kriting merah,1,cabai lombok kriting merah,cabai lombok kriting merah,cabai lombok kriting merah,awalan token kanonik,cabai
+kecombrang secukupnya,1,kecombrang secukupnya,kecombrang,kecombrang,-,kecombrang
+asam cakalang,1,asam cakalang,asam cakalang,asam cakalang,-,asam cakalang
+andaliman secukupnya,1,andaliman secukupnya,andaliman,andaliman,-,andaliman
+asam cikala,1,asam cikala,asam cikala,asam cikala,-,asam cikala
+cabe rawit hijau merah,1,cabai rawit hijau merah,cabai rawit,cabai rawit,-,cabai rawit
+asam glugur,1,asam glugur,asam glugur,asam glugur,rapidfuzz ratio 96,asam gelugur
+bunga kecombrang di iris,1,bunga kecombrang iris,bunga kecombrang,bunga kecombrang,-,bunga kecombrang
+lengkuas geprek iris,1,lengkuas geprek iris,lengkuas,lengkuas,-,lengkuas
+bahan geprek,1,"(judul bagian, dibuang)",,,,
+lengkio,1,lengkio,lengkio,lengkio,-,lengkio
+kacang panjang potong cm bisa juga pakai rebung tapi rebung dicuci,1,kacang panjang potong cm pakai rebung rebung dicuci,kacang panjang potong cm pakai rebung rebung dicuci,kacang panjang potong cm pakai rebung rebung dicuci,awalan token kanonik,kacang panjang
+perasan air jeruk nipis,1,perasan air jeruk nipis,perasan air jeruk nipis,perasan air jeruk nipis,-,perasan air jeruk nipis
+gelugur,1,gelugur,gelugur,gelugur,-,gelugur
+cabe merah tanjung jumbo,1,cabai merah tanjung jumbo,cabai merah tanjung jumbo,cabai merah tanjung jumbo,awalan token kanonik,cabai merah
+lokio bawang medan,1,lokio bawang medan,lokio bawang medan,lokio bawang medan,-,lokio bawang medan
+muda kecombrang,1,muda kecombrang,kecombrang,kecombrang,-,kecombrang
+ikan mas ukuran sedang,1,ikan mas ukuran sedang,ikan mas ukuran sedang,ikan mas ukuran sedang,awalan token kanonik,ikan mas
+cabai rawit hijau utuh,1,cabai rawit hijau utuh,cabai rawit,cabai rawit,-,cabai rawit
+kencong kecombrang,1,kencong kecombrang,kencong kecombrang,kencong kecombrang,-,kencong kecombrang
+asam siala,1,asam siala,asam siala,asam siala,-,asam siala
+bahan halus,1,"(judul bagian, dibuang)",,,,
+tahu kotak putih,1,tahu kotak putih,tahu kotak putih,tahu kotak putih,awalan token kanonik,tahu
+cabai merah kriting,1,cabai merah kriting,cabai merah kriting,cabai merah kriting,rapidfuzz ratio 97,cabai merah keriting
+cabai merah rawit,1,cabai merah rawit,cabai merah,cabai merah,-,cabai merah
+bawang batak potong,1,bawang batak potong,bawang batak potong,bawang batak potong,awalan token kanonik,bawang batak
+ikan mayung boleh jenis ikan apapun selain mayung dalam budaya batak,1,ikan mayung jenis ikan apa pun mayung budaya batak,ikan mayung jenis ikan apa pun mayung budaya batak,ikan mayung jenis ikan apa pun mayung budaya batak,awalan token kanonik,ikan
+kencong kecombrang dibelah,1,kencong kecombrang dibelah,kencong kecombrang dibelah,kencong kecombrang dibelah,-,kencong kecombrang dibelah
+asam siala digeprek,1,asam siala digeprek,asam siala digeprek,asam siala digeprek,-,asam siala digeprek
+belimbing dibelah,1,belimbing dibelah,belimbing,belimbing,-,belimbing
+kacang panjang potong ukuran cm,1,kacang panjang potong ukuran cm,kacang panjang potong ukuran cm,kacang panjang potong ukuran cm,awalan token kanonik,kacang panjang
+kemangi dipetik,1,kemangi dipetik,kemangi,kemangi,-,kemangi
+bumbu perasa,1,bumbu perasa,bumbu perasa,bumbu perasa,awalan token kanonik,bumbu
+lada putih bubuk,1,lada putih bubuk,lada putih,lada putih,-,lada putih
+bahan sambal balado,1,"(judul bagian, dibuang)",,,,
+air putih air kelapa,1,air putih air kelapa,air putih air kelapa,air putih air kelapa,awalan token kanonik,air
+daging sapi dendeng,1,daging sapi dendeng,daging sapi dendeng,daging sapi dendeng,awalan token kanonik,daging sapi
+bawang putih dihaluskan,1,bawang putih dihaluskan,bawang putih,bawang putih,-,bawang putih
+gula pasir sesuai dengan selera,1,gula pasir sesuai selera,gula pasir sesuai selera,gula pasir sesuai selera,awalan token kanonik,gula pasir
+garam sesuai dengan selera,1,garam sesuai selera,garam sesuai selera,garam sesuai selera,awalan token kanonik,garam
+air utk merebus,1,air utk merebus,air,air,-,air
+cabe burung,1,cabai burung,cabai burung,cabai burung,awalan token kanonik,cabai
+asam jawa kecil,1,asam jawa kecil,asam jawa,asam jawa,-,asam jawa
+cabe rawit oranye,1,cabai rawit oranye,cabai rawit oranye,cabai rawit oranye,-,cabai rawit oranye
+asam jawa untuk memarinasi daging,1,asam jawa memarinasi daging,asam jawa memarinasi daging,asam jawa memarinasi daging,awalan token kanonik,asam jawa
+rebusan daging,1,rebusan daging,rebusan daging,rebusan daging,-,rebusan daging
+rawit oranye,1,rawit oranye,rawit oranye,rawit oranye,awalan token kanonik,rawit
+kukus,1,kukus,kukus,kukus,-,kukus
+bawang merah sedang,1,bawang merah sedang,bawang merah,bawang merah,-,bawang merah
+penyedap rebusan,1,penyedap rebusan,penyedap,penyedap,-,penyedap
+aromatik dan penyedap untuk rebusan,1,penyedap rebusan,penyedap,penyedap,-,penyedap
+penyedap sambal,1,penyedap sambal,penyedap sambal,penyedap sambal,awalan token kanonik,penyedap
+kunyit geprek,1,kunyit geprek,kunyit,kunyit,-,kunyit
+cabe rawit oren,1,cabai rawit oren,cabai rawit oren,cabai rawit oren,awalan token kanonik,cabai rawit
+ikan patin segar,1,ikan patin segar,ikan patin,ikan patin,-,ikan patin
+bahan d,1,"(judul bagian, dibuang)",,,,
+kunyit segar,1,kunyit segar,kunyit,kunyit,-,kunyit
+cabe merah iris serong,1,cabai merah iris serong,cabai merah iris serong,cabai merah iris serong,awalan token kanonik,cabai merah
+bahan c,1,"(judul bagian, dibuang)",,,,
+lb daun kunyit,1,lb daun kunyit,daun kunyit,daun kunyit,-,daun kunyit
+perut ikan patin asin,1,perut ikan patin asin,perut ikan patin asin,perut ikan patin asin,-,perut ikan patin asin
+sajiku bumbu gulai,1,sajiku bumbu gulai,sajiku bumbu gulai,sajiku bumbu gulai,-,sajiku bumbu gulai
+daun kari salam koja,1,daun kari salam koja,daun kari salam koja,daun kari salam koja,awalan token kanonik,daun kari
+keping asam kandis,1,keping asam kandis,keping asam kandis,keping asam kandis,-,keping asam kandis
+sayur paku,1,sayur paku,sayur paku,sayur paku,awalan token kanonik,sayur
+penyedap non msg bubuk kaldu,1,penyedap non msg bubuk kaldu,penyedap non msg bubuk kaldu,penyedap non msg bubuk kaldu,awalan token kanonik,penyedap
+ikan kerapu,1,ikan kerapu,ikan kerapu,ikan kerapu,awalan token kanonik,ikan
+tahu kuning putih,1,tahu kuning putih,tahu,tahu,-,tahu
+kepala patin,1,kepala patin,kepala patin,kepala patin,-,kepala patin
+cabe merah besar keriting,1,cabai merah besar keriting,cabai merah besar keriting,cabai merah besar keriting,awalan token kanonik,cabai merah
+bt kemiri,1,bt kemiri,bt kemiri,bt kemiri,-,bt kemiri
+lb daun salam,1,lb daun salam,daun salam,daun salam,-,daun salam
+air asam jawa dari mata asam jawa,1,air asam jawa mata asam jawa,air asam jawa mata asam jawa,air asam jawa mata asam jawa,awalan token kanonik,air asam jawa
+ikan patin potong,1,ikan patin potong,ikan patin potong,ikan patin potong,awalan token kanonik,ikan patin
+daun pakis,1,daun pakis,daun pakis,daun pakis,-,daun pakis
+tepung bumbu serbaguna,1,tepung bumbu serbaguna,tepung,tepung,-,tepung
+minyak utk menggoreng,1,minyak utk menggoreng,minyak,minyak,-,minyak
+otak otak ikan shifudo,1,otak otak ikan shifudo,otak otak ikan shifudo,otak otak ikan shifudo,-,otak otak ikan shifudo
+santan kecil ml,1,santan kecil ml,santan kecil ml,santan kecil ml,awalan token kanonik,santan
+tenggiri fillet,1,tenggiri fillet,tenggiri,tenggiri,-,tenggiri
+daging ikan giling,1,daging ikan giling,daging ikan giling,daging ikan giling,awalan token kanonik,daging
+garam kaldu air merica,1,garam kaldu air merica,garam kaldu air merica,garam kaldu air merica,awalan token kanonik,garam
+bumbu balado homemade,1,bumbu balado homemade,bumbu balado homemade,bumbu balado homemade,awalan token kanonik,bumbu
+otak isi,1,otak isi,otak isi,otak isi,-,otak isi
+tahu coklat potong,1,tahu cokelat potong,tahu cokelat potong,tahu cokelat potong,awalan token kanonik,tahu
+ikan tenggiri berat bersih gr,1,ikan tenggiri berat bersih gr,ikan tenggiri berat bersih gr,ikan tenggiri berat bersih gr,awalan token kanonik,ikan
+tepung tapioka cap tani,1,tepung tapioka cap tani,tepung tapioka cap tani,tepung tapioka cap tani,awalan token kanonik,tepung tapioka
+putih telur kondisi dingin,1,putih telur kondisi dingin,putih telur kondisi dingin,putih telur kondisi dingin,awalan token kanonik,putih telur
+air santan kental rose brand,1,air santan kental rose brand,air santan kental rose brand,air santan kental rose brand,awalan token kanonik,air
+kulit giling,1,kulit giling,kulit,kulit,-,kulit
+bumbu nasi goreng instan,1,bumbu nasi goreng instan,bumbu nasi goreng instan,bumbu nasi goreng instan,awalan token kanonik,bumbu
+otak otak,1,otak otak,otak otak,otak otak,-,otak otak
+telur ukuran besar,1,telur ukuran besar,telur ukuran besar,telur ukuran besar,awalan token kanonik,telur
+kelapa parut sedang,1,kelapa parut sedang,kelapa parut,kelapa parut,-,kelapa parut
+thinwall sambal tempoyak udang kebetulan dkasih mak q tersayang fermentasi durian,1,thinwall sambal tempoyak udang kebetulan dkasih mak q tersayang fermentasi durian,thinwall sambal tempoyak udang kebetulan dkasih mak q tersayang fermentasi durian,thinwall sambal tempoyak udang kebetulan dkasih mak q tersayang fermentasi durian,-,thinwall sambal tempoyak udang kebetulan dkasih mak q tersayang fermentasi durian
+telur puyuh goreng,1,telur puyuh goreng,telur puyuh goreng,telur puyuh goreng,awalan token kanonik,telur
+cabe keriting merah iris,1,cabai keriting merah iris,cabai keriting,cabai keriting,-,cabai keriting
+asam keping,1,asam keping,asam keping,asam keping,-,asam keping
+petai,1,petai,petai,petai,-,petai
+kunyit giling,1,kunyit giling,kunyit,kunyit,-,kunyit
+ikan baung,1,ikan baung,ikan baung,ikan baung,awalan token kanonik,ikan
+tempoyak manis,1,tempoyak manis,tempoyak,tempoyak,-,tempoyak
+kunyit giling kunyit bubuk,1,kunyit giling kunyit bubuk,kunyit giling kunyit bubuk,kunyit giling kunyit bubuk,awalan token kanonik,kunyit
+tempoyak air,1,tempoyak air,tempoyak air,tempoyak air,awalan token kanonik,tempoyak
+kunyit atau kunyit bubuk,1,kunyit; kunyit bubuk,kunyit; kunyit,kunyit; kunyit,-; -,kunyit
+durian,1,durian,durian,durian,-,durian
+minyak untuk menggoreng dan menumis,1,minyak menggoreng; menumis,minyak; menumis,minyak; menumis,-; -,minyak; menumis
+garam gula dan kaldu jamur,1,garam gula; kaldu jamur,garam gula; kaldu jamur,garam gula; kaldu jamur,-; -,garam gula; kaldu jamur
+tempoyak durian,1,tempoyak durian,tempoyak durian,tempoyak durian,awalan token kanonik,tempoyak
+cabai,1,cabai,cabai,cabai,-,cabai
+untuk taburan baluran tangan dan cetakan,1,taburan baluran tangan; cetakan,taburan baluran tangan; cetakan,taburan baluran tangan; cetakan,-; -,taburan baluran tangan; cetakan
+gula aren batok,1,gula aren batok,gula aren batok,gula aren batok,awalan token kanonik,gula aren
+bahan biang,1,"(judul bagian, dibuang)",,,,
+bahan kuah cuko,1,"(judul bagian, dibuang)",,,,
+bawang putih tua,1,bawang putih tua,bawang putih,bawang putih,-,bawang putih
+adonan ikan,1,adonan ikan,adonan ikan,adonan ikan,-,adonan ikan
+cabe rawit hijau tua,1,cabai rawit hijau tua,cabai rawit,cabai rawit,-,cabai rawit
+lainnya,1,lainnya,lainnya,lainnya,-,lainnya
+penyedap dan garam,1,penyedap; garam,penyedap; garam,penyedap; garam,-; -,penyedap; garam
+terasi merah,1,terasi merah,terasi,terasi,-,terasi
+bahan cuko,1,"(judul bagian, dibuang)",,,,
+ikan gabus tawar yg sudah digoreng,1,ikan gabus tawar yg digoreng,ikan gabus tawar yg digoreng,ikan gabus tawar yg digoreng,awalan token kanonik,ikan
+tepung tepung tapioka,1,tepung tepung tapioka,tepung tepung tapioka,tepung tepung tapioka,awalan token kanonik,tepung
+untuk menggoreng minyak goreng,1,menggoreng minyak goreng,menggoreng minyak goreng,menggoreng minyak goreng,-,menggoreng minyak goreng
+nasi putih sisa,1,nasi putih sisa,nasi putih sisa,nasi putih sisa,awalan token kanonik,nasi putih
+udang basah,1,udang basah,udang,udang,-,udang
+tepung tapioka pak tani gunung,1,tepung tapioka pak tani gunung,tepung tapioka pak tani gunung,tepung tapioka pak tani gunung,rapidfuzz ratio 94,tepung tapioka cap pak tani gunung
+ikan tengiri giling,1,ikan tengiri giling,ikan tengiri giling,ikan tengiri giling,rapidfuzz ratio 97,ikan tenggiri giling
+tambahan sagu utk taburan,1,tambahan sagu utk taburan,tambahan sagu utk taburan,tambahan sagu utk taburan,-,tambahan sagu utk taburan
+kahe,1,kahe,kahe,kahe,-,kahe
+bumbu halus blender,1,"(judul bagian, dibuang)",,,,
+ikan kembung siang cuci bersih lalu beri air jeruk nipis biar tidak amis,1,ikan kembung siang cuci bersih lalu beri air jeruk nipis biar amis,ikan kembung siang cuci bersih lalu beri air jeruk nipis biar amis,ikan kembung siang cuci bersih lalu beri air jeruk nipis biar amis,awalan token kanonik,ikan kembung
+daun talas secukupnya untuk membungkus,1,daun talas secukupnya membungkus,daun talas secukupnya membungkus,daun talas secukupnya membungkus,-,daun talas secukupnya membungkus
+daun jeruk purut iris iris halus,1,daun jeruk purut iris iris halus,daun jeruk purut,daun jeruk purut,-,daun jeruk purut
+daun talas muda,1,daun talas muda,daun talas muda,daun talas muda,-,daun talas muda
+kelapa mentah tua diparut halus,1,kelapa mentah tua diparut halus,kelapa,kelapa,-,kelapa
+sd lengkuas giling,1,sd lengkuas giling,sd lengkuas giling,sd lengkuas giling,-,sd lengkuas giling
+ikan deles,1,ikan deles,ikan deles,ikan deles,awalan token kanonik,ikan
+ikan deles ganti ikan kembung,1,ikan deles ganti ikan kembung,ikan deles ganti ikan kembung,ikan deles ganti ikan kembung,awalan token kanonik,ikan
+kunyit dibakar,1,kunyit dibakar,kunyit,kunyit,-,kunyit
+kemiri disangrai,1,kemiri disangrai,kemiri,kemiri,-,kemiri
+daun talas untuk bungkus,1,daun talas bungkus,daun talas bungkus,daun talas bungkus,-,daun talas bungkus
+daun sop diiris kasar,1,daun sup diiris kasar,daun sup diiris kasar,daun sup diiris kasar,-,daun sup diiris kasar
+daun bawang di potong potong,1,daun bawang potong potong,daun bawang potong potong,daun bawang potong potong,awalan token kanonik,daun bawang
+daun mangkokan diiris kasar,1,daun mangkokan diiris kasar,daun mangkokan diiris kasar,daun mangkokan diiris kasar,-,daun mangkokan diiris kasar
+serai digeprek,1,serai digeprek,serai,serai,-,serai
+gula pasir palem sugar,1,gula pasir palm sugar,gula pasir palm sugar,gula pasir palm sugar,awalan token kanonik,gula pasir
+tomat ceri merah tomat rampai,1,tomat ceri merah tomat rampai,tomat ceri merah tomat rampai,tomat ceri merah tomat rampai,awalan token kanonik,tomat
+gula merah gula pasir,1,gula merah gula pasir,gula merah gula pasir,gula merah gula pasir,awalan token kanonik,gula merah
+ikan nila bersihkan dan marinasi,1,ikan nila bersihkan; marinasi,ikan nila bersihkan; marinasi,ikan nila bersihkan; marinasi,awalan token kanonik; -,ikan nila; marinasi
+daun singkong rebus,1,daun singkong rebus,daun singkong rebus,daun singkong rebus,-,daun singkong rebus
+tempe marinasi bersama ikan nila,1,tempe marinasi bersama ikan nila,tempe marinasi bersama ikan nila,tempe marinasi bersama ikan nila,awalan token kanonik,tempe
+timun kupas,1,mentimun kupas,mentimun,mentimun,-,mentimun
+jeruk sate,1,jeruk satai,jeruk,jeruk,-,jeruk
+lalapan petai goreng berikut kulitnya,1,lalapan petai goreng berikut kulitnya,lalapan petai goreng berikut kulitnya,lalapan petai goreng berikut kulitnya,awalan token kanonik,lalapan
+terong ungu rebus,1,terung ungu rebus,terung,terung,-,terung
+pindang patin resep terlampir https cookpad com id resep unlisted token ex r gw q exwma fisdsfbs,1,pindang patin resep terlampir https cookpad com id resep unlisted token ex r gw q exwma fisdsfbs,pindang patin resep terlampir https cookpad com id resep unlisted token ex r gw q exwma fisdsfbs,pindang patin resep terlampir https cookpad com id resep unlisted token ex r gw q exwma fisdsfbs,-,pindang patin resep terlampir https cookpad com id resep unlisted token ex r gw q exwma fisdsfbs
+tempoyak atau durian yang difermentasi resep terlampir https cookpad com id resep unlisted token skqzlffvs c gfmvx wwusd,1,tempoyak; durian difermentasi resep terlampir https cookpad com id resep unlisted token skqzlffvs c gfmvx wwusd,tempoyak; durian difermentasi resep terlampir https cookpad com id resep unlisted token skqzlffvs c gfmvx wwusd,tempoyak; durian difermentasi resep terlampir https cookpad com id resep unlisted token skqzlffvs c gfmvx wwusd,-; -,tempoyak; durian difermentasi resep terlampir https cookpad com id resep unlisted token skqzlffvs c gfmvx wwusd
+kecil bawang merah,1,kecil bawang merah,bawang merah,bawang merah,-,bawang merah
+cabe merah keriting beberapa cabe rawit,1,cabai merah keriting beberapa cabai rawit,cabai merah keriting beberapa cabai rawit,cabai merah keriting beberapa cabai rawit,awalan token kanonik,cabai merah keriting
+daun singkong,1,daun singkong,daun singkong,daun singkong,-,daun singkong
+durian tempoyak,1,durian tempoyak,durian tempoyak,durian tempoyak,-,durian tempoyak
+jagung baby,1,jagung baby,jagung baby,jagung baby,awalan token kanonik,jagung
+limau ambil airnya,1,limau ambil airnya,limau ambil airnya,limau ambil airnya,-,limau ambil airnya
+mangga mengkal kurleb serut kasar,1,mangga mengkal kurleb serut kasar,mangga mengkal kurleb serut kasar,mangga mengkal kurleb serut kasar,-,mangga mengkal kurleb serut kasar
+ikan mas bersihkan,1,ikan mas bersihkan,ikan mas bersihkan,ikan mas bersihkan,awalan token kanonik,ikan mas
+bumbu halus marinasi ikan,1,"(judul bagian, dibuang)",,,,
+terasi kemasan,1,terasi kemasan,terasi,terasi,-,terasi
+garam dan mecin,1,garam; mecin,garam; mecin,garam; mecin,-; -,garam; mecin
+kaldu jamur atau bubuk,1,kaldu jamur; bubuk,kaldu jamur; bubuk,kaldu jamur; bubuk,-; -,kaldu jamur; bubuk
+trasi garang,1,trasi garang,trasi garang,trasi garang,-,trasi garang
+cabai rawit merah sesuai dengan selera,1,cabai rawit merah sesuai selera,cabai rawit merah sesuai selera,cabai rawit merah sesuai selera,awalan token kanonik,cabai rawit
+tomat rampai,1,tomat rampai,tomat rampai,tomat rampai,awalan token kanonik,tomat
+tomat rampai cungkediro,1,tomat rampai cungkediro,tomat rampai cungkediro,tomat rampai cungkediro,awalan token kanonik,tomat
+terasi sangrai,1,terasi sangrai,terasi,terasi,-,terasi
+mangga kweni matang,1,mangga kweni matang,mangga kweni matang,mangga kweni matang,-,mangga kweni matang
+cabai merah dan rawit hijau,1,cabai merah; rawit hijau,cabai merah; rawit,cabai merah; rawit,-; -,cabai merah; rawit
+sate bandeng besar,1,satai bandeng besar,satai bandeng besar,satai bandeng besar,-,satai bandeng besar
+lidi tusuk gigi,1,lidi tusuk gigi,lidi tusuk gigi,lidi tusuk gigi,-,lidi tusuk gigi
+bandeng cabut duri utuh,1,bandeng cabut duri utuh,bandeng cabut duri utuh,bandeng cabut duri utuh,awalan token kanonik,bandeng
+besar daun pisang,1,besar daun pisang,daun pisang,daun pisang,-,daun pisang
+setengah tua,1,setengah tua,setengah,setengah,-,setengah
+kelapa setengah tua diparut,1,kelapa setengah tua diparut,kelapa setengah tua diparut,kelapa setengah tua diparut,awalan token kanonik,kelapa
+bandeng sudah bersih dari tulang dan kulit jadi tinggal g daging bandeng,1,bandeng bersih tulang; kulit jadi tinggal g daging bandeng,bandeng bersih tulang; kulit jadi tinggal g daging bandeng,bandeng bersih tulang; kulit jadi tinggal g daging bandeng,awalan token kanonik; -,bandeng; kulit jadi tinggal g daging bandeng
+serai untuk tusuk sate dan daun jeruk iris halus,1,serai tusuk satai; daun jeruk iris halus,serai; daun jeruk,serai; daun jeruk,-; -,serai; daun jeruk
+telur kecil,1,telur kecil,telur kecil,telur kecil,awalan token kanonik,telur
+jari lengkuas,1,jari lengkuas,jari lengkuas,jari lengkuas,-,jari lengkuas
+gulpas,1,gulpas,gulpas,gulpas,-,gulpas
+biji cabe besar merah,1,biji cabai besar merah,biji cabai besar merah,biji cabai besar merah,-,biji cabai besar merah
+jari kencur,1,jari kencur,jari kencur,jari kencur,-,jari kencur
+lala bubuk,1,lala bubuk,lala,lala,-,lala
+fiber creme,1,fiber creme,fiber creme,fiber creme,-,fiber creme
+bandeng bersih,1,bandeng bersih,bandeng,bandeng,-,bandeng
+gula merah gula palm,1,gula merah gula palm,gula merah gula palm,gula merah gula palm,awalan token kanonik,gula merah
+bandeng presto,1,bandeng presto,bandeng,bandeng,-,bandeng
+tp tapioka,1,tp tapioka,tp tapioka,tp tapioka,-,tp tapioka
+serai diambil putihnya saja,1,serai diambil putihnya,serai diambil putihnya,serai diambil putihnya,awalan token kanonik,serai
+bawang merah uk besar,1,bawang merah uk besar,bawang merah,bawang merah,-,bawang merah
+bawang putih uk besar,1,bawang putih uk besar,bawang putih,bawang putih,-,bawang putih
+ketumbar butiran,1,ketumbar butiran,ketumbar butiran,ketumbar butiran,awalan token kanonik,ketumbar
+daging bandeng,1,daging bandeng,daging bandeng,daging bandeng,awalan token kanonik,daging
+minyak goreng merk fortune,1,minyak goreng merek fortune,minyak goreng merek fortune,minyak goreng merek fortune,awalan token kanonik,minyak goreng
+gula pasir merk gulaku,1,gula pasir merek gulaku,gula pasir merek gulaku,gula pasir merek gulaku,awalan token kanonik,gula pasir
+tusuk gigi,1,tusuk gigi,tusuk gigi,tusuk gigi,-,tusuk gigi
+kentang dieng,1,kentang dieng,kentang dieng,kentang dieng,awalan token kanonik,kentang
+daging ikan di blender agar menyatu dgn bumbu kentangnya,1,daging ikan blender menyatu dgn bumbu kentangnya,daging ikan blender menyatu dgn bumbu kentangnya,daging ikan blender menyatu dgn bumbu kentangnya,awalan token kanonik,daging
+bawang merah brebes,1,bawang merah brebes,bawang merah brebes,bawang merah brebes,awalan token kanonik,bawang merah
+garam merk refina,1,garam merek refina,garam merek refina,garam merek refina,awalan token kanonik,garam
+penyedap rasa ayam merk masako,1,penyedap rasa ayam merek masako,penyedap rasa ayam merek masako,penyedap rasa ayam merek masako,awalan token kanonik,penyedap rasa
+cabai caplak,1,cabai caplak,cabai caplak,cabai caplak,awalan token kanonik,cabai
+ketumbar asli,1,ketumbar asli,ketumbar asli,ketumbar asli,awalan token kanonik,ketumbar
+tahu magel,1,tahu magel,tahu magel,tahu magel,awalan token kanonik,tahu
+sambal terasi tomat secukupnya,1,sambal terasi tomat secukupnya,sambal terasi tomat secukupnya,sambal terasi tomat secukupnya,awalan token kanonik,sambal terasi
+bahan untuk baceman telur puyuh,1,"(judul bagian, dibuang)",,,,
+ceker,1,ceker,ceker,ceker,-,ceker
+kertas nasi,1,kertas nasi,kertas nasi,kertas nasi,-,kertas nasi
+santan aku pake santan kara,1,santan aku pake santan kara,santan aku pake santan kara,santan aku pake santan kara,awalan token kanonik,santan
+garam kurang dikit selera,1,garam kurang dikit selera,garam kurang dikit selera,garam kurang dikit selera,awalan token kanonik,garam
+centong kecil nasi sisa,1,centong kecil nasi sisa,centong kecil nasi sisa,centong kecil nasi sisa,-,centong kecil nasi sisa
+gula pasir bubuk,1,gula pasir bubuk,gula pasir,gula pasir,-,gula pasir
+cabe bubuk sesuai selera,1,cabai bubuk sesuai selera,cabai bubuk sesuai selera,cabai bubuk sesuai selera,awalan token kanonik,cabai
+telur ukuran sedang,1,telur ukuran sedang,telur ukuran sedang,telur ukuran sedang,awalan token kanonik,telur
+kaldu jamur kaldu yg ada,1,kaldu jamur kaldu yg,kaldu jamur kaldu yg,kaldu jamur kaldu yg,awalan token kanonik,kaldu jamur
+mayonnaise,1,mayonnaise,mayonnaise,mayonnaise,-,mayonnaise
+topping sesuai selera,1,"(judul bagian, dibuang)",,,,
+terigu campuran air,1,terigu campuran air,terigu campuran air,terigu campuran air,-,terigu campuran air
+bahan adonan,1,"(judul bagian, dibuang)",,,,
+rebon tawar,1,rebon tawar,rebon tawar,rebon tawar,-,rebon tawar
+bawang merah halus,1,bawang merah halus,bawang merah,bawang merah,-,bawang merah
+nori tabur spicy,1,nori tabur spicy,nori tabur spicy,nori tabur spicy,-,nori tabur spicy
+topping nori tabur spicy,1,"(judul bagian, dibuang)",,,,
+bubuk udang,1,bubuk udang,bubuk udang,bubuk udang,-,bubuk udang
+nasi kari uduk,1,nasi kari uduk,nasi kari uduk,nasi kari uduk,awalan token kanonik,nasi
+bahan kerak telur,1,"(judul bagian, dibuang)",,,,
+ketan dari olahan ketan tumis,1,ketan olahan ketan tumis,ketan olahan ketan tumis,ketan olahan ketan tumis,-,ketan olahan ketan tumis
+serundeng abon,1,serundeng abon,serundeng abon,serundeng abon,-,serundeng abon
+udang rebon kering,1,udang rebon kering,udang rebon,udang rebon,awalan token kanonik,udang
+bumbu putih,1,bumbu putih,bumbu,bumbu,-,bumbu
+bisa tambah garam kalau udang rebonnya tawar,1,tambah garam kalau udang rebonnya tawar,tambah garam kalau udang rebonnya tawar,tambah garam kalau udang rebonnya tawar,-,tambah garam kalau udang rebonnya tawar
+cabe keriting potong serong,1,cabai keriting potong serong,cabai keriting potong serong,cabai keriting potong serong,awalan token kanonik,cabai keriting
+cabai iris,1,cabai iris,cabai,cabai,-,cabai
+bawang putih iris,1,bawang putih iris,bawang putih,bawang putih,-,bawang putih
+beras ketan yang sudah direndam selama jam lebih,1,beras ketan direndam selama jam lebih,beras ketan direndam selama jam lebih,beras ketan direndam selama jam lebih,awalan token kanonik,beras ketan
+ebi sangrai yang telah dihaluskan untuk setiap telur,1,ebi sangrai dihaluskan telur,ebi sangrai dihaluskan telur,ebi sangrai dihaluskan telur,awalan token kanonik,ebi
+kaldu jamur untuk setiap telur,1,kaldu jamur telur,kaldu jamur telur,kaldu jamur telur,awalan token kanonik,kaldu jamur
+kencur segar,1,kencur segar,kencur,kencur,-,kencur
+kacang tanah goreng matang,1,kacang tanah goreng matang,kacang tanah,kacang tanah,-,kacang tanah
+terong lalap hijau,1,terung lalap hijau,terung lalap hijau,terung lalap hijau,awalan token kanonik,terung
+bumbu kacang medok,1,bumbu kacang medok,bumbu kacang medok,bumbu kacang medok,awalan token kanonik,bumbu
+terasi bakar matang,1,terasi bakar matang,terasi,terasi,-,terasi
+air asam jawa asam jawa tanpa biji,1,air asam jawa asam jawa biji,air asam jawa asam jawa biji,air asam jawa asam jawa biji,awalan token kanonik,air asam jawa
+bawang putih besar,1,bawang putih besar,bawang putih,bawang putih,-,bawang putih
+jeruk limo utk kucuran,1,jeruk limo utk kucuran,jeruk limo utk kucuran,jeruk limo utk kucuran,-,jeruk limo utk kucuran
+terasi bubuk,1,terasi bubuk,terasi,terasi,-,terasi
+bubuk bawang putih,1,bubuk bawang putih,bubuk bawang putih,bubuk bawang putih,-,bubuk bawang putih
+bahan penyedap,1,"(judul bagian, dibuang)",,,,
+terong hijau,1,terung hijau,terung,terung,-,terung
+kacang roay,1,kacang roay,kacang roay,kacang roay,awalan token kanonik,kacang
+timun ukuran sedang,1,mentimun ukuran sedang,mentimun ukuran sedang,mentimun ukuran sedang,awalan token kanonik,mentimun
+terasi opsional,1,terasi opsional,terasi,terasi,-,terasi
+buncis kacang panjang,1,buncis kacang panjang,buncis,buncis,-,buncis
+secukup nya daun melinjo daun so,1,secukup nya daun melinjo daun so,secukup nya daun melinjo daun so,secukup nya daun melinjo daun so,-,secukup nya daun melinjo daun so
+labu yang sedang besar nya,1,labu sedang besar nya,labu,labu,-,labu
+ibu jari,1,ibu jari,ibu jari,ibu jari,-,ibu jari
+daun salam segar,1,daun salam segar,daun salam,daun salam,-,daun salam
+daun labu,1,daun labu,daun labu,daun labu,-,daun labu
+terong ungu,1,terung ungu,terung,terung,-,terung
+kaldu bubuk bisa ditambah gula kalo suka,1,kaldu bubuk ditambah gula kalo suka,kaldu bubuk ditambah gula kalo suka,kaldu bubuk ditambah gula kalo suka,awalan token kanonik,kaldu bubuk
+santan encer fibercreme,1,santan encer fibercreme,santan encer fibercreme,santan encer fibercreme,awalan token kanonik,santan
+daun melinjo secukupnya,1,daun melinjo secukupnya,daun melinjo secukupnya,daun melinjo secukupnya,-,daun melinjo secukupnya
+labu siam besar,1,labu siam besar,labu siam,labu siam,-,labu siam
+labu kuning ukuran sedang beratnya mungkin sekitar gr,1,labu kuning ukuran sedang beratnya mungkin gr,labu kuning ukuran sedang beratnya mungkin gr,labu kuning ukuran sedang beratnya mungkin gr,awalan token kanonik,labu kuning
+bumbu lodeh selera kobe,1,bumbu lodeh selera kobe,bumbu lodeh selera kobe,bumbu lodeh selera kobe,awalan token kanonik,bumbu
+pete kupas,1,petai kupas,petai,petai,-,petai
+tempe daun,1,tempe daun,tempe daun,tempe daun,awalan token kanonik,tempe
+bumbu instan lodeh,1,bumbu instan lodeh,bumbu instan lodeh,bumbu instan lodeh,awalan token kanonik,bumbu
+sentir,1,sentir,sentir,sentir,-,sentir
+tempe semangit,1,tempe semangit,tempe semangit,tempe semangit,awalan token kanonik,tempe
+udang dawu pakai ebi bubuk langsung juga sama gurih,1,udang dawu pakai ebi bubuk langsung sama gurih,udang dawu pakai ebi bubuk langsung sama gurih,udang dawu pakai ebi bubuk langsung sama gurih,awalan token kanonik,udang
+santan instan santan dari kelapa,1,santan instan santan kelapa,santan instan santan kelapa,santan instan santan kelapa,awalan token kanonik,santan instan
+teri medan dan teri nasi cuci bersih,1,teri medan; teri nasi cuci bersih,teri medan; teri nasi,teri medan; teri nasi,-; -,teri medan; teri nasi
+jantung pisang pilih yang masih muda dan segar,1,jantung pisang pilih muda; segar,jantung pisang pilih muda; segar,jantung pisang pilih muda; segar,awalan token kanonik; -,jantung pisang; segar
+cabai merah keriting besar,1,cabai merah keriting besar,cabai merah keriting,cabai merah keriting,-,cabai merah keriting
+tempe potong dadu,1,tempe potong dadu,tempe potong dadu,tempe potong dadu,awalan token kanonik,tempe
+bumbu lodeh instan,1,bumbu lodeh instan,bumbu lodeh instan,bumbu lodeh instan,awalan token kanonik,bumbu
+terong potong dadu,1,terung potong dadu,terung potong dadu,terung potong dadu,awalan token kanonik,terung
+garam jika diperlukan,1,garam diperlukan,garam,garam,-,garam
+vanila cair,1,vanila cair,vanila cair,vanila cair,-,vanila cair
+ragi instant,1,ragi instant,ragi,ragi,-,ragi
+selai sarikaya,1,selai sarikaya,selai sarikaya,selai sarikaya,-,selai sarikaya
+naga lumatkan,1,naga lumatkan,naga lumatkan,naga lumatkan,-,naga lumatkan
+chocomory coklat,1,chocomory cokelat,chocomory cokelat,chocomory cokelat,-,chocomory cokelat
+pewarna merah muda,1,pewarna merah muda,pewarna,pewarna,-,pewarna
+selai coklat dan keju spread,1,selai cokelat; keju spread,selai cokelat; keju spread,selai cokelat; keju spread,-; -,selai cokelat; keju spread
+cetakan kue nona manis,1,cetakan kue nona manis,cetakan kue nona manis,cetakan kue nona manis,-,cetakan kue nona manis
+isian coklat,1,isian cokelat,isian cokelat,isian cokelat,-,isian cokelat
+isian keju,1,isian keju,isian keju,isian keju,-,isian keju
+dcc,1,dcc,dcc,dcc,-,dcc
+bahan kulit b,1,"(judul bagian, dibuang)",,,,
+bahan kulit a,1,"(judul bagian, dibuang)",,,,
+terigu pro sedang serbaguna,1,terigu pro sedang serbaguna,terigu pro sedang serbaguna,terigu pro sedang serbaguna,-,terigu pro sedang serbaguna
+dcc untuk isian,1,dcc isian,dcc isian,dcc isian,-,dcc isian
+isian matcha,1,isian matcha,isian,isian,-,isian
+x indomilk kental manis creamy matcha,1,x indomilk kental manis creamy matcha,x indomilk kental manis creamy matcha,x indomilk kental manis creamy matcha,rapidfuzz ratio 97,indomilk kental manis creamy matcha
+adonan kulit,1,adonan kulit,adonan kulit,adonan kulit,-,adonan kulit
+kacang hijau rebus,1,kacang hijau rebus,kacang hijau,kacang hijau,-,kacang hijau
+emulsifier,1,emulsifier,emulsifier,emulsifier,-,emulsifier
+selai coklat,1,selai cokelat,selai cokelat,selai cokelat,-,selai cokelat
+margarin cairkan,1,margarin cairkan,margarin cairkan,margarin cairkan,awalan token kanonik,margarin
+selai kurma,1,selai kurma,selai kurma,selai kurma,-,selai kurma
+pasta red velvet,1,pasta red velvet,pasta red velvet,pasta red velvet,-,pasta red velvet
+susu,1,susu,susu,susu,-,susu
+mozzarella,1,mozzarella,mozzarella,mozzarella,-,mozzarella
+pucuk ubi jalar,1,pucuk ubi jalar,pucuk ubi jalar,pucuk ubi jalar,-,pucuk ubi jalar
+kedondong,1,kedondong,kedondong,kedondong,-,kedondong
+mangga mengkal,1,mangga mengkal,mangga mengkal,mangga mengkal,-,mangga mengkal
+bahan bumbu,1,"(judul bagian, dibuang)",,,,
+petis udang sesuai selera,1,petis udang sesuai selera,petis udang sesuai selera,petis udang sesuai selera,awalan token kanonik,petis udang
+gula jawa cair,1,gula jawa cair,gula jawa,gula jawa,-,gula jawa
+pisang batu muda,1,pisang batu muda,pisang batu muda,pisang batu muda,-,pisang batu muda
+bawang putih iris goreng,1,bawang putih iris goreng,bawang putih,bawang putih,-,bawang putih
+genggan kol ungu,1,genggan kol ungu,genggan kol ungu,genggan kol ungu,-,genggan kol ungu
+peria udang,1,peria udang,peria udang,peria udang,-,peria udang
+isian rujak,1,isian rujak,isian rujak,isian rujak,-,isian rujak
+nenas,1,nanas,nanas,nanas,-,nanas
+lontong potong,1,lontong potong,lontong potong,lontong potong,awalan token kanonik,lontong
+timun cacah,1,mentimun cacah,mentimun cacah,mentimun cacah,awalan token kanonik,mentimun
+tahu putih potong goreng,1,tahu putih potong goreng,tahu putih potong goreng,tahu putih potong goreng,awalan token kanonik,tahu
+latoh,1,latoh,latoh,latoh,-,latoh
+tempe potong goreng,1,tempe potong goreng,tempe potong goreng,tempe potong goreng,awalan token kanonik,tempe
+bayam besar,1,bayam besar,bayam,bayam,-,bayam
+petis udang biasa,1,petis udang biasa,petis udang,petis udang,-,petis udang
+pisang klutuk muda,1,pisang klutuk muda,pisang klutuk muda,pisang klutuk muda,-,pisang klutuk muda
+petis udang super,1,petis udang super,petis udang super,petis udang super,awalan token kanonik,petis udang
+cambah rebus,1,cambah rebus,cambah rebus,cambah rebus,-,cambah rebus
+jamur enoki,1,jamur enoki,jamur enoki,jamur enoki,-,jamur enoki
+cingur sapi kikil sapi yg tebal,1,cingur sapi kikil sapi yg tebal,cingur sapi kikil sapi yg tebal,cingur sapi kikil sapi yg tebal,awalan token kanonik,cingur sapi
+pelengkap krupuk,1,"(judul bagian, dibuang)",,,,
+petis udang bisa di pakai beberapa kali,1,petis udang pakai beberapa kali,petis udang pakai beberapa kali,petis udang pakai beberapa kali,awalan token kanonik,petis udang
+kecil terasi,1,kecil terasi,terasi,terasi,-,terasi
+tahu putih goreng,1,tahu putih goreng,tahu,tahu,-,tahu
+nanas dan bengkoang,1,nanas; bengkuang,nanas; bengkuang,nanas; bengkuang,-; -,nanas; bengkuang
+toge rebus,1,taoge rebus,taoge,taoge,-,taoge
+sayur sawi,1,sayur sawi,sayur sawi,sayur sawi,awalan token kanonik,sayur
+bawang putih goreng dari bawang putih di iris tipis lalu di goreng hingga garing atau kuning kecoklatan,1,bawang putih goreng bawang putih iris tipis lalu goreng hingga garing; kuning kecoklatan,bawang putih goreng bawang putih iris tipis lalu goreng hingga garing; kuning kecoklatan,bawang putih goreng bawang putih iris tipis lalu goreng hingga garing; kuning kecoklatan,awalan token kanonik; -,bawang putih; kuning kecoklatan
+makan garam,1,makan garam,makan garam,makan garam,-,makan garam
+petis merah,1,petis merah,petis,petis,-,petis
+bumbu buat merebus cingur,1,bumbu buat merebus cingur,bumbu buat merebus cingur,bumbu buat merebus cingur,awalan token kanonik,bumbu
+saos kacang,1,saus kacang,saus,saus,-,saus
+petis udang hitam kwalitas bagus,1,petis udang hitam kualitas bagus,petis udang hitam kualitas bagus,petis udang hitam kualitas bagus,awalan token kanonik,petis udang
+camba,1,camba,camba,camba,-,camba
+lontong ketupat nasi,1,lontong ketupat nasi,lontong ketupat nasi,lontong ketupat nasi,awalan token kanonik,lontong
+pisang klutuk,1,pisang klutuk,pisang klutuk,pisang klutuk,-,pisang klutuk
+cingur kulit sapi,1,cingur kulit sapi,cingur kulit sapi,cingur kulit sapi,awalan token kanonik,cingur
+gula merah ukuran kecil,1,gula merah ukuran kecil,gula merah ukuran kecil,gula merah ukuran kecil,awalan token kanonik,gula merah
+gula merah gula kelapa,1,gula merah gula kelapa,gula merah gula kelapa,gula merah gula kelapa,awalan token kanonik,gula merah
+timun dipakai secukupnya,1,mentimun dipakai secukupnya,mentimun,mentimun,-,mentimun
+pisang keluthuk,1,pisang keluthuk,pisang keluthuk,pisang keluthuk,-,pisang keluthuk
+cambah,1,cambah,cambah,cambah,-,cambah
+krupuk rujak,1,krupuk rujak,krupuk rujak,krupuk rujak,awalan token kanonik,krupuk
+cingur rebus dan goreng,1,cingur rebus; goreng,cingur; goreng,cingur; goreng,-; -,cingur; goreng
+pucuk garam,1,pucuk garam,pucuk garam,pucuk garam,-,pucuk garam
+pepaya mengkal,1,pepaya mengkal,pepaya mengkal,pepaya mengkal,-,pepaya mengkal
+pencit,1,pencit,pencit,pencit,-,pencit
+jambu klotok,1,jambu klotok,jambu klotok,jambu klotok,-,jambu klotok
+kcg panjang,1,kcg panjang,kcg panjang,kcg panjang,-,kcg panjang
+kunyit bubuk dan garam,1,kunyit bubuk; garam,kunyit; garam,kunyit; garam,-; -,kunyit; garam
+penyedap micin secukupnya,1,penyedap micin secukupnya,penyedap micin secukupnya,penyedap micin secukupnya,awalan token kanonik,penyedap
+timun kecil,1,mentimun kecil,mentimun,mentimun,-,mentimun
+besar asam jawa air panas,1,besar asam jawa air panas,besar asam jawa air panas,besar asam jawa air panas,-,besar asam jawa air panas
+kulit sapi bersihkan,1,kulit sapi bersihkan,kulit sapi bersihkan,kulit sapi bersihkan,-,kulit sapi bersihkan
+rawit aku skip,1,rawit aku skip,rawit aku skip,rawit aku skip,awalan token kanonik,rawit
+daging fillet ayam,1,daging fillet ayam,daging fillet ayam,daging fillet ayam,awalan token kanonik,daging
+filet ikan patin,1,filet ikan patin,filet ikan patin,filet ikan patin,-,filet ikan patin
+stik es bambu tipis serai,1,stik es bambu tipis serai,stik es bambu tipis serai,stik es bambu tipis serai,-,stik es bambu tipis serai
+udang kupas,1,udang kupas,udang,udang,-,udang
+parutan kelapa muda,1,parutan kelapa muda,parutan kelapa muda,parutan kelapa muda,-,parutan kelapa muda
+serai bagian dalam,1,serai bagian,serai bagian,serai bagian,awalan token kanonik,serai
+terong sambal matah,1,terung sambal matah,terung sambal matah,terung sambal matah,awalan token kanonik,terung
+nasi kuning,1,nasi kuning,nasi kuning,nasi kuning,awalan token kanonik,nasi
+cabai rawit goreng,1,cabai rawit goreng,cabai rawit,cabai rawit,-,cabai rawit
+sayur urap,1,sayur urap,sayur urap,sayur urap,awalan token kanonik,sayur
+ikan tuna fillet,1,ikan tuna fillet,ikan tuna fillet,ikan tuna fillet,awalan token kanonik,ikan
+bumbu base genep khas bali,1,bumbu base genep khas bali,bumbu base genep khas bali,bumbu base genep khas bali,awalan token kanonik,bumbu
+daging paha fillet,1,daging paha fillet,daging paha fillet,daging paha fillet,awalan token kanonik,daging
+chopper untuk menggiling bahan,1,chopper menggiling bahan,chopper menggiling bahan,chopper menggiling bahan,-,chopper menggiling bahan
+bahan sate lilit,1,"(judul bagian, dibuang)",,,,
+daun bawang pre,1,daun bawang pre,daun bawang pre,daun bawang pre,awalan token kanonik,daun bawang
+alat yang dipakai,1,alat dipakai,alat,alat,-,alat
+es krim,1,es krim,es krim,es krim,-,es krim
+saus sambal campur dengan sedikit air,1,saus sambal campur sedikit air,saus sambal campur sedikit air,saus sambal campur sedikit air,awalan token kanonik,saus sambal
+mie instan rebus,1,mi instan rebus,mi instan,mi instan,awalan token kanonik,mi
+cabai rawit campur,1,cabai rawit campur,cabai rawit,cabai rawit,-,cabai rawit
+tempe ukuran sedang,1,tempe ukuran sedang,tempe ukuran sedang,tempe ukuran sedang,awalan token kanonik,tempe
+serai besar,1,serai besar,serai,serai,-,serai
+paha ayam giling,1,paha ayam giling,paha ayam,paha ayam,-,paha ayam
+kelapa muda parut,1,kelapa muda parut,kelapa muda parut,kelapa muda parut,awalan token kanonik,kelapa
+tusuk sate sereh,1,tusuk satai serai,tusuk satai serai,tusuk satai serai,-,tusuk satai serai
+bumbu base gede,1,bumbu base gede,bumbu base gede,bumbu base gede,awalan token kanonik,bumbu
+serai untuk lilitan,1,serai lilitan,serai lilitan,serai lilitan,awalan token kanonik,serai
+kencur bubuk,1,kencur bubuk,kencur,kencur,-,kencur
+base genep,1,base genep,base genep,base genep,-,base genep
+base wangen,1,base wangen,base wangen,base wangen,-,base wangen
+jahe cm,1,jahe cm,jahe,jahe,-,jahe
+olesan,1,olesan,olesan,olesan,-,olesan
+bumbu sisa ungkep ayam,1,bumbu sisa ungkep ayam,bumbu sisa ungkep ayam,bumbu sisa ungkep ayam,awalan token kanonik,bumbu
+jeruk nipis garam buat cuci ayam,1,jeruk nipis garam buat cuci ayam,jeruk nipis garam buat cuci ayam,jeruk nipis garam buat cuci ayam,awalan token kanonik,jeruk nipis
+ayam kampung muda,1,ayam kampung muda,ayam kampung,ayam kampung,-,ayam kampung
+bumbu marinasi ayam,1,bumbu marinasi ayam,bumbu marinasi ayam,bumbu marinasi ayam,awalan token kanonik,bumbu
+bumbu penyedap,1,bumbu penyedap,bumbu,bumbu,-,bumbu
+lada hitam,1,lada hitam,lada hitam,lada hitam,awalan token kanonik,lada
+paha ayam ayam,1,paha ayam ayam,paha ayam ayam,paha ayam ayam,awalan token kanonik,paha ayam
+cabai merah teropong,1,cabai merah teropong,cabai merah teropong,cabai merah teropong,awalan token kanonik,cabai merah
+cabe kering,1,cabai kering,cabai,cabai,-,cabai
+kara,1,kara,kara,kara,-,kara
+gula aren semut,1,gula aren semut,gula aren semut,gula aren semut,awalan token kanonik,gula aren
+ayam tege,1,ayam tege,ayam tege,ayam tege,awalan token kanonik,ayam
+sayap ayam,1,sayap ayam,sayap ayam,sayap ayam,-,sayap ayam
+bumbu ungkep,1,bumbu ungkep,bumbu,bumbu,-,bumbu
+ayam negeri,1,ayam negeri,ayam negeri,ayam negeri,awalan token kanonik,ayam
+air untuk mengungkep ayam,1,air mengungkep ayam,air mengungkep ayam,air mengungkep ayam,awalan token kanonik,air
+i jeruk nipis,1,i jeruk nipis,i jeruk nipis,i jeruk nipis,rapidfuzz ratio 93,air jeruk nipis
+garam sesuaikan,1,garam sesuaikan,garam,garam,-,garam
+kaldu ayam bubuk kaldu jamur,1,kaldu ayam bubuk kaldu jamur,kaldu ayam bubuk kaldu jamur,kaldu ayam bubuk kaldu jamur,awalan token kanonik,kaldu ayam
+cabai merah keriting tanpa tangkai,1,cabai merah keriting tangkai,cabai merah keriting tangkai,cabai merah keriting tangkai,awalan token kanonik,cabai merah keriting
+santan instan ml air,1,santan instan ml air,santan instan ml air,santan instan ml air,awalan token kanonik,santan instan
+cabe merah besar buang bijinya,1,cabai merah besar buang bijinya,cabai merah besar buang bijinya,cabai merah besar buang bijinya,awalan token kanonik,cabai merah
+kemiri sangrai dlu,1,kemiri sangrai dlu,kemiri sangrai dlu,kemiri sangrai dlu,awalan token kanonik,kemiri
+jagung semi,1,jagung semi,jagung semi,jagung semi,awalan token kanonik,jagung
+steamboat,1,steamboat,steamboat,steamboat,-,steamboat
+wortel ukuran kecil,1,wortel ukuran kecil,wortel ukuran kecil,wortel ukuran kecil,awalan token kanonik,wortel
+bawang putih ukuran besar,1,bawang putih ukuran besar,bawang putih ukuran besar,bawang putih ukuran besar,awalan token kanonik,bawang putih
+sei sapi homemade,1,sei sapi homemade,sei sapi homemade,sei sapi homemade,awalan token kanonik,sei sapi
+nasi yg baru matang,1,nasi yg baru matang,nasi yg baru matang,nasi yg baru matang,awalan token kanonik,nasi
+cabe keriting hijau,1,cabai keriting hijau,cabai keriting,cabai keriting,-,cabai keriting
+sei sapi yang bentuknya seperti sosis,1,sei sapi bentuknya sosis,sei sapi bentuknya sosis,sei sapi bentuknya sosis,awalan token kanonik,sei sapi
+daun pepaya jepang,1,daun pepaya jepang,daun pepaya jepang,daun pepaya jepang,-,daun pepaya jepang
+all purpose seasoning,1,all purpose seasoning,all purpose seasoning,all purpose seasoning,-,all purpose seasoning
+daging brisket,1,daging brisket,daging brisket,daging brisket,awalan token kanonik,daging
+tumis kangkung buncis,1,tumis kangkung buncis,tumis kangkung buncis,tumis kangkung buncis,-,tumis kangkung buncis
+besar laos iris tipis,1,besar laos iris tipis,besar laos iris tipis,besar laos iris tipis,-,besar laos iris tipis
+bawang putih parut,1,bawang putih parut,bawang putih parut,bawang putih parut,awalan token kanonik,bawang putih
+beras cuci bersih,1,beras cuci bersih,beras,beras,-,beras
+telur scrambble eggs,1,telur scrambble eggs,telur scrambble eggs,telur scrambble eggs,awalan token kanonik,telur
+cabe rawit campur,1,cabai rawit campur,cabai rawit,cabai rawit,-,cabai rawit
+jahe parut,1,jahe parut,jahe parut,jahe parut,awalan token kanonik,jahe
+evoo,1,evoo,evoo,evoo,-,evoo
+halawa kaldu rasa sapi,1,halawa kaldu rasa sapi,halawa kaldu rasa sapi,halawa kaldu rasa sapi,-,halawa kaldu rasa sapi
+dried oregano,1,dried oregano,dried oregano,dried oregano,-,dried oregano
+classic dry rub,1,classic dry rub,classic dry rub,classic dry rub,-,classic dry rub
+ground black pepper,1,ground black pepper,ground black pepper,ground black pepper,-,ground black pepper
+daun jeruk iris tipis,1,daun jeruk iris tipis,daun jeruk,daun jeruk,-,daun jeruk
+sei sapi siap masak potong tipis,1,sei sapi siap masak potong tipis,sei sapi siap masak potong tipis,sei sapi siap masak potong tipis,awalan token kanonik,sei sapi
+bumbu dasar kuning,1,bumbu dasar kuning,bumbu dasar kuning,bumbu dasar kuning,awalan token kanonik,bumbu dasar
+air jeruk lemon nipis,1,air jeruk lemon nipis,air jeruk lemon nipis,air jeruk lemon nipis,awalan token kanonik,air
+kencur kupas,1,kencur kupas,kencur,kencur,-,kencur
+cabe besar,1,cabai besar,cabai,cabai,-,cabai
+cabe besar ijo,1,cabai besar ijo,cabai besar ijo,cabai besar ijo,awalan token kanonik,cabai
+nasi dingin,1,nasi dingin,nasi,nasi,-,nasi
+sawi caisim,1,sawi caisim,sawi caisim,sawi caisim,-,sawi caisim
+gula merah iris,1,gula merah iris,gula merah,gula merah,-,gula merah
+kecap manis indofood gr,1,kecap manis indofood gr,kecap manis indofood gr,kecap manis indofood gr,awalan token kanonik,kecap manis
+daging sapi sisa sate,1,daging sapi sisa satai,daging sapi sisa satai,daging sapi sisa satai,awalan token kanonik,daging sapi
+tomat merah kecil,1,tomat merah kecil,tomat,tomat,-,tomat
+bone broth sapi,1,bone broth sapi,bone broth sapi,bone broth sapi,-,bone broth sapi
+bahan sambal roa,1,"(judul bagian, dibuang)",,,,
+tomat ukuran kecil,1,tomat ukuran kecil,tomat ukuran kecil,tomat ukuran kecil,awalan token kanonik,tomat
+ikan roa asap,1,ikan roa asap,ikan roa asap,ikan roa asap,awalan token kanonik,ikan
+tomat potong,1,tomat potong,tomat potong,tomat potong,awalan token kanonik,tomat
+sledri,1,sledri,sledri,sledri,rapidfuzz ratio 92,seledri
+garam secukupnya sesuai selera,1,garam secukupnya sesuai selera,garam secukupnya sesuai selera,garam secukupnya sesuai selera,awalan token kanonik,garam
+bahan bubur,1,"(judul bagian, dibuang)",,,,
+bumbu halus kuah,1,"(judul bagian, dibuang)",,,,
+cakwe,1,cakwe,cakwe,cakwe,-,cakwe
+sambel kecap asin irisan rawit,1,sambal kecap asin irisan rawit,sambal kecap asin irisan rawit,sambal kecap asin irisan rawit,awalan token kanonik,sambal
+telur pitan,1,telur pitan,telur pitan,telur pitan,awalan token kanonik,telur
+kulit pangsit,1,kulit pangsit,kulit pangsit,kulit pangsit,-,kulit pangsit
+kaldu udang,1,kaldu udang,kaldu udang,kaldu udang,awalan token kanonik,kaldu
+minyak bawang putih,1,minyak bawang putih,minyak bawang putih,minyak bawang putih,awalan token kanonik,minyak
+cabe rawit ditambah kecap asin,1,cabai rawit ditambah kecap asin,cabai rawit,cabai rawit,-,cabai rawit
+bumbu halus untuk kuah ayam,1,"(judul bagian, dibuang)",,,,
+pelengkap telur rebus daun bawang seledri bawang goreng kerupuk sambal kecap manis,1,"(judul bagian, dibuang)",,,,
+saus raja rasa,1,saus raja rasa,saus raja rasa,saus raja rasa,-,saus raja rasa
+ayam suwir,1,ayam suwir,ayam,ayam,-,ayam
+sambal terasi goreng,1,sambal terasi goreng,sambal terasi,sambal terasi,-,sambal terasi
+air kaldu karena di bumbu instan nya sudah komplit rasa gurih,1,air kaldu bumbu instan nya komplet rasa gurih,air kaldu bumbu instan nya komplet rasa gurih,air kaldu bumbu instan nya komplet rasa gurih,awalan token kanonik,air
+lonjong gambas iris dadu kecil,1,lonjong gambas iris dadu kecil,lonjong gambas iris dadu kecil,lonjong gambas iris dadu kecil,-,lonjong gambas iris dadu kecil
+kacang panjang iris tipis,1,kacang panjang iris tipis,kacang panjang,kacang panjang,-,kacang panjang
+kangkung rajang halus,1,kangkung rajang halus,kangkung,kangkung,-,kangkung
+bubbor paddas instan bumbu instan,1,bubbor paddas instan bumbu instan,bubbor paddas instan bumbu instan,bubbor paddas instan bumbu instan,-,bubbor paddas instan bumbu instan
+labu kuning iris dadu kecil,1,labu kuning iris dadu kecil,labu kuning,labu kuning,-,labu kuning
+air biasa,1,air biasa,air,air,-,air
+telur onsen,1,telur onsen,telur onsen,telur onsen,awalan token kanonik,telur
+minyak bawang putih goreng,1,minyak bawang putih goreng,minyak bawang putih goreng,minyak bawang putih goreng,awalan token kanonik,minyak
+daging giling cincang masak semur,1,daging giling cincang masak semur,daging giling cincang masak semur,daging giling cincang masak semur,awalan token kanonik,daging
+singkah uhut,1,singkah uhut,singkah uhut,singkah uhut,-,singkah uhut
+lengkuas muda,1,lengkuas muda,lengkuas,lengkuas,-,lengkuas
+kikil,1,kikil,kikil,kikil,-,kikil
+sekitar juhu singkah umbut,1,juhu singkah umbut,juhu singkah umbut,juhu singkah umbut,-,juhu singkah umbut
+cabe kriting,1,cabai kriting,cabai kriting,cabai kriting,rapidfuzz ratio 96,cabai keriting
+kacang panjang potong potong,1,kacang panjang potong potong,kacang panjang potong potong,kacang panjang potong potong,awalan token kanonik,kacang panjang
+kepala ikan patin,1,kepala ikan patin,kepala ikan patin,kepala ikan patin,-,kepala ikan patin
+ikan kakap resep asli ikan patin,1,ikan kakap resep asli ikan patin,ikan kakap resep asli ikan patin,ikan kakap resep asli ikan patin,awalan token kanonik,ikan kakap
+sambel terasi,1,sambal terasi,sambal terasi,sambal terasi,-,sambal terasi
+terong asam resep asli,1,terung asam resep asli,terung asam resep asli,terung asam resep asli,awalan token kanonik,terung asam
+umbut yg sudah disiangi penjual,1,umbut yg disiangi penjual,umbut yg disiangi penjual,umbut yg disiangi penjual,-,umbut yg disiangi penjual
+cm lengkuas,1,cm lengkuas,cm lengkuas,cm lengkuas,-,cm lengkuas
+penyedap rasa vetsin jika berkenan,1,penyedap rasa vetsin berkenan,penyedap rasa vetsin berkenan,penyedap rasa vetsin berkenan,awalan token kanonik,penyedap rasa
+butir kemiri,1,butir kemiri,butir kemiri,butir kemiri,-,butir kemiri
+cm kunyit,1,cm kunyit,cm kunyit,cm kunyit,-,cm kunyit
+umbut,1,umbut,umbut,umbut,-,umbut
+siung bawang putih,1,siung bawang putih,siung bawang putih,siung bawang putih,-,siung bawang putih
+ikan ekorbahasa daerah,1,ikan ekorbahasa daerah,ikan ekorbahasa daerah,ikan ekorbahasa daerah,awalan token kanonik,ikan
+siung bawang merah,1,siung bawang merah,siung bawang merah,siung bawang merah,-,siung bawang merah
+ruas jari kelingking jahe,1,ruas jari kelingking jahe,ruas jari kelingking jahe,ruas jari kelingking jahe,-,ruas jari kelingking jahe
+umbut latung rotan,1,umbut latung rotan,umbut latung rotan,umbut latung rotan,-,umbut latung rotan
+vetsin,1,vetsin,vetsin,vetsin,-,vetsin
+umbut kelapa sawit,1,umbut kelapa sawit,umbut kelapa sawit,umbut kelapa sawit,-,umbut kelapa sawit
+tulangan sapi ayam pakai ceker sayap,1,tulangan sapi ayam pakai ceker sayap,tulangan sapi ayam pakai ceker sayap,tulangan sapi ayam pakai ceker sayap,-,tulangan sapi ayam pakai ceker sayap
+kacang panjan,1,kacang panjan,kacang panjan,kacang panjan,rapidfuzz ratio 96,kacang panjang
+cabe merah kering,1,cabai merah kering,cabai merah,cabai merah,-,cabai merah
+labu kuning secukupnya,1,labu kuning secukupnya,labu kuning,labu kuning,-,labu kuning
+lembat daun salam,1,lembat daun salam,lembat daun salam,lembat daun salam,-,lembat daun salam
+gegentil,1,gegentil,gegentil,gegentil,-,gegentil
+wortel rebus,1,wortel rebus,wortel,wortel,-,wortel
+kuning telur bebek matang,1,kuning telur bebek matang,kuning telur,kuning telur,-,kuning telur
+kapulaga hijau,1,kapulaga hijau,kapulaga,kapulaga,-,kapulaga
+bawang merah goreng bawang putih goreng,1,bawang merah goreng bawang putih goreng,bawang merah goreng bawang putih goreng,bawang merah goreng bawang putih goreng,awalan token kanonik,bawang merah
+bahan aromatik,1,"(judul bagian, dibuang)",,,,
+gegalit,1,gegalit,gegalit,gegalit,-,gegalit
+bihun jagung,1,bihun jagung,bihun jagung,bihun jagung,-,bihun jagung
+ayam goreng kuning,1,ayam goreng kuning,ayam,ayam,-,ayam
+kacang,1,kacang,kacang,kacang,-,kacang
+geganti kenari,1,geganti kenari,kenari,kenari,-,kenari
+magi ayam,1,magi ayam,magi ayam,magi ayam,-,magi ayam
+sdr pala parut,1,sdr pala parut,sdr pala parut,sdr pala parut,-,sdr pala parut
+air kaldu ayam,1,air kaldu ayam,air kaldu ayam,air kaldu ayam,awalan token kanonik,air
+limau kuit,1,limau kuit,limau kuit,limau kuit,-,limau kuit
+soun rendam dgn air hangat,1,soun rendam dgn air hangat,soun rendam dgn air hangat,soun rendam dgn air hangat,awalan token kanonik,soun
+susu bubuk larutkan dengan sedikit air,1,susu bubuk larutkan sedikit air,susu bubuk larutkan sedikit air,susu bubuk larutkan sedikit air,awalan token kanonik,susu bubuk
+kapolaga,1,kapolaga,kapolaga,kapolaga,-,kapolaga
+perkedel,1,perkedel,perkedel,perkedel,-,perkedel
+garam kaldu bubuk,1,garam kaldu bubuk,garam kaldu bubuk,garam kaldu bubuk,awalan token kanonik,garam
+kelopak bunga lawang,1,kelopak bunga lawang,kelopak bunga lawang,kelopak bunga lawang,-,kelopak bunga lawang
+lokcang,1,lokcang,lokcang,lokcang,-,lokcang
+minyak untuk menggoreng ayam,1,minyak menggoreng ayam,minyak menggoreng ayam,minyak menggoreng ayam,awalan token kanonik,minyak
+tomat opsional,1,tomat opsional,tomat,tomat,-,tomat
+bihun rebus tiriskan,1,bihun rebus tiriskan,bihun rebus tiriskan,bihun rebus tiriskan,-,bihun rebus tiriskan
+isian soto,1,isian soto,isian soto,isian soto,-,isian soto
+jeruk nipis iris iris kecil,1,jeruk nipis iris iris kecil,jeruk nipis,jeruk nipis,-,jeruk nipis
+sohun rendam hingga lunak,1,sohun rendam hingga lunak,sohun rendam hingga lunak,sohun rendam hingga lunak,-,sohun rendam hingga lunak
+daging dada ayam,1,daging dada ayam,daging dada ayam,daging dada ayam,awalan token kanonik,daging
+daun bawang prei iris agak besar,1,daun bawang prei iris besar,daun bawang,daun bawang,-,daun bawang
+bamer goreng,1,bamer goreng,bamer,bamer,-,bamer
+bihun,1,bihun,bihun,bihun,-,bihun
+pengaruh kuah,1,pengaruh kuah,pengaruh kuah,pengaruh kuah,-,pengaruh kuah
+bunga sisir,1,bunga sisir,bunga sisir,bunga sisir,-,bunga sisir
+wortel ukuran besar,1,wortel ukuran besar,wortel ukuran besar,wortel ukuran besar,awalan token kanonik,wortel
+kepala ayam,1,kepala ayam,kepala ayam,kepala ayam,-,kepala ayam
+ayam petelur,1,ayam petelur,ayam petelur,ayam petelur,awalan token kanonik,ayam
+bumbu yang di haluskan,1,"(judul bagian, dibuang)",,,,
+sere geprek,1,serai geprek,serai,serai,-,serai
+penyedap rasa asatu rose brand,1,penyedap rasa asatu rose brand,penyedap rasa,penyedap rasa,-,penyedap rasa
+mie,1,mi,mi,mi,-,mi
+ayam bumbu habang,1,ayam bumbu habang,ayam,ayam,-,ayam
+perkedel kentang tusuk serai,1,perkedel kentang tusuk serai,perkedel kentang tusuk serai,perkedel kentang tusuk serai,awalan token kanonik,perkedel kentang
+sambal tomat goreng,1,sambal tomat goreng,sambal tomat goreng,sambal tomat goreng,awalan token kanonik,sambal
+nasi kuning samarinda,1,nasi kuning samarinda,nasi kuning samarinda,nasi kuning samarinda,awalan token kanonik,nasi
+telur utuh bumbu habang,1,telur utuh bumbu habang,telur,telur,-,telur
+mie kuning goreng,1,mi kuning goreng,mi,mi,-,mi
+kering tempe,1,kering tempe,kering tempe,kering tempe,-,kering tempe
+mie telur,1,mi telur,mi telur,mi telur,awalan token kanonik,mi
+hintalu masak habang,1,hintalu masak habang,hintalu masak habang,hintalu masak habang,-,hintalu masak habang
+mie goreng,1,mi goreng,mi goreng,mi goreng,awalan token kanonik,mi
+cabe keriting ulek blender,1,cabai keriting ulek blender,cabai keriting ulek blender,cabai keriting ulek blender,awalan token kanonik,cabai keriting
+perkedel jagung,1,perkedel jagung,perkedel jagung,perkedel jagung,-,perkedel jagung
+mie goreng bihun goreng kecap,1,mi goreng bihun goreng kecap,mi goreng bihun goreng kecap,mi goreng bihun goreng kecap,awalan token kanonik,mi
+bahan nasi kuning,1,"(judul bagian, dibuang)",,,,
+kerupuk dll,1,kerupuk,kerupuk,kerupuk,-,kerupuk
+bahan bumbu merah,1,"(judul bagian, dibuang)",,,,
+ayam rebus menit lalu goreng,1,ayam rebus menit lalu goreng,ayam rebus menit lalu goreng,ayam rebus menit lalu goreng,awalan token kanonik,ayam
+air kunyit dari kunyit yang dihaluskan diblender,1,air kunyit kunyit dihaluskan diblender,air kunyit kunyit dihaluskan diblender,air kunyit kunyit dihaluskan diblender,awalan token kanonik,air
+abon,1,abon,abon,abon,-,abon
+worcestershire sauce,1,worcestershire sauce,worcestershire sauce,worcestershire sauce,-,worcestershire sauce
+potato strach,1,potato strach,potato strach,potato strach,-,potato strach
+minyak kelapa untuk menggoreng dan menumis,1,minyak kelapa menggoreng; menumis,minyak kelapa; menumis,minyak kelapa; menumis,-; -,minyak kelapa; menumis
+potato strach larutkan dgn air mineral,1,potato strach larutkan dgn air mineral,potato strach larutkan dgn air mineral,potato strach larutkan dgn air mineral,-,potato strach larutkan dgn air mineral
+wortel potong memanjang julian,1,wortel potong memanjang julian,wortel potong memanjang julian,wortel potong memanjang julian,awalan token kanonik,wortel
+bumbu cajun dry rub,1,bumbu cajun dry rub,bumbu cajun dry rub,bumbu cajun dry rub,awalan token kanonik,bumbu
+nanas potong memanjang,1,nanas potong memanjang,nanas potong memanjang,nanas potong memanjang,awalan token kanonik,nanas
+daun bawang bagian hijau,1,daun bawang bagian hijau,daun bawang bagian hijau,daun bawang bagian hijau,awalan token kanonik,daun bawang
+minyak kelapa untuk menumis,1,minyak kelapa menumis,minyak kelapa,minyak kelapa,-,minyak kelapa
+ebi bubuk sangrai,1,ebi bubuk sangrai,ebi,ebi,-,ebi
+selada romaine,1,selada romaine,selada romaine,selada romaine,-,selada romaine
+tahu putih cina,1,tahu putih cina,tahu putih cina,tahu putih cina,awalan token kanonik,tahu
+minyak buat menggoreng,1,minyak buat menggoreng,minyak,minyak,-,minyak
+baput geprek cincang,1,baput geprek cincang,baput,baput,-,baput
+blackpepper,1,blackpepper,blackpepper,blackpepper,-,blackpepper
+jahe geprek cincang,1,jahe geprek cincang,jahe,jahe,-,jahe
+breadcrumbs,1,breadcrumbs,breadcrumbs,breadcrumbs,-,breadcrumbs
+telor kocok,1,telur kocok,telur kocok,telur kocok,awalan token kanonik,telur
+kepiting glemburi,1,kepiting glemburi,kepiting glemburi,kepiting glemburi,-,kepiting glemburi
+kaldu bbk,1,kaldu bbk,kaldu bbk,kaldu bbk,awalan token kanonik,kaldu
+bubuk telur asin,1,bubuk telur asin,bubuk telur asin,bubuk telur asin,-,bubuk telur asin
+tepung kanji,1,tepung kanji,tepung kanji,tepung kanji,awalan token kanonik,tepung
+tepung goreng serbaguna,1,tepung goreng serbaguna,tepung,tepung,-,tepung
+kepiting soka ukuran jari,1,kepiting soka ukuran jari,kepiting soka ukuran jari,kepiting soka ukuran jari,awalan token kanonik,kepiting soka
+bombay,1,bombay,bombay,bombay,-,bombay
+bahan saus,1,"(judul bagian, dibuang)",,,,
+cabai rawit setan,1,cabai rawit setan,cabai rawit setan,cabai rawit setan,-,cabai rawit setan
+tepung bumbu crispy,1,tepung bumbu crispy,tepung bumbu crispy,tepung bumbu crispy,awalan token kanonik,tepung
+bahan pelapis,1,"(judul bagian, dibuang)",,,,
+saos cabe,1,saus cabai,saus cabai,saus cabai,-,saus cabai
+garam merica,1,garam merica,garam merica,garam merica,awalan token kanonik,garam
+telur kocok,1,telur kocok,telur kocok,telur kocok,awalan token kanonik,telur
+bahan saos asam manis,1,"(judul bagian, dibuang)",,,,
+kaldu dan garam,1,kaldu; garam,kaldu; garam,kaldu; garam,-; -,kaldu; garam
+tepung serba guna,1,tepung serba,tepung serba,tepung serba,awalan token kanonik,tepung
+bawang bombay ukuran kecil,1,bawang bombay ukuran kecil,bawang bombay ukuran kecil,bawang bombay ukuran kecil,awalan token kanonik,bawang bombay
+kepiting soka belah dua dan buang insangnya,1,kepiting soka belah; buang insangnya,kepiting soka belah; buang insangnya,kepiting soka belah; buang insangnya,awalan token kanonik; -,kepiting soka; buang insangnya
+bahan kepiting goreng,1,"(judul bagian, dibuang)",,,,
+kepiting goreng tepung,1,kepiting goreng tepung,kepiting goreng tepung,kepiting goreng tepung,-,kepiting goreng tepung
+kuning telur asin matang,1,kuning telur asin matang,kuning telur,kuning telur,-,kuning telur
+sari jeruk nipis,1,sari jeruk nipis,sari jeruk nipis,sari jeruk nipis,-,sari jeruk nipis
+saus telur asin,1,saus telur asin,saus telur asin,saus telur asin,-,saus telur asin
+kepiting soka bersih,1,kepiting soka bersih,kepiting soka,kepiting soka,-,kepiting soka
+bumbu pepes,1,bumbu pepes,bumbu pepes,bumbu pepes,awalan token kanonik,bumbu
+gigi penyemat,1,gigi penyemat,gigi penyemat,gigi penyemat,-,gigi penyemat
+soka,1,soka,soka,soka,-,soka
+kuning telur asin,1,kuning telur asin,kuning telur,kuning telur,-,kuning telur
+margarin mentega,1,margarin mentega,margarin mentega,margarin mentega,awalan token kanonik,margarin
+telur kocok lepas,1,telur kocok lepas,telur kocok lepas,telur kocok lepas,awalan token kanonik,telur
+lettuce,1,lettuce,lettuce,lettuce,-,lettuce
+jagung pipil,1,jagung pipil,jagung pipil,jagung pipil,awalan token kanonik,jagung
+air kira,1,air kira,air kira,air kira,awalan token kanonik,air
+bawang merah bawang putih goreng,1,bawang merah bawang putih goreng,bawang merah bawang putih goreng,bawang merah bawang putih goreng,awalan token kanonik,bawang merah
+air aqua,1,air aqua,air aqua,air aqua,awalan token kanonik,air
+perkedel sayur bawang prei,1,perkedel sayur bawang prei,perkedel sayur bawang prei,perkedel sayur bawang prei,-,perkedel sayur bawang prei
+ikan asin kapasan kering,1,ikan asin kapasan kering,ikan asin kapasan kering,ikan asin kapasan kering,awalan token kanonik,ikan asin
+kerupuk rambak sapi,1,kerupuk rambak sapi,kerupuk rambak sapi,kerupuk rambak sapi,awalan token kanonik,kerupuk
+kecap manis abc,1,kecap manis abc,kecap manis abc,kecap manis abc,awalan token kanonik,kecap manis
+pisang goreng sepatu,1,pisang goreng sepatu,pisang goreng sepatu,pisang goreng sepatu,-,pisang goreng sepatu
+rica,1,rica,rica,rica,-,rica
+beras dua merpati,1,beras merpati,beras merpati,beras merpati,awalan token kanonik,beras
+labu kuning masak,1,labu kuning masak,labu kuning,labu kuning,-,labu kuning
+ladaku,1,ladaku,ladaku,ladaku,-,ladaku
+nasi matang,1,nasi matang,nasi,nasi,-,nasi
+kentang ukuran kecil,1,kentang ukuran kecil,kentang ukuran kecil,kentang ukuran kecil,awalan token kanonik,kentang
+ikan asin tipis,1,ikan asin tipis,ikan asin,ikan asin,-,ikan asin
+ubi singkong,1,ubi singkong,ubi singkong,ubi singkong,awalan token kanonik,ubi
+ubi talas,1,ubi talas,ubi talas,ubi talas,awalan token kanonik,ubi
+secukupnya sambal terasi,1,secukupnya sambal terasi,secukupnya sambal terasi,secukupnya sambal terasi,-,secukupnya sambal terasi
+goreng ikan asin kapas,1,goreng ikan asin kapas,goreng ikan asin kapas,goreng ikan asin kapas,-,goreng ikan asin kapas
+singkong kupas,1,singkong kupas,singkong,singkong,-,singkong
+ubi kupas,1,ubi kupas,ubi,ubi,-,ubi
+ubi orange,1,ubi oranye,ubi oranye,ubi oranye,awalan token kanonik,ubi
+jamur champignon,1,jamur champignon,jamur champignon,jamur champignon,-,jamur champignon
+air masak,1,air masak,air,air,-,air
+brokoli,1,brokoli,brokoli,brokoli,-,brokoli
+jagung yg telah dipipil,1,jagung yg dipipil,jagung,jagung,-,jagung
+jagung manis serut dan rebus,1,jagung manis serut; rebus,jagung manis; rebus,jagung manis; rebus,-; -,jagung manis; rebus
+totole,1,totole,totole,totole,-,totole
+b bahan pelengkap,1,"(judul bagian, dibuang)",,,,
+a bahan utama,1,"(judul bagian, dibuang)",,,,
+sambal roa cara memasak taburi perasan lemon garam,1,sambal roa cara memasak taburi perasan lemon garam,sambal roa cara memasak taburi perasan lemon garam,sambal roa cara memasak taburi perasan lemon garam,awalan token kanonik,sambal
+singkong kukus dan potong sesuai selera,1,singkong kukus; potong sesuai selera,singkong; potong sesuai selera,singkong; potong sesuai selera,-; -,singkong; potong sesuai selera
+labu kuning kukus dan potong sesuai selera,1,labu kuning kukus; potong sesuai selera,labu kuning; potong sesuai selera,labu kuning; potong sesuai selera,-; -,labu kuning; potong sesuai selera
+atau setengah bagian wortel,1,setengah bagian wortel,setengah bagian wortel,setengah bagian wortel,-,setengah bagian wortel
+daun katuk,1,daun katuk,daun katuk,daun katuk,-,daun katuk
+ubi ungu kupas,1,ubi ungu kupas,ubi,ubi,-,ubi
+garam krosok,1,garam krosok,garam krosok,garam krosok,awalan token kanonik,garam
+ikan peda utuh,1,ikan peda utuh,ikan peda,ikan peda,awalan token kanonik,ikan
+labu parang,1,labu parang,labu parang,labu parang,-,labu parang
+bayam mix kangkung,1,bayam mix kangkung,bayam mix kangkung,bayam mix kangkung,awalan token kanonik,bayam
+herati saffron,1,herati saffron,herati saffron,herati saffron,-,herati saffron
+daging tulang kambing yang sudah direbus,1,daging tulang kambing direbus,daging tulang kambing direbus,daging tulang kambing direbus,awalan token kanonik,daging
+asam jawa segar,1,asam jawa segar,asam jawa,asam jawa,-,asam jawa
+tulang kaki sapi yg ada sumsum,1,tulang kaki sapi yg sumsum,tulang kaki sapi yg sumsum,tulang kaki sapi yg sumsum,-,tulang kaki sapi yg sumsum
+cabai hijau,1,cabai hijau,cabai,cabai,-,cabai
+singkong rebus sy nasi putih plus timun,1,singkong rebus sy nasi putih plus mentimun,singkong rebus sy nasi putih plus mentimun,singkong rebus sy nasi putih plus mentimun,awalan token kanonik,singkong
+cabe rawit hijau sy,1,cabai rawit hijau sy,cabai rawit,cabai rawit,-,cabai rawit
+kaki sapi di potong sy,1,kaki sapi potong sy,kaki sapi potong sy,kaki sapi potong sy,-,kaki sapi potong sy
+tulang kaki sapi,1,tulang kaki sapi,tulang kaki sapi,tulang kaki sapi,-,tulang kaki sapi
+bawang merah goreng daun bawang,1,bawang merah goreng daun bawang,bawang merah goreng daun bawang,bawang merah goreng daun bawang,awalan token kanonik,bawang merah
+cabe rawit hijau secukupnya,1,cabai rawit hijau secukupnya,cabai rawit,cabai rawit,-,cabai rawit
+asam jawa mentah,1,asam jawa mentah,asam jawa,asam jawa,-,asam jawa
+ubi rebus,1,ubi rebus,ubi,ubi,-,ubi
+vitsin,1,vitsin,vitsin,vitsin,-,vitsin
+cabe rawit jumlah bebas,1,cabai rawit jumlah bebas,cabai rawit jumlah bebas,cabai rawit jumlah bebas,awalan token kanonik,cabai rawit
+asam jawa bijian,1,asam jawa bijian,asam jawa bijian,asam jawa bijian,awalan token kanonik,asam jawa
+bawang goreng buat taburan,1,bawang goreng buat taburan,bawang,bawang,-,bawang
+tulang kaki sapi yg ada sum sumnya,1,tulang kaki sapi yg sum sumnya,tulang kaki sapi yg sum sumnya,tulang kaki sapi yg sum sumnya,-,tulang kaki sapi yg sum sumnya
+sedotan utk nyeruput sumsumnya,1,sedotan utk nyeruput sumsumnya,sedotan utk nyeruput sumsumnya,sedotan utk nyeruput sumsumnya,-,sedotan utk nyeruput sumsumnya
+bawang goreng buat taburan nasi burasa ya,1,bawang goreng buat taburan nasi burasa,bawang goreng buat taburan nasi burasa,bawang goreng buat taburan nasi burasa,awalan token kanonik,bawang
+asam jawa bijian yaaaa ckp,1,asam jawa bijian yaaaa ckp,asam jawa bijian yaaaa ckp,asam jawa bijian yaaaa ckp,awalan token kanonik,asam jawa
+spy wangi saya tambah seledri jgn dipotong tapi,1,spy wangi tambah seledri jgn dipotong,spy wangi tambah seledri jgn dipotong,spy wangi tambah seledri jgn dipotong,-,spy wangi tambah seledri jgn dipotong
+tulang kaki sapi berikut ada sum nya ya lah daging nya ya,1,tulang kaki sapi berikut sum nya lah daging nya,tulang kaki sapi berikut sum nya lah daging nya,tulang kaki sapi berikut sum nya lah daging nya,-,tulang kaki sapi berikut sum nya lah daging nya
+jeruk nipis sambal rawit merah,1,jeruk nipis sambal rawit merah,jeruk nipis sambal rawit merah,jeruk nipis sambal rawit merah,awalan token kanonik,jeruk nipis
+sedotan untuk menikmati sumsum tulangnya,1,sedotan menikmati sumsum tulangnya,sedotan menikmati sumsum tulangnya,sedotan menikmati sumsum tulangnya,-,sedotan menikmati sumsum tulangnya
+daun bawang prei,1,daun bawang prei,daun bawang,daun bawang,-,daun bawang
+air secukupnya untuk merebus,1,air secukupnya merebus,air,air,-,air
+singkong goreng buras nasi,1,singkong goreng buras nasi,singkong goreng buras nasi,singkong goreng buras nasi,awalan token kanonik,singkong
+singkong rebus nasi putih,1,singkong rebus nasi putih,singkong rebus nasi putih,singkong rebus nasi putih,awalan token kanonik,singkong
+tulang,1,tulang,tulang,tulang,-,tulang
+paha sapi,1,paha sapi,paha sapi,paha sapi,-,paha sapi
+daun bawang seledri,1,daun bawang seledri,daun bawang seledri,daun bawang seledri,awalan token kanonik,daun bawang
+air cucian beras ke atau,1,air cucian beras,air cucian beras,air cucian beras,-,air cucian beras
+sambal cabai rawit,1,sambal cabai rawit,sambal cabai rawit,sambal cabai rawit,awalan token kanonik,sambal
+irisan daun bawang prei,1,irisan daun bawang prei,irisan daun bawang prei,irisan daun bawang prei,-,irisan daun bawang prei
+kacang tanah goreng sangrai,1,kacang tanah goreng sangrai,kacang tanah,kacang tanah,-,kacang tanah
+daging sapi saya pakai sengkel,1,daging sapi pakai sengkel,daging sapi pakai sengkel,daging sapi pakai sengkel,awalan token kanonik,daging sapi
+iga sapi rebus presto dg daun salam,1,iga sapi rebus presto dg daun salam,iga sapi rebus presto dg daun salam,iga sapi rebus presto dg daun salam,awalan token kanonik,iga sapi
+seledri iris tipis,1,seledri iris tipis,seledri,seledri,-,seledri
+pala iris tipis lalu sangrai,1,pala iris tipis lalu sangrai,pala,pala,-,pala
+lontong buras ketupat,1,lontong buras ketupat,lontong buras ketupat,lontong buras ketupat,awalan token kanonik,lontong
+sambal coto,1,sambal coto,sambal coto,sambal coto,awalan token kanonik,sambal
+bahan sambal coto,1,"(judul bagian, dibuang)",,,,
+minyak untuk menumis sambal,1,minyak menumis sambal,minyak menumis sambal,minyak menumis sambal,awalan token kanonik,minyak
+irisan jeruk nipis,1,irisan jeruk nipis,irisan jeruk nipis,irisan jeruk nipis,-,irisan jeruk nipis
+kacang tanah sangrai lalu chopper halus,1,kacang tanah sangrai lalu chopper halus,kacang tanah sangrai lalu chopper halus,kacang tanah sangrai lalu chopper halus,awalan token kanonik,kacang tanah
+kemiri belah lalu sangrai,1,kemiri belah lalu sangrai,kemiri belah lalu sangrai,kemiri belah lalu sangrai,awalan token kanonik,kemiri
+kemiri kecil,1,kemiri kecil,kemiri,kemiri,-,kemiri
+air cucian beras yang ke dan seterusnya,1,air cucian beras,air cucian beras,air cucian beras,-,air cucian beras
+untuk rebusan daging,1,rebusan daging,rebusan daging,rebusan daging,-,rebusan daging
+sereh ambil bagian putihnya,1,serai ambil bagian putihnya,serai ambil bagian putihnya,serai ambil bagian putihnya,-,serai ambil bagian putihnya
+bumbu halus yang di goreng,1,"(judul bagian, dibuang)",,,,
+bumbu kering,1,"(judul bagian, dibuang)",,,,
+serai ambil bagian putih,1,serai ambil bagian putih,serai ambil bagian putih,serai ambil bagian putih,rapidfuzz ratio 94,serai ambil bagian putihnya
+daun bawang utuh,1,daun bawang utuh,daun bawang,daun bawang,-,daun bawang
+seledri utuh,1,seledri utuh,seledri,seledri,-,seledri
+daging dan sandung lamur sapi,1,daging; sandung lamur sapi,daging; sandung lamur sapi,daging; sandung lamur sapi,-; -,daging; sandung lamur sapi
+air cucian beras tajin,1,air cucian beras tajin,air cucian beras tajin,air cucian beras tajin,awalan token kanonik,air cucian beras
+merica utuh,1,merica utuh,merica,lada,-,lada
+jintan utuh,1,jintan utuh,jintan,jintan,-,jintan
+daging khas dalam,1,daging khas,daging khas,daging khas,awalan token kanonik,daging
+ketumbar utuh,1,ketumbar utuh,ketumbar,ketumbar,-,ketumbar
+daun seledri cincang kasar,1,daun seledri cincang kasar,daun seledri,daun seledri,-,daun seledri
+lontong instan,1,lontong instan,lontong,lontong,-,lontong
+kacang sangrai,1,kacang sangrai,kacang,kacang,-,kacang
+bumbu kari komplit,1,bumbu kari komplet,bumbu kari komplet,bumbu kari komplet,awalan token kanonik,bumbu
+bumbu rempah kering,1,bumbu rempah kering,bumbu rempah kering,bumbu rempah kering,awalan token kanonik,bumbu
+bawang daun cincang kasar,1,bawang daun cincang kasar,bawang daun,bawang daun,-,bawang daun
+daging ayam filet potong dadu,1,daging ayam filet potong dadu,daging ayam filet potong dadu,daging ayam filet potong dadu,awalan token kanonik,daging ayam
+air cucian beras yg ke dan ke,1,air cucian beras yg,air cucian beras,air cucian beras,-,air cucian beras
+bubuk cabe merah,1,bubuk cabai merah,bubuk cabai merah,bubuk cabai merah,-,bubuk cabai merah
+babat sapi rebus,1,babat sapi rebus,babat sapi rebus,babat sapi rebus,-,babat sapi rebus
+jinten sangrai jinten bubuk,1,jinten sangrai jinten bubuk,jinten sangrai jinten bubuk,jinten sangrai jinten bubuk,awalan token kanonik,jinten
+merica sangrai,1,merica sangrai,merica,lada,-,lada
+tauco,1,taoco,taoco,taoco,-,taoco
+pekak bunga lawang,1,pekak bunga lawang,bunga lawang,bunga lawang,-,bunga lawang
+buras nasi putih lontong,1,buras nasi putih lontong,buras nasi putih lontong,buras nasi putih lontong,-,buras nasi putih lontong
+ayam sayap,1,ayam sayap,ayam sayap,ayam sayap,awalan token kanonik,ayam
+air untuk merebus ayam,1,air merebus ayam,air merebus ayam,air merebus ayam,awalan token kanonik,air
+bumbu coto makassar,1,bumbu coto makassar,bumbu coto makassar,bumbu coto makassar,awalan token kanonik,bumbu
+daging sapi campur,1,daging sapi campur,daging sapi,daging sapi,-,daging sapi
+ikan goreng,1,ikan goreng,ikan,ikan,-,ikan
+munjung garam halus dolphin,1,munjung garam halus dolphin,munjung garam halus dolphin,munjung garam halus dolphin,-,munjung garam halus dolphin
+daun kelor siangi cuci bersih,1,daun kelor siangi cuci bersih,daun kelor siangi cuci bersih,daun kelor siangi cuci bersih,-,daun kelor siangi cuci bersih
+sinonggi,1,sinonggi,sinonggi,sinonggi,-,sinonggi
+daun serei,1,daun serei,daun serei,daun serei,-,daun serei
+beberapa terong bulat,1,beberapa terung bulat,terung,terung,-,terung
+sayur kangkung,1,sayur kangkung,sayur kangkung,sayur kangkung,awalan token kanonik,sayur
+jagung muda manis,1,jagung muda manis,jagung,jagung,-,jagung
+ikan tenggiri tuna cepa kakap,1,ikan tenggiri tuna cepa kakap,ikan tenggiri tuna cepa kakap,ikan tenggiri tuna cepa kakap,awalan token kanonik,ikan
+tepung tapioka cap pak tani,1,tepung tapioka cap pak tani,tepung tapioka cap pak tani,tepung tapioka cap pak tani,awalan token kanonik,tepung tapioka
+sambal ikan cakalang,1,sambal ikan cakalang,sambal ikan cakalang,sambal ikan cakalang,awalan token kanonik,sambal
+ikan cakalang suwir,1,ikan cakalang suwir,ikan cakalang suwir,ikan cakalang suwir,awalan token kanonik,ikan
+air panas mendidih,1,air panas mendidih,air,air,-,air
+ikan kuah kuning,1,ikan kuah kuning,ikan kuah kuning,ikan kuah kuning,awalan token kanonik,ikan
+racca mangga,1,racca mangga,racca mangga,racca mangga,-,racca mangga
+sagu basah,1,sagu basah,sagu,sagu,-,sagu
+ikan bakar,1,ikan bakar,ikan bakar,ikan bakar,awalan token kanonik,ikan
+sagu kering tepung sagu,1,sagu kering tepung sagu,sagu kering tepung sagu,sagu kering tepung sagu,awalan token kanonik,sagu
+bahan cendol sagu,1,"(judul bagian, dibuang)",,,,
+kuah bandong,1,kuah bandong,kuah bandong,kuah bandong,-,kuah bandong
+ikan masak pallumara beserta kuahnya,1,ikan masak pallumara beserta kuahnya,ikan masak pallumara beserta kuahnya,ikan masak pallumara beserta kuahnya,awalan token kanonik,ikan
+ikan teri kering goreng,1,ikan teri kering goreng,ikan teri,ikan teri,-,ikan teri
+penyedap rasa asatu dari rose brand,1,penyedap rasa asatu rose brand,penyedap rasa,penyedap rasa,-,penyedap rasa
+sayur,1,sayur,sayur,sayur,-,sayur
+bayam siangi,1,bayam siangi,bayam,bayam,-,bayam
+ikan layang dimasak kuah kining asam lalu ikannya disuwir,1,ikan layang dimasak kuah kining asam lalu ikannya disuwir,ikan layang dimasak kuah kining asam lalu ikannya disuwir,ikan layang dimasak kuah kining asam lalu ikannya disuwir,awalan token kanonik,ikan
+kangkung siangi,1,kangkung siangi,kangkung,kangkung,-,kangkung
+mangga muda ukuran kecil,1,mangga muda ukuran kecil,mangga muda ukuran kecil,mangga muda ukuran kecil,-,mangga muda ukuran kecil
+sambel terasi kesukaan,1,sambal terasi kesukaan,sambal terasi kesukaan,sambal terasi kesukaan,awalan token kanonik,sambal terasi
+kacang tanah goreng lalu diblender halus,1,kacang tanah goreng lalu diblender halus,kacang tanah,kacang tanah,-,kacang tanah
+kacang panjang potong,1,kacang panjang potong,kacang panjang potong,kacang panjang potong,awalan token kanonik,kacang panjang
+jagung manis sisir,1,jagung manis sisir,jagung manis,jagung manis,-,jagung manis
+jantung pisang iris tipis lalu remas dgn garam,1,jantung pisang iris tipis lalu remas dgn garam,jantung pisang iris tipis lalu remas dgn garam,jantung pisang iris tipis lalu remas dgn garam,awalan token kanonik,jantung pisang
+bahan sayur,1,"(judul bagian, dibuang)",,,,
+sagu asli,1,sagu asli,sagu asli,sagu asli,awalan token kanonik,sagu
+ikan bandeng ukuran kecil,1,ikan bandeng ukuran kecil,ikan bandeng ukuran kecil,ikan bandeng ukuran kecil,awalan token kanonik,ikan bandeng
+air panas yang mendidih,1,air panas mendidih,air,air,-,air
+bahan sagu,1,"(judul bagian, dibuang)",,,,
+air untuk melarutkan,1,air melarutkan,air,air,-,air
+sayur bumbu kacang,1,sayur bumbu kacang,sayur,sayur,-,sayur
+bumbu halus sop kuah kuning,1,"(judul bagian, dibuang)",,,,
+kapurung,1,kapurung,kapurung,kapurung,-,kapurung
+kemangi atau secukupnya,1,kemangi; secukupnya,kemangi; secukupnya,kemangi; secukupnya,-; -,kemangi; secukupnya
+bahan utama sop kuah kuning,1,"(judul bagian, dibuang)",,,,
+ikan ekor kuning,1,ikan ekor kuning,ikan ekor kuning,ikan ekor kuning,awalan token kanonik,ikan
+bahan cemplung sop kuah kuning,1,"(judul bagian, dibuang)",,,,
+udang kupas bersih,1,udang kupas bersih,udang,udang,-,udang
+tepung sagu pak tani,1,tepung sagu pak tani,tepung sagu pak tani,tepung sagu pak tani,awalan token kanonik,tepung sagu
+ikan tuna ungkep dengan bawang putih,1,ikan tuna ungkep bawang putih,ikan tuna ungkep bawang putih,ikan tuna ungkep bawang putih,awalan token kanonik,ikan
+kacang yang sudah digoreng,1,kacang digoreng,kacang,kacang,-,kacang
+air untuk merebus sayuran,1,air merebus sayuran,air merebus sayuran,air merebus sayuran,awalan token kanonik,air
+tomat rebus,1,tomat rebus,tomat,tomat,-,tomat
+kangkung bisa diganti kelor,1,kangkung diganti kelor,kangkung diganti kelor,kangkung diganti kelor,awalan token kanonik,kangkung
+tapioka rose brand,1,tapioka rose brand,tapioka,tapioka,-,tapioka
+cabe rawit rebus,1,cabai rawit rebus,cabai rawit,cabai rawit,-,cabai rawit
+bahan kapurung,1,"(judul bagian, dibuang)",,,,
+daging ikan tuna segar bisa diganti ayam,1,daging ikan tuna segar diganti ayam,daging ikan tuna segar diganti ayam,daging ikan tuna segar diganti ayam,awalan token kanonik,daging
+tumis ikan sarden,1,tumis ikan sarden,tumis ikan sarden,tumis ikan sarden,-,tumis ikan sarden
+sayuran bening,1,sayuran bening,sayuran bening,sayuran bening,-,sayuran bening
+kecil ikan sarden,1,kecil ikan sarden,kecil ikan sarden,kecil ikan sarden,-,kecil ikan sarden
+air galon,1,air galon,air galon,air galon,awalan token kanonik,air
+shallot besar,1,shallot besar,shallot besar,shallot besar,-,shallot besar
+peres lada hitam,1,peres lada hitam,peres lada hitam,peres lada hitam,-,peres lada hitam
+jagung kaleng,1,jagung kaleng,jagung kaleng,jagung kaleng,awalan token kanonik,jagung
+minyak untuk menumis dan memanggang,1,minyak menumis; memanggang,minyak; memanggang,minyak; memanggang,-; -,minyak; memanggang
+air lemon garam untuk baluran ikan,1,air lemon garam baluran ikan,air lemon garam baluran ikan,air lemon garam baluran ikan,awalan token kanonik,air
+jeruk nipis limau,1,jeruk nipis limau,jeruk nipis limau,jeruk nipis limau,awalan token kanonik,jeruk nipis
+daun bawang bagian hijaunya saja,1,daun bawang bagian hijaunya,daun bawang bagian hijaunya,daun bawang bagian hijaunya,awalan token kanonik,daun bawang
+kelapa parut setengah tua,1,kelapa parut setengah tua,kelapa parut setengah tua,kelapa parut setengah tua,awalan token kanonik,kelapa parut
+jagung pulut kering,1,jagung pulut kering,jagung pulut kering,jagung pulut kering,awalan token kanonik,jagung
+bumbu dasar hijau serbaguna,1,bumbu dasar hijau serbaguna,bumbu dasar,bumbu dasar,-,bumbu dasar
+steak tuna,1,steak tuna,steak tuna,steak tuna,-,steak tuna
+lombok atau sesuai selera,1,lombok; sesuai selera,lombok; sesuai selera,lombok; sesuai selera,-; -,lombok; sesuai selera
+suwiran ikan roa asap,1,suwiran ikan roa asap,suwiran ikan roa asap,suwiran ikan roa asap,-,suwiran ikan roa asap
+jagung pulut jagung pulut itu kecil jadi pake nya banyak,1,jagung pulut jagung pulut kecil jadi pake nya banyak,jagung pulut jagung pulut kecil jadi pake nya banyak,jagung pulut jagung pulut kecil jadi pake nya banyak,awalan token kanonik,jagung
+ikan kembung ukuran besar,1,ikan kembung ukuran besar,ikan kembung ukuran besar,ikan kembung ukuran besar,awalan token kanonik,ikan kembung
+peradan jeruk nipis,1,peradan jeruk nipis,jeruk nipis,jeruk nipis,-,jeruk nipis
+minyak sayur utk menumis,1,minyak sayur utk menumis,minyak sayur,minyak sayur,-,minyak sayur
+ikan daun sop seledri,1,ikan daun sup seledri,ikan daun sup seledri,ikan daun sup seledri,awalan token kanonik,ikan
+bumbu marinasi ikan,1,bumbu marinasi ikan,bumbu marinasi ikan,bumbu marinasi ikan,awalan token kanonik,bumbu
+belimbung wuluh,1,belimbung wuluh,belimbung wuluh,belimbung wuluh,rapidfuzz ratio 93,belimbing wuluh
+bumbu ikan,1,bumbu ikan,bumbu ikan,bumbu ikan,awalan token kanonik,bumbu
+pucuk daun kemangi,1,pucuk daun kemangi,pucuk daun kemangi,pucuk daun kemangi,-,pucuk daun kemangi
+jagung uk kecil,1,jagung uk kecil,jagung,jagung,-,jagung
+sdr kaldyu bubuk,1,sdr kaldyu bubuk,sdr kaldyu bubuk,sdr kaldyu bubuk,-,sdr kaldyu bubuk
+sckpnya kemangi,1,sckpnya kemangi,kemangi,kemangi,-,kemangi
+sckpnya kelapa parut,1,sckpnya kelapa parut,kelapa parut,kelapa parut,-,kelapa parut
+sckpnya jeruk limau,1,sckpnya jeruk limau,jeruk limau,jeruk limau,-,jeruk limau
+sckpnya daun bawang,1,sckpnya daun bawang,daun bawang,daun bawang,-,daun bawang
+sckpnya bawang merah goreng,1,sckpnya bawang merah goreng,bawang merah,bawang merah,-,bawang merah
+sckpnya cakalang fufu asap suwir,1,sckpnya cakalang fufu asap suwir,sckpnya cakalang fufu asap suwir,sckpnya cakalang fufu asap suwir,-,sckpnya cakalang fufu asap suwir
+sckpnya sambal ulek sambal tumis,1,sckpnya sambal ulek sambal tumis,sckpnya sambal ulek sambal tumis,sckpnya sambal ulek sambal tumis,-,sckpnya sambal ulek sambal tumis
+ikan kembung kecil,1,ikan kembung kecil,ikan kembung,ikan kembung,-,ikan kembung
+kelapa setengah tua,1,kelapa setengah tua,kelapa setengah tua,kelapa setengah tua,awalan token kanonik,kelapa
+ikan tuna asap,1,ikan tuna asap,ikan tuna asap,ikan tuna asap,awalan token kanonik,ikan
+udang besar,1,udang besar,udang,udang,-,udang
+kelapa parut yang muda,1,kelapa parut muda,kelapa parut,kelapa parut,-,kelapa parut
+lada bubuk dan kaldu bubuk secukup nya,1,lada bubuk; kaldu bubuk secukup nya,lada; kaldu bubuk secukup nya,lada; kaldu bubuk secukup nya,-; awalan token kanonik,lada; kaldu bubuk
+ikan tongkol pindang yang sudah di iris,1,ikan tongkol pindang iris,ikan tongkol pindang iris,ikan tongkol pindang iris,awalan token kanonik,ikan
+kemangi petiki daun nya,1,kemangi petiki daun nya,kemangi petiki daun nya,kemangi petiki daun nya,awalan token kanonik,kemangi
+bawang merah untuk di iris,1,bawang merah iris,bawang merah,bawang merah,-,bawang merah
+jagung di sisir halus,1,jagung sisir halus,jagung,jagung,-,jagung
+jeniper,1,jeniper,jeniper,jeniper,-,jeniper
+kakap merah,1,kakap merah,kakap,kakap,-,kakap
+jeruk nipis kuning,1,jeruk nipis kuning,jeruk nipis,jeruk nipis,-,jeruk nipis
+bahan utama kuah kuning,1,"(judul bagian, dibuang)",,,,
+ikan tuna filet atau ikan laut lainnya,1,ikan tuna filet; ikan laut lainnya,ikan tuna filet; ikan laut lainnya,ikan tuna filet; ikan laut lainnya,awalan token kanonik; awalan token kanonik,ikan
+tomat ceri,1,tomat ceri,tomat ceri,tomat ceri,awalan token kanonik,tomat
+gula pasir rose,1,gula pasir rose,gula pasir,gula pasir,-,gula pasir
+ikan tongkol,1,ikan tongkol,ikan tongkol,ikan tongkol,awalan token kanonik,ikan
+tepung sagu asli,1,tepung sagu asli,tepung sagu asli,tepung sagu asli,awalan token kanonik,tepung sagu
+kaldu bubuk ayam kampung,1,kaldu bubuk ayam kampung,kaldu bubuk ayam kampung,kaldu bubuk ayam kampung,awalan token kanonik,kaldu bubuk
+papeda,1,papeda,papeda,papeda,-,papeda
+ruah lengkuas,1,ruah lengkuas,ruah lengkuas,ruah lengkuas,-,ruah lengkuas
+ikan kakap merah,1,ikan kakap merah,ikan kakap,ikan kakap,-,ikan kakap
+tepung kanji tepung sagu,1,tepung kanji tepung sagu,tepung kanji tepung sagu,tepung kanji tepung sagu,awalan token kanonik,tepung
+papeda tepung tapioka,1,papeda tepung tapioka,papeda tepung tapioka,papeda tepung tapioka,-,papeda tepung tapioka
+ikan kerapu ukuran sedang,1,ikan kerapu ukuran sedang,ikan kerapu ukuran sedang,ikan kerapu ukuran sedang,awalan token kanonik,ikan
+sambal colo colo cabe rawit diiris,1,sambal colo colo cabai rawit diiris,sambal colo colo cabai rawit diiris,sambal colo colo cabai rawit diiris,awalan token kanonik,sambal
+air lemon,1,air lemon,air lemon,air lemon,awalan token kanonik,air
+halia jahe,1,halia jahe,halia jahe,halia jahe,-,halia jahe
+tomat potong dadu,1,tomat potong dadu,tomat potong dadu,tomat potong dadu,awalan token kanonik,tomat
+ikan tongkol tuna kakap gabus,1,ikan tongkol tuna kakap gabus,ikan tongkol tuna kakap gabus,ikan tongkol tuna kakap gabus,awalan token kanonik,ikan
+pelengkap ikan tongkol kuah kuning,1,"(judul bagian, dibuang)",,,,
+lemon cina,1,lemon cina,lemon cina,lemon cina,-,lemon cina
+ikan laut,1,ikan laut,ikan laut,ikan laut,awalan token kanonik,ikan
+pati sagu asli,1,pati sagu asli,pati sagu asli,pati sagu asli,-,pati sagu asli
+kemiri goreng,1,kemiri goreng,kemiri,kemiri,-,kemiri
+langkuas geprek,1,langkuas geprek,langkuas geprek,langkuas geprek,-,langkuas geprek
+tepung sagu dicampur sedikit air,1,tepung sagu dicampur sedikit air,tepung sagu dicampur sedikit air,tepung sagu dicampur sedikit air,awalan token kanonik,tepung sagu
+ikan tongkol potong potong cuci bersih,1,ikan tongkol potong potong cuci bersih,ikan tongkol potong potong cuci bersih,ikan tongkol potong potong cuci bersih,awalan token kanonik,ikan
+kacang tanah sangrai atau kenari,1,kacang tanah sangrai; kenari,kacang tanah; kenari,kacang tanah; kenari,-; -,kacang tanah; kenari
+cabe rawit bisa iris atau utuh,1,cabai rawit iris; utuh,cabai rawit; utuh,cabai rawit; utuh,-; -,cabai rawit; utuh
+ikan cakalang sedang segar tanpa tulang,1,ikan cakalang sedang segar tulang,ikan cakalang sedang segar tulang,ikan cakalang sedang segar tulang,awalan token kanonik,ikan
+ikan cakalang segar,1,ikan cakalang segar,ikan cakalang segar,ikan cakalang segar,awalan token kanonik,ikan
+lemon cui ukuran besar,1,lemon cui ukuran besar,lemon cui ukuran besar,lemon cui ukuran besar,-,lemon cui ukuran besar
+ikan cakalang ukuran sedang,1,ikan cakalang ukuran sedang,ikan cakalang ukuran sedang,ikan cakalang ukuran sedang,awalan token kanonik,ikan
+gula rose brand,1,gula rose brand,gula,gula,-,gula
+ikan kemangi,1,ikan kemangi,ikan kemangi,ikan kemangi,awalan token kanonik,ikan
+ikan cakalang mentah segar,1,ikan cakalang mentah segar,ikan cakalang mentah segar,ikan cakalang mentah segar,awalan token kanonik,ikan
+kacang sangrai ulek kasar,1,kacang sangrai ulek kasar,kacang,kacang,-,kacang
+sckpnya air,1,sckpnya air,air,air,-,air
+lemon khusus ikan,1,lemon khusus ikan,lemon khusus ikan,lemon khusus ikan,-,lemon khusus ikan
+bawang merah ukuran sedang,1,bawang merah ukuran sedang,bawang merah ukuran sedang,bawang merah ukuran sedang,awalan token kanonik,bawang merah
+ikan ikan cakalang,1,ikan ikan cakalang,ikan ikan cakalang,ikan ikan cakalang,awalan token kanonik,ikan
+ikan tuna cakalang,1,ikan tuna cakalang,ikan tuna cakalang,ikan tuna cakalang,awalan token kanonik,ikan
+kacang tanah yg udh d goreng dan dihaluskan kasar,1,kacang tanah yg udh d goreng; dihaluskan kasar,kacang tanah yg udh d goreng; dihaluskan kasar,kacang tanah yg udh d goreng; dihaluskan kasar,awalan token kanonik; -,kacang tanah; dihaluskan kasar
+jeruk ikan,1,jeruk ikan,jeruk ikan,jeruk ikan,-,jeruk ikan
+bawang merah diiris,1,bawang merah diiris,bawang merah,bawang merah,-,bawang merah
+daun kemangi secukupnya,1,daun kemangi secukupnya,daun kemangi,daun kemangi,-,daun kemangi
+ikan tuna segar filet,1,ikan tuna segar filet,ikan tuna segar filet,ikan tuna segar filet,awalan token kanonik,ikan
+kacang tanah goreng yang ditumbuk,1,kacang tanah goreng ditumbuk,kacang tanah,kacang tanah,-,kacang tanah
+kecap jepang atau shoyu sauce,1,kecap jepang; shoyu sauce,kecap jepang; shoyu sauce,kecap jepang; shoyu sauce,awalan token kanonik; -,kecap; shoyu sauce
+jeruk kunci or lemon cui,1,jeruk kunci or lemon cui,jeruk kunci or lemon cui,jeruk kunci or lemon cui,-,jeruk kunci or lemon cui
+siiung bawang merah iris tipis,1,siiung bawang merah iris tipis,bawang merah,bawang merah,-,bawang merah
+tuna sashimi iris,1,tuna sashimi iris,tuna sashimi iris,tuna sashimi iris,-,tuna sashimi iris
+cabai merah iris tipis,1,cabai merah iris tipis,cabai merah,cabai merah,-,cabai merah
+daun kemangi atau daun basil,1,daun kemangi; daun basil,daun kemangi; daun basil,daun kemangi; daun basil,-; -,daun kemangi; daun basil
+lemon ikan,1,lemon ikan,lemon ikan,lemon ikan,-,lemon ikan
+filet tuna segar,1,filet tuna segar,filet tuna segar,filet tuna segar,-,filet tuna segar
+cabe rawit iris,1,cabai rawit iris,cabai rawit,cabai rawit,-,cabai rawit
+jeruk ikan jeruk nipis,1,jeruk ikan jeruk nipis,jeruk ikan jeruk nipis,jeruk ikan jeruk nipis,-,jeruk ikan jeruk nipis
+bwg merah iris,1,bwg merah iris,bwg merah iris,bwg merah iris,-,bwg merah iris
+garam gula,1,garam gula,garam gula,garam gula,-,garam gula
+ikan cakalang mentah,1,ikan cakalang mentah,ikan cakalang mentah,ikan cakalang mentah,awalan token kanonik,ikan
+cabe keriting atau sesuai selera,1,cabai keriting; sesuai selera,cabai keriting; sesuai selera,cabai keriting; sesuai selera,-; -,cabai keriting; sesuai selera
+sambal mentah,1,sambal mentah,sambal,sambal,-,sambal
+cabe rawit atau sesuai selera,1,cabai rawit; sesuai selera,cabai rawit; sesuai selera,cabai rawit; sesuai selera,-; -,cabai rawit; sesuai selera
+bawah putih,1,bawah putih,bawah,bawah,-,bawah
+merica hitam bubuk,1,merica hitam bubuk,merica hitam,merica hitam,-,merica hitam
+cabe merah besar uk kecil,1,cabai merah besar uk kecil,cabai merah,cabai merah,-,cabai merah
+marinasi,1,marinasi,marinasi,marinasi,-,marinasi
+selada,1,selada,selada,selada,-,selada
+jeruk lemon,1,jeruk lemon,jeruk lemon,jeruk lemon,-,jeruk lemon
+kremesan bihun,1,kremesan bihun,kremesan bihun,kremesan bihun,-,kremesan bihun
+g ikan peda,1,g ikan peda,g ikan peda,g ikan peda,-,g ikan peda
+pelengkap aneka lalapan,1,"(judul bagian, dibuang)",,,,
+cabai rawit oranye,1,cabai rawit oranye,cabai rawit oranye,cabai rawit oranye,-,cabai rawit oranye
+ikan kembung banjar,1,ikan kembung banjar,ikan kembung banjar,ikan kembung banjar,awalan token kanonik,ikan kembung
+garam dan gula pasir,1,garam; gula pasir,garam; gula pasir,garam; gula pasir,-; -,garam; gula pasir
+jeruk sambal limau,1,jeruk sambal limau,jeruk sambal limau,jeruk sambal limau,-,jeruk sambal limau
+cabai rawit uk sedang,1,cabai rawit uk sedang,cabai rawit,cabai rawit,-,cabai rawit
+cabai merah panjang,1,cabai merah panjang,cabai merah,cabai merah,-,cabai merah
+dada ayam rebus lalu suwir,1,dada ayam rebus lalu suwir,dada ayam,dada ayam,-,dada ayam
+daun jeruk buang tengah,1,daun jeruk buang tengah,daun jeruk buang tengah,daun jeruk buang tengah,awalan token kanonik,daun jeruk
+jeruk nipis ambil air nya,1,jeruk nipis ambil air nya,jeruk nipis ambil air nya,jeruk nipis ambil air nya,rapidfuzz ratio 98,jeruk nipis ambil airnya
+cumi segar,1,cumi segar,cumi segar,cumi segar,-,cumi segar
+garam untuk cumi,1,garam cumi,garam cumi,garam cumi,awalan token kanonik,garam
+serai diiris tipis,1,serai diiris tipis,serai,serai,-,serai
+bawput iris tipis,1,bawput iris tipis,bawput iris tipis,bawput iris tipis,-,bawput iris tipis
+bawmer iris tipis,1,bawmer iris tipis,bawmer iris tipis,bawmer iris tipis,-,bawmer iris tipis
+minyak untuk menumis sambal matah sebentar,1,minyak menumis sambal matah sebentar,minyak menumis sambal matah sebentar,minyak menumis sambal matah sebentar,awalan token kanonik,minyak
+bumbu ayam goreng,1,bumbu ayam goreng,bumbu ayam goreng,bumbu ayam goreng,awalan token kanonik,bumbu
+cabe merah iris kecil,1,cabai merah iris kecil,cabai merah,cabai merah,-,cabai merah
+jeruk sambal iris tipis,1,jeruk sambal iris tipis,jeruk sambal,jeruk sambal,-,jeruk sambal
+sambal matah,1,sambal matah,sambal matah,sambal matah,awalan token kanonik,sambal
+air perasan jeruk limau,1,air perasan jeruk limau,air perasan jeruk limau,air perasan jeruk limau,awalan token kanonik,air
+bahan ayam,1,"(judul bagian, dibuang)",,,,
+dada ayam boneless,1,dada ayam boneless,dada ayam boneless,dada ayam boneless,awalan token kanonik,dada ayam
+lada dan garam,1,lada; garam,lada; garam,lada; garam,-; -,lada; garam
+daun jeruk iris,1,daun jeruk iris,daun jeruk,daun jeruk,-,daun jeruk
+jeruk lemon jeruk sambal,1,jeruk lemon jeruk sambal,jeruk lemon jeruk sambal,jeruk lemon jeruk sambal,-,jeruk lemon jeruk sambal
+cabai rawit orange,1,cabai rawit oranye,cabai rawit oranye,cabai rawit oranye,-,cabai rawit oranye
+cabe hijau lado mudo,1,cabai hijau lado mudo,cabai hijau lado mudo,cabai hijau lado mudo,awalan token kanonik,cabai
+sium bawang putih,1,sium bawang putih,bawang putih,bawang putih,-,bawang putih
+pcs cabe rawit merah,1,pcs cabai rawit merah,cabai rawit,cabai rawit,-,cabai rawit
+cabai ijo rawit,1,cabai ijo rawit,cabai ijo rawit,cabai ijo rawit,awalan token kanonik,cabai
+cabe rawit segar,1,cabai rawit segar,cabai rawit,cabai rawit,-,cabai rawit
+ajinomoto micin,1,ajinomoto micin,micin,micin,-,micin
+ikan teri medan,1,ikan teri medan,ikan teri medan,ikan teri medan,awalan token kanonik,ikan teri
+secukupnya cabe rawit,1,secukupnya cabai rawit,secukupnya cabai rawit,secukupnya cabai rawit,-,secukupnya cabai rawit
+tepak tahu susu,1,tepak tahu susu,tepak tahu susu,tepak tahu susu,-,tepak tahu susu
+garam dna penyedap,1,garam dna penyedap,garam dna penyedap,garam dna penyedap,awalan token kanonik,garam
+gula merah disisir untuk isian,1,gula merah disisir isian,gula merah disisir isian,gula merah disisir isian,awalan token kanonik,gula merah
+ubi jalar putih,1,ubi jalar putih,ubi jalar,ubi jalar,-,ubi jalar
+kelapa parut dan secukupnya garam,1,kelapa parut; secukupnya garam,kelapa parut; secukupnya garam,kelapa parut; secukupnya garam,-; -,kelapa parut; secukupnya garam
+perasa vanilla,1,perasa vanilla,perasa vanilla,perasa vanilla,-,perasa vanilla
+vanilla,1,vanilla,vanilla,vanilla,-,vanilla
+jus pandan pekat,1,jus pandan pekat,jus pandan pekat,jus pandan pekat,-,jus pandan pekat
+kayumanis bubuk,1,kayumanis bubuk,kayumanis bubuk,kayumanis bubuk,-,kayumanis bubuk
+kelapa parut dan sejumput garam,1,kelapa parut; sejumput garam,kelapa parut; sejumput garam,kelapa parut; sejumput garam,-; -,kelapa parut; sejumput garam
+air daun suji,1,air daun suji,air daun suji,air daun suji,awalan token kanonik,air
+tepung beras ketan,1,tepung beras ketan,tepung beras ketan,tepung beras ketan,awalan token kanonik,tepung beras
+ubi ungu kukus,1,ubi ungu kukus,ubi,ubi,-,ubi
+kelapa parut kukus dengan pandan,1,kelapa parut kukus pandan,kelapa parut kukus pandan,kelapa parut kukus pandan,awalan token kanonik,kelapa parut
+kelapa parut agak muda,1,kelapa parut muda,kelapa parut,kelapa parut,-,kelapa parut
+air untuk merebus klepon,1,air merebus klepon,air merebus klepon,air merebus klepon,awalan token kanonik,air
+keju parut untuk baluran,1,keju parut baluran,keju parut baluran,keju parut baluran,-,keju parut baluran
+gula merah disisir halus,1,gula merah disisir halus,gula merah,gula merah,-,gula merah
+pure wortel,1,pure wortel,pure wortel,pure wortel,-,pure wortel
+isian gula merah disisir,1,isian gula merah disisir,isian gula merah disisir,isian gula merah disisir,-,isian gula merah disisir
+kacang hijau,1,kacang hijau,kacang hijau,kacang hijau,-,kacang hijau
+ubi ungu yang sudah di haluskan,1,ubi ungu haluskan,ubi ungu haluskan,ubi ungu haluskan,awalan token kanonik,ubi
+singkong kasbi ukuran sedang,1,singkong kasbi ukuran sedang,singkong kasbi ukuran sedang,singkong kasbi ukuran sedang,awalan token kanonik,singkong
+kelapa yang di parut lalu di bagi dua,1,kelapa parut lalu,kelapa parut,kelapa parut,-,kelapa parut
+kuah sedang santan,1,kuah sedang santan,kuah sedang santan,kuah sedang santan,-,kuah sedang santan
+ubi jalar kukus yg dihaluskan,1,ubi jalar kukus yg dihaluskan,ubi jalar,ubi jalar,-,ubi jalar
+lb daun pandan,1,lb daun pandan,daun pandan,daun pandan,-,daun pandan
+coklat meses,1,cokelat meses,cokelat meses,cokelat meses,-,cokelat meses
+puree wortel,1,puree wortel,wortel,wortel,-,wortel
+air bunga telang pekat,1,air bunga telang pekat,air bunga telang pekat,air bunga telang pekat,awalan token kanonik,air
+wijen putih,1,wijen putih,wijen,wijen,-,wijen
+wijen hitam,1,wijen hitam,wijen,wijen,-,wijen
+taburan kelapa parut,1,taburan kelapa parut,taburan kelapa parut,taburan kelapa parut,-,taburan kelapa parut
+essen pandan,1,essen pandan,essen pandan,essen pandan,-,essen pandan
+air hentikan kalau adonan sudah pas dan tidak lengket ketika di bulatkan,1,air hentikan kalau adonan pas; lengket bulatkan,air hentikan kalau adonan pas; lengket bulatkan,air hentikan kalau adonan pas; lengket bulatkan,awalan token kanonik; -,air; lengket bulatkan
+kapur sirih,1,kapur sirih,kapur sirih,kapur sirih,-,kapur sirih
+air rebusan,1,air rebusan,air,air,-,air
+coklat almond,1,cokelat almond,cokelat almond,cokelat almond,-,cokelat almond
+air dan biji wijen secukupnya,1,air; biji wijen secukupnya,air; biji wijen secukupnya,air; biji wijen secukupnya,-; -,air; biji wijen secukupnya
+mentega caping,1,mentega caping,mentega caping,mentega caping,awalan token kanonik,mentega
+x cm ukuran loyang,1,x cm ukuran loyang,x cm ukuran loyang,x cm ukuran loyang,-,x cm ukuran loyang
+susu kental manis,1,susu kental manis,susu kental,susu kental,awalan token kanonik,susu
+vanilie bubuk,1,vanilie bubuk,vanilie bubuk,vanilie bubuk,-,vanilie bubuk
+pewarna pink,1,pewarna pink,pewarna pink,pewarna pink,awalan token kanonik,pewarna
+esens vanila,1,esens vanila,esens vanila,esens vanila,-,esens vanila
+labu kuning timbang mentah,1,labu kuning timbang mentah,labu kuning timbang mentah,labu kuning timbang mentah,awalan token kanonik,labu kuning
+vanili cair,1,vanili cair,vanili,vanili,-,vanili
+santan garam,1,santan garam,santan garam,santan garam,awalan token kanonik,santan
+bahan kering,1,"(judul bagian, dibuang)",,,,
+nutrijell plain,1,nutrijell plain,nutrijell plain,nutrijell plain,-,nutrijell plain
+erythritol,1,erythritol,erythritol,erythritol,-,erythritol
+bumbu spekoek,1,bumbu spekoek,bumbu spekoek,bumbu spekoek,awalan token kanonik,bumbu
+sp ovalett munjung,1,sp ovalett munjung,sp ovalett munjung,sp ovalett munjung,-,sp ovalett munjung
+susu whey protein rasa plain,1,susu whey protein rasa plain,susu whey protein rasa plain,susu whey protein rasa plain,awalan token kanonik,susu
+casein plain,1,casein plain,casein plain,casein plain,-,casein plain
+bahan basah,1,"(judul bagian, dibuang)",,,,
+puree labu kuning,1,puree labu kuning,labu kuning,labu kuning,-,labu kuning
+essence rum bakar,1,essence rum bakar,essence rum bakar,essence rum bakar,-,essence rum bakar
+bubuk kayu manis,1,bubuk kayu manis,bubuk kayu manis,bubuk kayu manis,-,bubuk kayu manis
+minyak untuk mengoles loyang,1,minyak mengoles loyang,minyak mengoles loyang,minyak mengoles loyang,awalan token kanonik,minyak
+bubuk spekulas,1,bubuk spekulas,bubuk spekulas,bubuk spekulas,-,bubuk spekulas
+cream of tartar,1,cream of tartar,cream of tartar,cream of tartar,-,cream of tartar
+butter margarin,1,butter margarin,margarin,margarin,-,margarin
+butter margarin aku gr wisman,1,butter margarin aku gr wisman,butter margarin aku gr wisman,butter margarin aku gr wisman,-,butter margarin aku gr wisman
+kental manis,1,kental manis,kental manis,kental manis,-,kental manis
+pewarna makanan ungu,1,pewarna makanan ungu,pewarna makanan,pewarna makanan,-,pewarna makanan
+pewarna makanan putih,1,pewarna makanan putih,pewarna makanan,pewarna makanan,-,pewarna makanan
+perisa vanila,1,perisa vanila,perisa vanila,perisa vanila,-,perisa vanila
+pasta pink,1,pasta pink,pasta pink,pasta pink,-,pasta pink
+lapisan putih,1,lapisan putih,lapisan,lapisan,-,lapisan
+lapisan hijau,1,lapisan hijau,lapisan,lapisan,-,lapisan
+pewarna putih,1,pewarna putih,pewarna,pewarna,-,pewarna
+nangka yg sudah dipotong kecil,1,nangka yg dipotong kecil,nangka,nangka,-,nangka
+gula aren cair,1,gula aren cair,gula aren,gula aren,-,gula aren
+bahan santan cendol,1,"(judul bagian, dibuang)",,,,
+bahan gula cendol,1,"(judul bagian, dibuang)",,,,
+tepung hunkue,1,tepung hunkue,tepung hunkue,tepung hunkue,awalan token kanonik,tepung
+bahan membuat cendol,1,"(judul bagian, dibuang)",,,,
+air kelapa muda,1,air kelapa muda,air kelapa muda,air kelapa muda,awalan token kanonik,air
+creamer,1,creamer,creamer,creamer,-,creamer
+bahan kuah gula,1,"(judul bagian, dibuang)",,,,
+gula kelapa yang sudah di sisir,1,gula kelapa sisir,gula kelapa,gula jawa,-,gula jawa
+daun santan,1,daun santan,daun santan,daun santan,-,daun santan
+nutrijel plain,1,nutrijel plain,nutrijel plain,nutrijel plain,-,nutrijel plain
+bahan cendol dawet,1,"(judul bagian, dibuang)",,,,
+bahan kuah santan creamer,1,"(judul bagian, dibuang)",,,,
+air jus pandan,1,air jus pandan,air jus pandan,air jus pandan,awalan token kanonik,air
+bahan kuah,1,"(judul bagian, dibuang)",,,,
+jelly cincau,1,jelly cincau,jelly cincau,jelly cincau,-,jelly cincau
+bahan sirup gula,1,"(judul bagian, dibuang)",,,,
+bahan cendol,1,"(judul bagian, dibuang)",,,,
+bahan kuah susu,1,"(judul bagian, dibuang)",,,,
+susu evaporasi kaleng,1,susu evaporasi kaleng,susu evaporasi kaleng,susu evaporasi kaleng,awalan token kanonik,susu evaporasi
+cendol thailand tanpa kuah,1,cendol thailand kuah,cendol thailand kuah,cendol thailand kuah,-,cendol thailand kuah
+chia seed rendam dengan air hangat,1,chia seed rendam air hangat,chia seed rendam air hangat,chia seed rendam air hangat,-,chia seed rendam air hangat
+kuah santan,1,kuah santan,kuah santan,kuah santan,-,kuah santan
+tepung hunkwee warna putih,1,tepung hunkwee warna putih,tepung hunkwee warna putih,tepung hunkwee warna putih,awalan token kanonik,tepung
+bubuk agar agar plain,1,bubuk plain,bubuk,bubuk,-,bubuk
+sirup gula merah,1,sirop gula merah,sirop gula merah,sirop gula merah,-,sirop gula merah
+ubi ungu yang sudah dikukus,1,ubi ungu dikukus,ubi,ubi,-,ubi
+pouch indomilk kental manis creamy matcha,1,pouch indomilk kental manis creamy matcha,indomilk kental manis creamy matcha,indomilk kental manis creamy matcha,-,indomilk kental manis creamy matcha
+santan kelapa sudah direbus,1,santan kelapa direbus,santan kelapa direbus,santan kelapa direbus,awalan token kanonik,santan
+simple sirup,1,simpel sirop,simpel sirop,simpel sirop,-,simpel sirop
+sirup gula,1,sirop gula,sirop gula,sirop gula,-,sirop gula
+jelly rasa kopi,1,jelly rasa kopi,jelly rasa kopi,jelly rasa kopi,-,jelly rasa kopi
+kopi instan,1,kopi instan,kopi instan,kopi instan,-,kopi instan
+chia seed,1,chia seed,chia seed,chia seed,-,chia seed
+rumput laut,1,rumput laut,rumput laut,rumput laut,-,rumput laut
+es batu yang dihaluskan,1,es batu dihaluskan,es batu,es batu,-,es batu
+pepaya,1,pepaya,pepaya,pepaya,-,pepaya
+mesis,1,mesis,mesis,mesis,-,mesis
+isian topping,1,isian topping,isian topping,isian topping,-,isian topping
+cendol,1,cendol,cendol,cendol,-,cendol
+jelly kelapa muda,1,jelly kelapa muda,jelly kelapa muda,jelly kelapa muda,-,jelly kelapa muda
+kental manis coklat,1,kental manis cokelat,kental manis cokelat,kental manis cokelat,-,kental manis cokelat
+agar agar untuk tambahan isian,1,tambahan isian,tambahan isian,tambahan isian,-,tambahan isian
+dcc lelehkan,1,dcc lelehkan,dcc lelehkan,dcc lelehkan,-,dcc lelehkan
+bahan pudding es doger,1,"(judul bagian, dibuang)",,,,
+bahan pudding pacar cina,1,"(judul bagian, dibuang)",,,,
+agar plain,1,plain,plain,plain,-,plain
+tape,1,tapai,tapai,tapai,-,tapai
+syrup rasa cocopandan,1,sirup rasa cocopandan,sirup rasa cocopandan,sirup rasa cocopandan,-,sirup rasa cocopandan
+sagu mutiara pacar cina,1,sagu mutiara pacar cina,sagu mutiara pacar cina,sagu mutiara pacar cina,awalan token kanonik,sagu mutiara
+vanila esens,1,vanila esens,vanila esens,vanila esens,-,vanila esens
+krimer bubuk,1,krimer bubuk,krimer bubuk,krimer bubuk,-,krimer bubuk
+bahan vla es doger,1,"(judul bagian, dibuang)",,,,
+krimer bubuk nabati,1,krimer bubuk nabati,krimer bubuk nabati,krimer bubuk nabati,-,krimer bubuk nabati
+potongan alpukat,1,potongan avokad,potongan avokad,potongan avokad,-,potongan avokad
+tape ketan,1,tapai ketan,tapai ketan,tapai ketan,-,tapai ketan
+pasta vanilla,1,pasta vanilla,pasta vanilla,pasta vanilla,-,pasta vanilla
+pasta doger,1,pasta doger,pasta doger,pasta doger,-,pasta doger
+kental manis original cap enaak,1,kental manis original cap enaak,kental manis original cap enaak,kental manis original cap enaak,-,kental manis original cap enaak
+tape ketan hitam,1,tapai ketan hitam,tapai ketan,tapai ketan,-,tapai ketan
+air kelapa,1,air kelapa,air kelapa,air kelapa,awalan token kanonik,air
+es serut,1,es serut,es serut,es serut,-,es serut
+air panas bukan mendidih,1,air panas bukan mendidih,air panas bukan mendidih,air panas bukan mendidih,awalan token kanonik,air
+kuah hangat,1,kuah hangat,kuah,kuah,-,kuah
+air untuk kuah,1,air kuah,air kuah,air kuah,awalan token kanonik,air
+daun jeruk optional,1,daun jeruk optional,daun jeruk optional,daun jeruk optional,awalan token kanonik,daun jeruk
+kacang sangrai untuk taburan,1,kacang sangrai taburan,kacang,kacang,-,kacang
+isian ronde,1,isian ronde,isian ronde,isian ronde,-,isian ronde
+sisir gula merah,1,sisir gula merah,sisir gula merah,sisir gula merah,-,sisir gula merah
+jahe merah bakar,1,jahe merah bakar,jahe merah,jahe merah,-,jahe merah
+sangrai kacang tanah,1,sangrai kacang tanah,sangrai kacang tanah,sangrai kacang tanah,-,sangrai kacang tanah
+tambahkan bertahap sesuai kebutuhan air hangat,1,tambahkan bertahap sesuai kebutuhan air hangat,tambahkan bertahap sesuai kebutuhan air hangat,tambahkan bertahap sesuai kebutuhan air hangat,-,tambahkan bertahap sesuai kebutuhan air hangat
+untuk kuah air,1,kuah air,kuah air,kuah air,-,kuah air
+kuah ronde,1,kuah ronde,kuah ronde,kuah ronde,-,kuah ronde
+kacang tanah kupas sangrai,1,kacang tanah kupas sangrai,kacang tanah,kacang tanah,-,kacang tanah
+bubuk gula aren organik,1,bubuk gula aren organik,bubuk gula aren organik,bubuk gula aren organik,-,bubuk gula aren organik
+pewarna merah cabai,1,pewarna merah cabai,pewarna merah cabai,pewarna merah cabai,awalan token kanonik,pewarna
+pewarna merah tua,1,pewarna merah tua,pewarna,pewarna,-,pewarna
+jahe di geprak,1,jahe geprak,jahe geprak,jahe geprak,awalan token kanonik,jahe
+kacang tanah di goreng,1,kacang tanah goreng,kacang tanah,kacang tanah,-,kacang tanah
+koin gula merah,1,koin gula merah,koin gula merah,koin gula merah,-,koin gula merah
+kacang tanah sangrai dan haluskan,1,kacang tanah sangrai; haluskan,kacang tanah; haluskan,kacang tanah; haluskan,-; -,kacang tanah; haluskan
+agar agar plain,1,plain,plain,plain,-,plain
+kolang kaling,1,kolang kaling,kolang kaling,kolang kaling,-,kolang kaling
+kacang tanah kupas,1,kacang tanah kupas,kacang tanah,kacang tanah,-,kacang tanah
+kacang tanah sangrai haluskan,1,kacang tanah sangrai haluskan,kacang tanah sangrai haluskan,kacang tanah sangrai haluskan,awalan token kanonik,kacang tanah
+bahan isian kacang,1,"(judul bagian, dibuang)",,,,
+air hangat sesuaikan boleh tambah,1,air hangat sesuaikan tambah,air hangat sesuaikan tambah,air hangat sesuaikan tambah,awalan token kanonik,air
+bahan kulit,1,"(judul bagian, dibuang)",,,,
+bahan kuah jahe,1,"(judul bagian, dibuang)",,,,
+jahe merah biasa,1,jahe merah biasa,jahe merah,jahe merah,-,jahe merah
+air untuk menguleni,1,air menguleni,air,air,-,air
+air pandan hangat direbus bersama daun pandan,1,air pandan hangat direbus bersama daun pandan,air pandan hangat direbus bersama daun pandan,air pandan hangat direbus bersama daun pandan,awalan token kanonik,air
+pewarna makanan merah dan hijau,1,pewarna makanan merah,pewarna makanan,pewarna makanan,-,pewarna makanan
+jahe merah,1,jahe merah,jahe merah,jahe merah,-,jahe merah
+bahan isian bola,1,"(judul bagian, dibuang)",,,,
+bahan bola ronde,1,"(judul bagian, dibuang)",,,,
+bahan lain,1,"(judul bagian, dibuang)",,,,
+jahe digeprek,1,jahe digeprek,jahe,jahe,-,jahe
+garam dan gula,1,garam; gula,garam; gula,garam; gula,-; -,garam; gula
+lemak sapi,1,lemak sapi,lemak sapi,lemak sapi,-,lemak sapi
+gula pasir rose brand dan garam,1,gula pasir rose brand; garam,gula pasir; garam,gula pasir; garam,-; -,gula pasir; garam
+kelapa oseng,1,kelapa oseng,kelapa oseng,kelapa oseng,awalan token kanonik,kelapa
+kacang halus,1,kacang halus,kacang,kacang,-,kacang
+santan yang encernya,1,santan encernya,santan encernya,santan encernya,awalan token kanonik,santan
+bumbu sate yang minyak,1,bumbu satai minyak,bumbu satai minyak,bumbu satai minyak,awalan token kanonik,bumbu
+kardamungu kapulaga,1,kardamungu kapulaga,kapulaga,kapulaga,-,kapulaga
+bahan ungkep,1,"(judul bagian, dibuang)",,,,
+bahan kuah sate,1,"(judul bagian, dibuang)",,,,
+bumbu bubuk untuk sate,1,bumbu bubuk satai,bumbu,bumbu,-,bumbu
+bawang merah ukuran besar atau,1,bawang merah ukuran besar,bawang merah ukuran besar,bawang merah ukuran besar,awalan token kanonik,bawang merah
+ketupat atau lontong,1,ketupat; lontong,ketupat; lontong,ketupat; lontong,-; -,ketupat; lontong
+kayu manis bagusnya dihaluskan juga dengan bahan bumbu halus,1,kayu manis bagusnya dihaluskan bahan bumbu halus,kayu manis bagusnya dihaluskan bahan bumbu halus,kayu manis bagusnya dihaluskan bahan bumbu halus,awalan token kanonik,kayu manis
+air untuk tambahan bumbu tumis,1,air tambahan bumbu tumis,air tambahan bumbu tumis,air tambahan bumbu tumis,awalan token kanonik,air
+sate secukupnya,1,satai secukupnya,satai,satai,-,satai
+ambu,1,ambu,ambu,ambu,-,ambu
+bumbu kering bumbu jadi instan bumbu sate padang,1,"(judul bagian, dibuang)",,,,
+kaldu jamur sesuai selera,1,kaldu jamur sesuai selera,kaldu jamur sesuai selera,kaldu jamur sesuai selera,awalan token kanonik,kaldu jamur
+g lengkuas,1,g lengkuas,g lengkuas,g lengkuas,-,g lengkuas
+daun bawang dipotong panjang,1,daun bawang dipotong panjang,daun bawang,daun bawang,-,daun bawang
+daun sop dipotong panjang,1,daun sup dipotong panjang,daun sup dipotong panjang,daun sup dipotong panjang,-,daun sup dipotong panjang
+hati sapi,1,hati sapi,hati sapi,hati sapi,-,hati sapi
+biji lidah sapi,1,biji lidah sapi,biji lidah sapi,biji lidah sapi,-,biji lidah sapi
+kunyit jempol kunyit,1,kunyit jempol kunyit,kunyit jempol kunyit,kunyit jempol kunyit,awalan token kanonik,kunyit
+bawang putih bawang putih,1,bawang putih bawang putih,bawang putih bawang putih,bawang putih bawang putih,awalan token kanonik,bawang putih
+tepung beras air,1,tepung beras air,tepung beras air,tepung beras air,awalan token kanonik,tepung beras
+bumbu daging,1,bumbu daging,bumbu daging,bumbu daging,awalan token kanonik,bumbu
+lengkuas jempol lengkuas,1,lengkuas jempol lengkuas,lengkuas jempol lengkuas,lengkuas jempol lengkuas,awalan token kanonik,lengkuas
+jahe jempol jahe,1,jahe jempol jahe,jahe jempol jahe,jahe jempol jahe,awalan token kanonik,jahe
+bawang merah bawang merah,1,bawang merah bawang merah,bawang merah bawang merah,bawang merah bawang merah,awalan token kanonik,bawang merah
+cabe rawit genggam,1,cabai rawit genggam,cabai rawit genggam,cabai rawit genggam,awalan token kanonik,cabai rawit
+sate,1,satai,satai,satai,-,satai
+isian berupa hati dan paru sapi,1,isian berupa hati; paru sapi,isian berupa hati; paru sapi,isian berupa hati; paru sapi,-; -,isian berupa hati; paru sapi
+air untuk larutan tepung,1,air larutan tepung,air larutan tepung,air larutan tepung,awalan token kanonik,air
+air untuk presto,1,air presto,air,air,-,air
+daging serta kulit ayam potong dadu difillet,1,daging kulit ayam potong dadu difillet,daging kulit ayam potong dadu difillet,daging kulit ayam potong dadu difillet,awalan token kanonik,daging
+larutan pengental campuran air,1,larutan pengental campuran air,larutan pengental campuran air,larutan pengental campuran air,-,larutan pengental campuran air
+bumbu sate padang beli di pajak pasar,1,bumbu satai padang beli pajak pasar,bumbu satai padang beli pajak pasar,bumbu satai padang beli pajak pasar,awalan token kanonik,bumbu
+jeruk nipis s topping,1,jeruk nipis s topping,jeruk nipis s topping,jeruk nipis s topping,awalan token kanonik,jeruk nipis
+daun pisang sebagai alas sate padang,1,daun pisang alas satai padang,daun pisang alas satai padang,daun pisang alas satai padang,awalan token kanonik,daun pisang
+lengkuas laos,1,lengkuas laos,lengkuas laos,lengkuas laos,awalan token kanonik,lengkuas
+pewarna bubuk makanan,1,pewarna bubuk makanan,pewarna bubuk makanan,pewarna bubuk makanan,awalan token kanonik,pewarna
+tepung beras air air sisa rebusan daging,1,tepung beras air air sisa rebusan daging,tepung beras air air sisa rebusan daging,tepung beras air air sisa rebusan daging,awalan token kanonik,tepung beras
+beras jagung,1,beras jagung,beras jagung,beras jagung,awalan token kanonik,beras
+santan instant kaldu,1,santan instant kaldu,santan instant kaldu,santan instant kaldu,awalan token kanonik,santan
+atau resep,1,"(judul bagian, dibuang)",,,,
+manisa,1,manisa,manisa,manisa,-,manisa
+bumbu ungkep opor,1,bumbu ungkep opor,bumbu ungkep opor,bumbu ungkep opor,awalan token kanonik,bumbu
+areh telur optional bila menggunakan telur kukus,1,areh telur optional bila menggunakan telur kukus,areh telur optional bila menggunakan telur kukus,areh telur optional bila menggunakan telur kukus,-,areh telur optional bila menggunakan telur kukus
+areh kuning telur kukus optional kalau menggunakan areh telur,1,areh kuning telur kukus optional kalau menggunakan areh telur,areh kuning telur kukus optional kalau menggunakan areh telur,areh kuning telur kukus optional kalau menggunakan areh telur,-,areh kuning telur kukus optional kalau menggunakan areh telur
+air kaldu ungkep,1,air kaldu ungkep,air kaldu ungkep,air kaldu ungkep,awalan token kanonik,air
+beras basmati,1,beras basmati,beras basmati,beras basmati,awalan token kanonik,beras
+minyak rose brand,1,minyak rose brand,minyak,minyak,-,minyak
+air sesuai takaran magicom masing masing,1,air sesuai takaran magicom masing masing,air sesuai takaran magicom masing masing,air sesuai takaran magicom masing masing,awalan token kanonik,air
+daun pisang untuk membungkus nasi,1,daun pisang membungkus nasi,daun pisang membungkus nasi,daun pisang membungkus nasi,awalan token kanonik,daun pisang
+daun jeruk dibuang tulang daunnya,1,daun jeruk dibuang tulang daunnya,daun jeruk dibuang tulang daunnya,daun jeruk dibuang tulang daunnya,awalan token kanonik,daun jeruk
+daun sereh digeprek,1,daun serai digeprek,daun serai,daun serai,-,daun serai
+cabai hijau keriting,1,cabai hijau keriting,cabai hijau keriting,cabai hijau keriting,awalan token kanonik,cabai
+msg satu rose brand,1,msg satu rose brand,msg satu rose brand,msg satu rose brand,awalan token kanonik,msg
+ikan jambal ukuran sedang,1,ikan jambal ukuran sedang,ikan jambal ukuran sedang,ikan jambal ukuran sedang,awalan token kanonik,ikan
+ayam dan tahu goreng,1,ayam; tahu goreng,ayam; tahu,ayam; tahu,-; -,ayam; tahu
+teri nasi,1,teri nasi,teri nasi,teri nasi,-,teri nasi
+petai iris,1,petai iris,petai,petai,-,petai
+teri goreng,1,teri goreng,teri,teri,-,teri
+ikan asin apa saja,1,ikan asin apa,ikan asin apa,ikan asin apa,awalan token kanonik,ikan asin
+serai ukuran kecil,1,serai ukuran kecil,serai ukuran kecil,serai ukuran kecil,awalan token kanonik,serai
+bawang merah ukuran besar,1,bawang merah ukuran besar,bawang merah ukuran besar,bawang merah ukuran besar,awalan token kanonik,bawang merah
+teri nasi basah,1,teri nasi basah,teri nasi,teri nasi,-,teri nasi
+besar sereh,1,besar serai,serai,serai,-,serai
+royco ayam dan garam,1,royco ayam; garam,ayam; garam,ayam; garam,-; -,ayam; garam
+mata asam jawa tanpa biji,1,mata asam jawa biji,mata asam jawa biji,mata asam jawa biji,-,mata asam jawa biji
+sayur tauge,1,sayur taoge,sayur taoge,sayur taoge,awalan token kanonik,sayur
+sayur wortel,1,sayur wortel,sayur wortel,sayur wortel,awalan token kanonik,sayur
+sayur kacang panjang,1,sayur kacang panjang,sayur,sayur,-,sayur
+sayur mentimun,1,sayur mentimun,sayur mentimun,sayur mentimun,awalan token kanonik,sayur
+sayur kol,1,sayur kol,sayur,sayur,-,sayur
+sambal pecel,1,sambal pecel,sambal pecel,sambal pecel,awalan token kanonik,sambal
+lauk,1,lauk,lauk,lauk,-,lauk
+sayur kuluban,1,sayur kuluban,sayur kuluban,sayur kuluban,awalan token kanonik,sayur
+kering tempe basah,1,kering tempe basah,kering tempe,kering tempe,-,kering tempe
+bayam atau kangkung,1,bayam; kangkung,bayam; kangkung,bayam; kangkung,-; -,bayam; kangkung
+bumbu pecel,1,bumbu pecel,bumbu pecel,bumbu pecel,awalan token kanonik,bumbu
+kencur kecil kecil,1,kencur kecil kecil,kencur,kencur,-,kencur
+rawit orange,1,rawit oranye,rawit oranye,rawit oranye,awalan token kanonik,rawit
+cabe merah kriting,1,cabai merah kriting,cabai merah kriting,cabai merah kriting,rapidfuzz ratio 97,cabai merah keriting
+air hangat untuk melarutkan sambal pecel,1,air hangat melarutkan sambal pecel,air hangat melarutkan sambal pecel,air hangat melarutkan sambal pecel,awalan token kanonik,air
+sambal pecel madiun,1,sambal pecel madiun,sambal pecel madiun,sambal pecel madiun,awalan token kanonik,sambal
+cabe rawit merah sesuaikan selera padasnya,1,cabai rawit merah sesuaikan selera padasnya,cabai rawit merah sesuaikan selera padasnya,cabai rawit merah sesuaikan selera padasnya,awalan token kanonik,cabai rawit
+lada butiran,1,lada butiran,lada butiran,lada butiran,awalan token kanonik,lada
+air untuk merebus bebek sy,1,air merebus bebek sy,air,air,-,air
+bebek sy,1,bebek sy,bebek,bebek,-,bebek
+lada hitam butiran,1,lada hitam butiran,lada hitam butiran,lada hitam butiran,awalan token kanonik,lada
+daun singkong rebus untuk isian bebek,1,daun singkong rebus isian bebek,daun singkong rebus isian bebek,daun singkong rebus isian bebek,-,daun singkong rebus isian bebek
+jeruk nipis garam,1,jeruk nipis garam,jeruk nipis garam,jeruk nipis garam,awalan token kanonik,jeruk nipis
+lengkuah seukuran jari manis,1,lengkuah seukuran jari manis,lengkuah seukuran jari manis,lengkuah seukuran jari manis,-,lengkuah seukuran jari manis
+bumbu genep,1,bumbu genep,bumbu genep,bumbu genep,awalan token kanonik,bumbu
+kunyit seukuran jari manis,1,kunyit seukuran jari manis,kunyit seukuran jari manis,kunyit seukuran jari manis,awalan token kanonik,kunyit
+bubuk terasi ajinomoto,1,bubuk terasi ajinomoto,bubuk terasi ajinomoto,bubuk terasi ajinomoto,-,bubuk terasi ajinomoto
+bubuk ketumbar,1,bubuk ketumbar,bubuk ketumbar,bubuk ketumbar,-,bubuk ketumbar
+minyak u menumis,1,minyak u menumis,minyak u menumis,minyak u menumis,awalan token kanonik,minyak
+daun jeruk iris halus,1,daun jeruk iris halus,daun jeruk,daun jeruk,-,daun jeruk
+air perasan jeruk nipis,1,air perasan jeruk nipis,air perasan jeruk nipis,air perasan jeruk nipis,awalan token kanonik,air
+cabe caplak,1,cabai caplak,cabai caplak,cabai caplak,awalan token kanonik,cabai
+lain lain,1,"(judul bagian, dibuang)",,,,
+minyak goreng untuk menumis bumbu,1,minyak goreng menumis bumbu,minyak goreng,minyak goreng,-,minyak goreng
+bebek peking kg,1,bebek peking kg,bebek peking kg,bebek peking kg,awalan token kanonik,bebek
+terasi bakar sangrai,1,terasi bakar sangrai,terasi,terasi,-,terasi
+cabai rawit setan domba,1,cabai rawit setan domba,cabai rawit setan domba,cabai rawit setan domba,awalan token kanonik,cabai rawit setan
+bebek muda,1,bebek muda,bebek,bebek,-,bebek
+merica hitam,1,merica hitam,merica hitam,merica hitam,-,merica hitam
+jeruk limau kecil,1,jeruk limau kecil,jeruk limau,jeruk limau,-,jeruk limau
+alas mengukus,1,alas mengukus,alas,alas,-,alas
+kunyit sudah bakar,1,kunyit bakar,kunyit,kunyit,-,kunyit
+dari biji pala ukuran kecil,1,biji pala ukuran kecil,biji pala ukuran kecil,biji pala ukuran kecil,-,biji pala ukuran kecil
+pelepah kecil daun pisang,1,pelepah kecil daun pisang,pelepah kecil daun pisang,pelepah kecil daun pisang,-,pelepah kecil daun pisang
+serai putihnya u rajang,1,serai putihnya u rajang,serai putihnya u rajang,serai putihnya u rajang,awalan token kanonik,serai
+kemiri sudah sangrai,1,kemiri sangrai,kemiri,kemiri,-,kemiri
+kecombrang honje,1,kecombrang honje,kecombrang honje,kecombrang honje,awalan token kanonik,kecombrang
+jahe iris tipis,1,jahe iris tipis,jahe,jahe,-,jahe
+kunyit iris tipis,1,kunyit iris tipis,kunyit,kunyit,-,kunyit
+kencur iris tipis,1,kencur iris tipis,kencur,kencur,-,kencur
+serai iris tipis,1,serai iris tipis,serai,serai,-,serai
+stgh bawang bombay iris tipis,1,stgh bawang bombay iris tipis,bawang bombay,bawang bombay,-,bawang bombay
+jeruk nipis dan sejumput garam,1,jeruk nipis; sejumput garam,jeruk nipis; sejumput garam,jeruk nipis; sejumput garam,-; -,jeruk nipis; sejumput garam
+lengkuas iris geprek,1,lengkuas iris geprek,lengkuas,lengkuas,-,lengkuas
+laos uk ibu jari,1,laos uk ibu jari,laos uk ibu jari,laos uk ibu jari,-,laos uk ibu jari
+kencur sedikit banyak,1,kencur sedikit banyak,kencur sedikit banyak,kencur sedikit banyak,awalan token kanonik,kencur
+daun pisang untuk alas,1,daun pisang alas,daun pisang alas,daun pisang alas,awalan token kanonik,daun pisang
+bebek ayam kampung,1,bebek ayam kampung,bebek ayam kampung,bebek ayam kampung,awalan token kanonik,bebek
+ayam giling dada paha,1,ayam giling dada paha,ayam giling dada paha,ayam giling dada paha,awalan token kanonik,ayam
+minyak kelapa panas,1,minyak kelapa panas,minyak kelapa,minyak kelapa,-,minyak kelapa
+bahan bumbu utama,1,"(judul bagian, dibuang)",,,,
+ikan kuwe,1,ikan kuwe,ikan kuwe,ikan kuwe,awalan token kanonik,ikan
+sweet soy sauce,1,sweet soy sauce,sweet soy sauce,sweet soy sauce,-,sweet soy sauce
+salt,1,salt,salt,salt,-,salt
+curly red chilies,1,curly red chilies,curly red chilies,curly red chilies,-,curly red chilies
+candlenuts,1,candlenuts,candlenuts,candlenuts,-,candlenuts
+cooking oil,1,cooking oil,cooking oil,cooking oil,-,cooking oil
+bird s eye chilies,1,bird s eye chilies,bird s eye chilies,bird s eye chilies,-,bird s eye chilies
+granulated sugar,1,granulated sugar,granulated sugar,granulated sugar,-,granulated sugar
+oyster sauce,1,oyster sauce,oyster sauce,oyster sauce,-,oyster sauce
+medium sized gourami fish,1,medium sized gourami fish,medium sized gourami fish,medium sized gourami fish,-,medium sized gourami fish
+tamarind paste,1,tamarind paste,tamarind paste,tamarind paste,-,tamarind paste
+shallots,1,shallots,shallots,shallots,-,shallots
+ground spices,1,ground spices,ground spices,ground spices,-,ground spices
+galangal,1,galangal,galangal,galangal,-,galangal
+margarine,1,margarin,margarin,margarin,-,margarin
+cloves garlic,1,cloves garlic,cloves garlic,cloves garlic,-,cloves garlic
+ikan gurame sedang,1,ikan gurame sedang,ikan gurame sedang,ikan gurame sedang,awalan token kanonik,ikan
+water,1,water,water,water,-,water
+ingredients,1,ingredients,ingredients,ingredients,-,ingredients
+coriander,1,coriander,coriander,coriander,-,coriander
+kaldu bubuk penyedap,1,kaldu bubuk penyedap,kaldu bubuk,kaldu bubuk,-,kaldu bubuk
+bumbu marinasi instan,1,bumbu marinasi instan,bumbu marinasi instan,bumbu marinasi instan,awalan token kanonik,bumbu
+daun selada,1,daun selada,daun selada,daun selada,-,daun selada
+sambal goreng,1,sambal goreng,sambal,sambal,-,sambal
+ikan gurami,1,ikan gurami,ikan gurami,ikan gurami,awalan token kanonik,ikan
+minyak goreng dan air,1,minyak goreng; air,minyak goreng; air,minyak goreng; air,-; -,minyak goreng; air
+saus tambahan,1,saus tambahan,saus tambahan,saus tambahan,-,saus tambahan
+bumbu oles,1,bumbu oles,bumbu oles,bumbu oles,awalan token kanonik,bumbu
+ikan bandeng uk kg,1,ikan bandeng uk kg,ikan bandeng uk kg,ikan bandeng uk kg,awalan token kanonik,ikan bandeng
+bahan marinasi,1,"(judul bagian, dibuang)",,,,
+ikan mata besar berat kg,1,ikan mata besar berat kg,ikan mata besar berat kg,ikan mata besar berat kg,awalan token kanonik,ikan
+ikan kakap nila ukuran kecil sedang,1,ikan kakap nila ukuran kecil sedang,ikan kakap nila ukuran kecil sedang,ikan kakap nila ukuran kecil sedang,awalan token kanonik,ikan kakap
+kecap maniss,1,kecap maniss,kecap maniss,kecap maniss,rapidfuzz ratio 96,kecap manis
+air jeruk limau,1,air jeruk limau,air jeruk limau,air jeruk limau,awalan token kanonik,air
+kembung,1,kembung,kembung,kembung,-,kembung
+sambal matah bali,1,sambal matah bali,sambal matah bali,sambal matah bali,awalan token kanonik,sambal
+minyak goreng untuk olesan,1,minyak goreng olesan,minyak goreng olesan,minyak goreng olesan,awalan token kanonik,minyak goreng
+kecap indofood kemasan g,1,kecap indofood kemasan g,kecap indofood kemasan g,kecap indofood kemasan g,awalan token kanonik,kecap
+madu,1,madu,madu,madu,-,madu
+lalapan segar,1,lalapan segar,lalapan,lalapan,-,lalapan
+serai ambil bagian putihnya,1,serai ambil bagian putihnya,serai ambil bagian putihnya,serai ambil bagian putihnya,-,serai ambil bagian putihnya
+bumbu merah jimbaran,1,bumbu merah jimbaran,bumbu merah jimbaran,bumbu merah jimbaran,awalan token kanonik,bumbu
+bahan tambahan yang tidak di bakar,1,"(judul bagian, dibuang)",,,,
+ikan bawal segar,1,ikan bawal segar,ikan bawal segar,ikan bawal segar,awalan token kanonik,ikan
+sambal dabu dabu,1,sambal dabu dabu,sambal dabu dabu,sambal dabu dabu,awalan token kanonik,sambal
+garam untuk perasa,1,garam perasa,garam perasa,garam perasa,awalan token kanonik,garam
+sereh iris bagian putih,1,serai iris bagian putih,serai iris bagian putih,serai iris bagian putih,awalan token kanonik,serai
+ikan kakap putih,1,ikan kakap putih,ikan kakap,ikan kakap,-,ikan kakap
+minyak goreng rose brand untuk menggoreng,1,minyak goreng rose brand menggoreng,minyak goreng,minyak goreng,-,minyak goreng

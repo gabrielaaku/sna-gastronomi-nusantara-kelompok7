@@ -1,0 +1,15 @@
+Ukuran,Nilai
+jumlah resep,625
+jumlah simpul (bahan),822
+jumlah sisi (pasangan bahan),17638
+density,0.0523
+rata-rata derajat,42.91
+derajat maksimum,669
+jumlah komponen terhubung,1
+ukuran komponen terbesar,822
+diameter (komponen terbesar),4
+rata-rata panjang jalur (komponen terbesar),2.035
+rata-rata clustering coefficient,0.841
+transitivity (clustering global),0.267
+degree assortativity,-0.334
+sisi dengan bobot 1,65.9%

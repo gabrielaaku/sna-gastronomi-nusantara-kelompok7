@@ -1,0 +1,823 @@
+id,label,frekuensi,daerah_dominan,jumlah_daerah,komunitas_louvain
+1,abon,1,Kalimantan Timur,1,K4
+2,acar,2,Aceh,2,K4
+3,acar bawang merah,2,Aceh,1,K3
+4,adas,2,Kalimantan Selatan,2,K4
+5,adas manis,6,Kalimantan Selatan,3,K4
+6,adonan ikan,1,Sumatera Selatan,1,K1
+7,adonan kulit,1,DI Yogyakarta,1,K1
+8,air,338,Maluku,31,K1
+9,air asam,3,Sulawesi Barat,2,K3
+10,air asam jawa,20,Banten,10,K3
+11,air bersih,7,Riau,7,K4
+12,air cucian beras,6,Sulawesi Selatan,1,K4
+13,air es,6,Sumatera Selatan,4,K1
+14,air jeruk nipis,5,Kalimantan Timur,4,K3
+15,air matang,9,Jawa Barat,4,K3
+16,air merebus ronde,4,Jawa Tengah,1,K1
+17,air mineral,3,Kalimantan Utara,2,K5
+18,air suhu ruang,4,Sulawesi Barat,2,K3
+19,alas,1,Bali,1,K2
+20,alat,1,Bali,1,K4
+21,all purpose seasoning,1,Nusa Tenggara Timur,1,K5
+22,aluminium foil,4,Papua Barat,3,K2
+23,ambu,1,Sumatera Barat,1,K6
+24,andaliman,10,Sumatera Utara,1,K2
+25,areh kuning telur kukus optional kalau menggunakan areh telur,1,Jawa Tengah,1,K1
+26,areh telur optional bila menggunakan telur kukus,1,Jawa Tengah,1,K1
+27,asam,2,Sulawesi Tengah,2,K5
+28,asam cakalang,1,Sumatera Utara,1,K2
+29,asam cikala,1,Sumatera Utara,1,K2
+30,asam galugur,2,Sumatera Utara,1,K2
+31,asam gelugur,4,Sumatera Utara,1,K2
+32,asam jawa,28,Sulawesi Tengah,10,K5
+33,asam kandis,4,Bengkulu,3,K2
+34,asam kecombrang,1,Sumatera Utara,1,K2
+35,asam keping,1,Jambi,1,K3
+36,asam mangga,2,Sulawesi Barat,1,K3
+37,asam potong,2,Sumatera Utara,1,K2
+38,asam siala,1,Sumatera Utara,1,K2
+39,asam siala digeprek,1,Sumatera Utara,1,K2
+40,asam sunti,1,Sumatera Utara,1,K2
+41,ati ampela,1,Aceh,1,K3
+42,avokad,2,Jawa Barat,1,K1
+43,ayam,57,Nusa Tenggara Barat,14,K4
+44,ayam kampung,7,Kalimantan Selatan,5,K4
+45,ayam potong,3,Nusa Tenggara Barat,3,K2
+46,babat sapi rebus,1,Sulawesi Selatan,1,K4
+47,baby potato,1,Sumatera Barat,1,K3
+48,baking powder,4,Kepulauan Riau,4,K1
+49,bakso,1,Aceh,1,K4
+50,bakso ikan,1,Aceh,1,K3
+51,bakso sapi,1,Aceh,1,K3
+52,balungan ayam,1,DI Yogyakarta,1,K1
+53,bamer,7,Lampung,7,K4
+54,bandeng,7,Banten,1,K4
+55,baput,9,Lampung,9,K4
+56,base genep,1,Bali,1,K2
+57,base wangen,1,Bali,1,K2
+58,bawah,1,Papua Barat,1,K2
+59,bawang,56,Sulawesi Tengah,15,K4
+60,bawang batak,8,Sumatera Utara,1,K2
+61,bawang bombai,4,Kalimantan Tengah,3,K5
+62,bawang bombay,13,Kalimantan Utara,6,K5
+63,bawang daun,4,Nusa Tenggara Timur,4,K5
+64,bawang merah,328,Sumatera Utara,32,K2
+65,bawang putih,342,Sumatera Utara,31,K2
+66,bawmer iris tipis,1,Bali,1,K4
+67,bawput iris tipis,1,Bali,1,K4
+68,bayam,18,Sulawesi Barat,5,K3
+69,bebek,12,Bali,1,K2
+70,belimbing,1,Sumatera Utara,1,K2
+71,belimbing wuluh,7,Maluku,4,K2
+72,bengkuang,3,Jawa Timur,1,K3
+73,beras,28,Kalimantan Barat,8,K3
+74,beras ketan,7,Kalimantan Timur,3,K1
+75,beras pulen,3,Kalimantan Timur,1,K4
+76,beras putih,6,Kalimantan Timur,3,K1
+77,besar asam jawa air panas,1,Jawa Timur,1,K3
+78,besar laos iris tipis,1,Nusa Tenggara Timur,1,K5
+79,bihun,1,Kalimantan Selatan,1,K4
+80,bihun jagung,1,Kalimantan Selatan,1,K4
+81,bihun rebus tiriskan,1,Kalimantan Selatan,1,K2
+82,biji cabai besar merah,1,Banten,1,K4
+83,biji lidah sapi,1,Sumatera Barat,1,K6
+84,biji pala ukuran kecil,1,Bali,1,K2
+85,biji wijen secukupnya,1,Jawa Timur,1,K1
+86,bila perlu kaldu ayam,1,DKI Jakarta,1,K4
+87,bird s eye chilies,1,Bali,1,K5
+88,blackpepper,1,Kalimantan Utara,1,K4
+89,bombay,1,Kalimantan Utara,1,K1
+90,bone broth sapi,1,Kalimantan Barat,1,K2
+91,bonggol kencur,1,Bali,1,K2
+92,breadcrumbs,1,Kalimantan Utara,1,K4
+93,brokoli,1,Sulawesi Utara,1,K1
+94,bt kemiri,1,Riau,1,K2
+95,buang bijinya cabai merah besar,1,DKI Jakarta,1,K4
+96,buang insangnya,1,Kalimantan Utara,1,K5
+97,bubbor paddas instan bumbu instan,1,Kalimantan Barat,1,K3
+98,bubuk,2,Lampung,2,K1
+99,bubuk bawang putih,1,Jawa Barat,1,K3
+100,bubuk cabai merah,1,Sulawesi Selatan,1,K4
+101,bubuk gula aren organik,1,Jawa Tengah,1,K1
+102,bubuk kari,5,Aceh,2,K3
+103,bubuk kayu manis,1,DKI Jakarta,1,K3
+104,bubuk ketumbar,1,Bali,1,K2
+105,bubuk kunyit,2,Sulawesi Barat,2,K3
+106,bubuk spekulas,1,DKI Jakarta,1,K1
+107,bubuk telur asin,1,Kalimantan Utara,1,K5
+108,bubuk terasi ajinomoto,1,Bali,1,K2
+109,bubuk udang,1,DKI Jakarta,1,K4
+110,bumbu,93,Sumatera Barat,16,K3
+111,bumbu dasar,6,Nusa Tenggara Timur,4,K1
+112,buncis,1,Jawa Tengah,1,K2
+113,bunga kecombrang,4,Sumatera Utara,2,K2
+114,bunga lawang,19,Kalimantan Selatan,5,K4
+115,bunga sisir,1,Kalimantan Selatan,1,K4
+116,bungkus plastik santan murni,1,Sumatera Barat,1,K2
+117,buntut sapi,1,Jawa Timur,1,K7
+118,buras ketupat,2,Sulawesi Selatan,1,K4
+119,buras nasi putih lontong,1,Sulawesi Selatan,1,K4
+120,butir kemiri,1,Kalimantan Tengah,1,K6
+121,butter,2,Kalimantan Utara,2,K1
+122,butter margarin aku gr wisman,1,DKI Jakarta,1,K1
+123,bwg merah,2,Sulawesi Barat,2,K3
+124,bwg merah iris,1,Maluku Utara,1,K3
+125,bwg putih,2,Sulawesi Barat,2,K3
+126,cabai,29,Aceh,17,K2
+127,cabai keriting,33,Nusa Tenggara Timur,15,K2
+128,cabai merah,95,Bengkulu,25,K2
+129,cabai merah keriting,88,Nusa Tenggara Barat,20,K2
+130,cabai rawit,217,Riau,30,K2
+131,cabai rawit oranye,5,Papua Barat,4,K2
+132,cabai rawit setan,4,Kalimantan Utara,3,K2
+133,cakue,2,Kalimantan Barat,1,K5
+134,cakwe,1,Kalimantan Barat,1,K5
+135,camba,1,Jawa Timur,1,K3
+136,cambah,1,Jawa Timur,1,K3
+137,cambah rebus,1,Jawa Timur,1,K3
+138,candlenuts,1,Bali,1,K5
+139,casein plain,1,DKI Jakarta,1,K3
+140,cecek,1,DKI Jakarta,1,K4
+141,ceker,1,Banten,1,K3
+142,ceker ayam,3,Kalimantan Tengah,2,K4
+143,cendol,1,Jawa Barat,1,K1
+144,cendol kecebong,2,Jawa Barat,1,K1
+145,cendol thailand kuah,1,Jawa Barat,1,K1
+146,cengkih,28,Kalimantan Selatan,6,K4
+147,centong kecil nasi sisa,1,DKI Jakarta,1,K1
+148,centong nasi,2,Sumatera Selatan,2,K4
+149,cetakan,1,Sumatera Selatan,1,K1
+150,cetakan kue nona manis,1,DI Yogyakarta,1,K1
+151,chia seed,1,Jawa Barat,1,K1
+152,chia seed rendam air hangat,1,Jawa Barat,1,K1
+153,chocomory cokelat,1,DI Yogyakarta,1,K1
+154,chopper menggiling bahan,1,Bali,1,K4
+155,cikala geprek,1,Sumatera Utara,1,K2
+156,cincau hitam,2,Jawa Barat,1,K1
+157,cingur,4,Jawa Timur,1,K3
+158,cingur sapi,6,Jawa Timur,1,K3
+159,classic dry rub,1,Nusa Tenggara Timur,1,K5
+160,cloves garlic,1,Bali,1,K5
+161,cm kunyit,1,Kalimantan Tengah,1,K6
+162,cm lengkuas,1,Kalimantan Tengah,1,K6
+163,coconut sugar,2,Nusa Tenggara Timur,2,K5
+164,cokelat almond,1,Jawa Timur,1,K1
+165,cokelat bubuk,5,DI Yogyakarta,3,K1
+166,cokelat meses,1,Jawa Timur,1,K1
+167,cokelat meses isian,2,Jawa Timur,1,K1
+168,cooking oil,1,Bali,1,K5
+169,coriander,1,Bali,1,K5
+170,cream of tartar,1,DKI Jakarta,1,K1
+171,creamer,1,Jawa Barat,1,K1
+172,cuka,2,Aceh,1,K3
+173,cumi,2,Aceh,2,K3
+174,cumi segar,1,Bali,1,K2
+175,curly red chilies,1,Bali,1,K5
+176,dada ayam,11,Kalimantan Selatan,6,K2
+177,daging,30,Banten,13,K1
+178,daging ayam,8,Kalimantan Tengah,6,K2
+179,daging ikan tenggiri giling,3,Kepulauan Riau,2,K1
+180,daging sapi,62,Sulawesi Selatan,8,K4
+181,daging sapi lemak,3,Sumatera Barat,1,K2
+182,daun basil,1,Maluku Utara,1,K3
+183,daun bawang,85,Kalimantan Selatan,19,K4
+184,daun bayam,3,Sulawesi Utara,2,K3
+185,daun gedi,2,Kalimantan Barat,2,K3
+186,daun jeruk,190,Riau,23,K2
+187,daun jeruk purut,9,Bengkulu,7,K2
+188,daun kari,4,Riau,3,K5
+189,daun katuk,1,Sulawesi Utara,1,K3
+190,daun kelor siangi cuci bersih,1,Sulawesi Tenggara,1,K3
+191,daun kemangi,37,Sulawesi Utara,12,K3
+192,daun kunyit,27,Sulawesi Utara,6,K3
+193,daun labu,1,Jawa Tengah,1,K3
+194,daun mangkokan diiris kasar,1,Bengkulu,1,K2
+195,daun melinjo secukupnya,1,Jawa Tengah,1,K1
+196,daun pakis,1,Riau,1,K2
+197,daun pandan,41,Kalimantan Timur,12,K1
+198,daun pepaya jepang,1,Nusa Tenggara Timur,1,K5
+199,daun pisang,18,Banten,7,K2
+200,daun pre iris tipis,2,Kalimantan Barat,2,K4
+201,daun salam,167,Sulawesi Selatan,20,K2
+202,daun santan,1,Jawa Barat,1,K1
+203,daun selada,1,Bali,1,K3
+204,daun seledri,7,Bengkulu,5,K4
+205,daun serai,5,Sumatera Utara,3,K2
+206,daun serei,1,Sulawesi Tenggara,1,K3
+207,daun singkong,1,Lampung,1,K3
+208,daun singkong direbus beri garam,1,Bali,1,K1
+209,daun singkong rebus,1,Lampung,1,K3
+210,daun singkong rebus hingga empuk,1,Bali,1,K2
+211,daun singkong rebus isian bebek,1,Bali,1,K2
+212,daun sup,2,Kalimantan Selatan,1,K4
+213,daun sup diiris kasar,1,Bengkulu,1,K2
+214,daun sup dipotong panjang,1,Sumatera Barat,1,K6
+215,daun talas bungkus,1,Bengkulu,1,K2
+216,daun talas muda,1,Bengkulu,1,K2
+217,daun talas secukupnya membungkus,1,Bengkulu,1,K2
+218,dcc,1,DI Yogyakarta,1,K1
+219,dcc isian,1,DI Yogyakarta,1,K1
+220,dcc lelehkan,1,Jawa Barat,1,K1
+221,dihaluskan kasar,1,Maluku Utara,1,K3
+222,dried oregano,1,Nusa Tenggara Timur,1,K5
+223,durian,1,Jambi,1,K1
+224,durian difermentasi resep terlampir https cookpad com id resep unlisted token skqzlffvs c gfmvx wwusd,1,Lampung,1,K3
+225,durian tempoyak,1,Lampung,1,K3
+226,ebi,7,Aceh,5,K1
+227,emping,10,DKI Jakarta,4,K4
+228,emulsifier,1,DI Yogyakarta,1,K1
+229,erythritol,1,DKI Jakarta,1,K3
+230,es batu,15,Jawa Barat,4,K1
+231,es krim,1,Bali,1,K4
+232,es serut,1,Jawa Barat,1,K1
+233,esens vanila,1,DKI Jakarta,1,K1
+234,essen pandan,1,Jawa Timur,1,K1
+235,essence rum bakar,1,DKI Jakarta,1,K3
+236,evaporasi,2,Jawa Barat,1,K1
+237,evaporated,2,Jawa Barat,1,K1
+238,evoo,1,Nusa Tenggara Timur,1,K5
+239,fiber creme,1,Banten,1,K4
+240,filet ikan patin,1,Bali,1,K2
+241,filet tuna segar,1,Maluku Utara,1,K3
+242,five spice,1,Sumatera Barat,1,K2
+243,g ikan peda,1,Papua Barat,1,K2
+244,g lengkuas,1,Sumatera Barat,1,K6
+245,galangal,1,Bali,1,K5
+246,garam,463,Sumatera Utara,31,K1
+247,garam gula,4,Maluku Utara,4,K2
+248,garam halus,8,Papua Barat,7,K1
+249,gegalit,1,Kalimantan Selatan,1,K4
+250,geganti,3,Kalimantan Selatan,1,K4
+251,gegentil,1,Kalimantan Selatan,1,K4
+252,gelugur,1,Sumatera Utara,1,K2
+253,genggan kol ungu,1,Jawa Timur,1,K3
+254,gigi penyemat,1,Kalimantan Utara,1,K2
+255,goreng,1,Jawa Timur,1,K3
+256,goreng ikan asin kapas,1,Sulawesi Utara,1,K1
+257,gori nangka muda,2,DI Yogyakarta,1,K2
+258,granulated sugar,1,Bali,1,K5
+259,ground black pepper,1,Nusa Tenggara Timur,1,K5
+260,ground spices,1,Bali,1,K5
+261,gula,63,Bengkulu,26,K2
+262,gula aren,11,DI Yogyakarta,8,K1
+263,gula halus,14,DI Yogyakarta,5,K1
+264,gula jawa,8,DI Yogyakarta,4,K1
+265,gula merah,96,Nusa Tenggara Barat,16,K3
+266,gula pasir,166,DI Yogyakarta,27,K1
+267,gulpas,1,Banten,1,K4
+268,halawa kaldu rasa ayam,2,Kalimantan Utara,2,K5
+269,halawa kaldu rasa sapi,1,Nusa Tenggara Timur,1,K5
+270,halia jahe,1,Maluku,1,K2
+271,haluskan,1,Jawa Tengah,1,K1
+272,hati sapi,1,Sumatera Barat,1,K6
+273,herati saffron,1,Sulawesi Tengah,1,K1
+274,himalayan salt,2,Gorontalo,2,K5
+275,himsalt,4,Nusa Tenggara Timur,2,K5
+276,hintalu masak habang,1,Kalimantan Timur,1,K1
+277,ibu jari,1,Jawa Tengah,1,K2
+278,iga sapi,4,Sulawesi Tengah,4,K4
+279,ikan,53,Maluku Utara,18,K3
+280,ikan asin,7,Kalimantan Barat,3,K3
+281,ikan bandeng,8,Banten,4,K2
+282,ikan kakap,8,Maluku,5,K2
+283,ikan kembung,12,Gorontalo,4,K2
+284,ikan mas,12,Sumatera Utara,2,K2
+285,ikan nila,4,Lampung,3,K3
+286,ikan patin,15,Riau,4,K2
+287,ikan tenggiri giling,4,Sumatera Selatan,2,K1
+288,ikan teri,8,Jambi,6,K3
+289,indomie goreng aceh,1,Aceh,1,K4
+290,indomilk kental manis creamy matcha,5,Jawa Barat,3,K1
+291,ingredients,1,Bali,1,K5
+292,irisan daun bawang,1,DKI Jakarta,1,K4
+293,irisan daun bawang prei,1,Sulawesi Selatan,1,K4
+294,irisan jeruk nipis,1,Sulawesi Selatan,1,K4
+295,irisan tomat,1,DKI Jakarta,1,K4
+296,isian,1,DI Yogyakarta,1,K1
+297,isian berupa hati,1,Sumatera Barat,1,K4
+298,isian cokelat,1,DI Yogyakarta,1,K1
+299,isian gula merah disisir,1,Jawa Tengah,1,K1
+300,isian keju,1,DI Yogyakarta,1,K1
+301,isian ronde,1,Jawa Tengah,1,K1
+302,isian rujak,1,Jawa Timur,1,K3
+303,isian soto,1,Kalimantan Selatan,1,K4
+304,isian topping,1,Jawa Barat,1,K1
+305,jagung,21,Gorontalo,7,K3
+306,jagung manis,20,Gorontalo,5,K3
+307,jahe,161,Sumatera Utara,24,K2
+308,jahe merah,3,Jawa Tengah,1,K1
+309,jambu klotok,1,Jawa Timur,1,K3
+310,jamur champignon,1,Sulawesi Utara,1,K1
+311,jamur enoki,1,Jawa Timur,1,K3
+312,jamur tiram,1,Sumatera Barat,1,K2
+313,jantung pisang,6,Sulawesi Barat,2,K3
+314,jari jahe,4,Banten,3,K2
+315,jari kencur,1,Banten,1,K4
+316,jari kunyit,5,Riau,3,K2
+317,jari lengkuas,1,Banten,1,K4
+318,jawa,5,Sulawesi Tengah,3,K3
+319,jelly cincau,1,Jawa Barat,1,K1
+320,jelly kelapa muda,1,Jawa Barat,1,K1
+321,jelly rasa cincau,2,Jawa Barat,1,K1
+322,jelly rasa kopi,1,Jawa Barat,1,K1
+323,jempol jahe,1,Bali,1,K2
+324,jempol lengkuas,2,Sulawesi Utara,2,K2
+325,jengkol,2,Sumatera Barat,1,K2
+326,jeniper,1,Gorontalo,1,K3
+327,jeruk,1,Lampung,1,K3
+328,jeruk ikan,1,Maluku Utara,1,K3
+329,jeruk ikan jeruk nipis,1,Maluku Utara,1,K3
+330,jeruk kunci,2,Maluku Utara,2,K1
+331,jeruk kunci lemon cui,2,Maluku Utara,1,K1
+332,jeruk kunci or lemon cui,1,Maluku Utara,1,K3
+333,jeruk lemon,1,Papua Barat,1,K2
+334,jeruk lemon jeruk sambal,1,Bali,1,K2
+335,jeruk limau,16,Lampung,7,K4
+336,jeruk limo,2,Gorontalo,2,K3
+337,jeruk limo utk kucuran,1,Jawa Barat,1,K3
+338,jeruk nipis,82,Papua Barat,20,K2
+339,jeruk nipis ambil airnya,4,Nusa Tenggara Timur,3,K5
+340,jeruk sambal,1,Bali,1,K4
+341,jeruk sambal limau,1,Bali,1,K2
+342,jintan,11,Sulawesi Selatan,8,K4
+343,jinten,27,Sulawesi Selatan,12,K4
+344,juhu singkah umbut,1,Kalimantan Tengah,1,K5
+345,jus pandan,2,DKI Jakarta,2,K1
+346,jus pandan pekat,1,Jawa Tengah,1,K1
+347,kacang,9,Maluku Utara,7,K4
+348,kacang goreng,8,Maluku Utara,6,K3
+349,kacang hijau,7,DI Yogyakarta,2,K1
+350,kacang panjang,43,Sumatera Utara,10,K3
+351,kacang tanah,67,Sulawesi Selatan,10,K3
+352,kahe,1,Bengkulu,1,K2
+353,kakap,1,Maluku,1,K2
+354,kaki sapi,2,Sulawesi Tengah,1,K5
+355,kaki sapi potong,2,Sulawesi Tengah,1,K1
+356,kaki sapi potong sy,1,Sulawesi Tengah,1,K1
+357,kaldu,11,Sumatera Utara,8,K5
+358,kaldu ayam,14,Sumatera Utara,10,K4
+359,kaldu bubuk,84,Kalimantan Barat,28,K2
+360,kaldu jamur,60,Jambi,25,K1
+361,kaldu sapi,10,Aceh,6,K4
+362,kangkung,33,Sulawesi Barat,6,K3
+363,kapolaga,1,Kalimantan Selatan,1,K4
+364,kapulaga,26,Kalimantan Selatan,6,K4
+365,kapur sirih,1,Jawa Timur,1,K1
+366,kapurung,1,Sulawesi Barat,1,K3
+367,kara,1,Nusa Tenggara Barat,1,K2
+368,kas kas,5,Kalimantan Selatan,1,K4
+369,kayu manis,32,Kalimantan Selatan,7,K4
+370,kayumanis bubuk,1,Jawa Tengah,1,K1
+371,kcg panjang,1,Jawa Timur,1,K3
+372,kecambah,6,Kalimantan Barat,3,K3
+373,kecap,8,Nusa Tenggara Timur,7,K3
+374,kecap asin,6,Aceh,4,K5
+375,kecap ikan,3,Aceh,2,K3
+376,kecap manis,31,Aceh,9,K5
+377,kecil ikan sarden,1,Sulawesi Barat,1,K3
+378,kecombrang,7,Sumatera Utara,2,K2
+379,kedondong,1,Jawa Timur,1,K3
+380,keju parut,2,DI Yogyakarta,2,K1
+381,keju parut baluran,1,Jawa Tengah,1,K1
+382,keju spread,1,DI Yogyakarta,1,K1
+383,kekian,1,Aceh,1,K3
+384,kelapa,16,Bengkulu,9,K2
+385,kelapa parut,48,Bengkulu,11,K1
+386,kelingking jahe,2,Banten,2,K2
+387,kelopak bunga lawang,1,Kalimantan Selatan,1,K2
+388,keluak,2,Jawa Timur,1,K2
+389,kemangi,35,Gorontalo,11,K3
+390,kembang kol,2,Nusa Tenggara Timur,2,K5
+391,kembung,1,Bali,1,K5
+392,kemiri,162,Sumatera Utara,22,K2
+393,kenari,4,Kalimantan Selatan,2,K4
+394,kencong kecombrang,1,Sumatera Utara,1,K2
+395,kencong kecombrang dibelah,1,Sumatera Utara,1,K2
+396,kencur,59,Nusa Tenggara Barat,10,K2
+397,kental manis,1,DKI Jakarta,1,K1
+398,kental manis cap enaak,8,Jawa Barat,1,K1
+399,kental manis cokelat,1,Jawa Barat,1,K1
+400,kental manis original cap enaak,1,Jawa Barat,1,K1
+401,kental manis rasa matcha,2,Jawa Tengah,2,K1
+402,kentang,19,Kalimantan Selatan,6,K4
+403,kentang ukuran besar,3,Kalimantan Selatan,2,K4
+404,kepala ayam,1,Kalimantan Selatan,1,K4
+405,kepala ikan patin,1,Kalimantan Tengah,1,K2
+406,kepala patin,1,Riau,1,K2
+407,keping asam kandis,1,Riau,1,K2
+408,kepiting glemburi,1,Kalimantan Utara,1,K4
+409,kepiting goreng tepung,1,Kalimantan Utara,1,K5
+410,kepiting soka,10,Kalimantan Utara,1,K5
+411,kering tempe,2,Kalimantan Timur,2,K3
+412,kertas nasi,1,Banten,1,K3
+413,kerupuk,7,Kalimantan Timur,5,K3
+414,ketan hitam,2,Jawa Barat,1,K1
+415,ketan olahan ketan tumis,1,DKI Jakarta,1,K4
+416,ketumbar,119,Sulawesi Selatan,20,K2
+417,ketupat,6,Kalimantan Selatan,2,K4
+418,kikil,1,Kalimantan Tengah,1,K5
+419,kikil sapi,1,Sumatera Barat,1,K1
+420,kimpul,2,Sumatera Selatan,2,K3
+421,kluwek,4,Jawa Timur,1,K7
+422,koin gula merah,1,Jawa Tengah,1,K1
+423,kol,14,Aceh,6,K3
+424,kolang kaling,1,Jawa Tengah,1,K1
+425,kopi instan,1,Jawa Barat,1,K1
+426,kremesan bihun,1,Papua Barat,1,K2
+427,krimer bubuk,1,Jawa Barat,1,K1
+428,krimer bubuk nabati,1,Jawa Barat,1,K1
+429,krupuk,4,Jawa Timur,1,K3
+430,kuah,1,Jawa Tengah,1,K1
+431,kuah air,1,Jawa Tengah,1,K1
+432,kuah bandong,1,Sulawesi Barat,1,K1
+433,kuah ronde,1,Jawa Tengah,1,K1
+434,kuah santan,1,Jawa Barat,1,K1
+435,kuah sedang santan,1,Jawa Timur,1,K1
+436,kubis,2,Kalimantan Selatan,2,K4
+437,kukus,1,Sumatera Barat,1,K2
+438,kulit,1,Kepulauan Riau,1,K1
+439,kulit jadi tinggal g daging bandeng,1,Banten,1,K4
+440,kulit pangsit,1,Kalimantan Barat,1,K5
+441,kulit sapi bersihkan,1,Jawa Timur,1,K3
+442,kuning kecoklatan,1,Jawa Timur,1,K3
+443,kuning telur,7,Kalimantan Selatan,5,K1
+444,kunyit,143,Sumatera Utara,25,K2
+445,labu,1,Jawa Tengah,1,K2
+446,labu kuning,20,Sulawesi Utara,6,K3
+447,labu parang,1,Sulawesi Utara,1,K3
+448,labu siam,5,Jawa Tengah,2,K3
+449,lada,140,Sulawesi Selatan,24,K2
+450,lada putih,6,Aceh,5,K4
+451,ladaku,1,Sulawesi Utara,1,K3
+452,lainnya,1,Sumatera Selatan,1,K1
+453,lala,1,Banten,1,K4
+454,lalapan,4,Lampung,3,K3
+455,langkuas geprek,1,Maluku,1,K2
+456,laos uk ibu jari,1,Bali,1,K2
+457,lapisan,1,DKI Jakarta,1,K1
+458,laruran fibercreme,1,Bali,1,K2
+459,larutan maizena mengentalkan,1,Sumatera Barat,1,K2
+460,larutan pengental campuran air,1,Sumatera Barat,1,K1
+461,latoh,1,Jawa Timur,1,K3
+462,lauk,1,Jawa Timur,1,K3
+463,lawang,4,Kalimantan Selatan,3,K4
+464,lemak sapi,1,Sumatera Barat,1,K2
+465,lembat daun salam,1,Kalimantan Tengah,1,K2
+466,lemon,2,Maluku,2,K3
+467,lemon cina,1,Maluku,1,K1
+468,lemon cui ukuran besar,1,Maluku Utara,1,K1
+469,lemon ikan,1,Maluku Utara,1,K3
+470,lemon khusus ikan,1,Maluku Utara,1,K3
+471,lengket bulatkan,1,Jawa Timur,1,K1
+472,lengkio,1,Sumatera Utara,1,K2
+473,lengkoas,2,Bali,1,K2
+474,lengkuah seukuran jari manis,1,Bali,1,K2
+475,lengkuas,134,Sulawesi Selatan,18,K2
+476,lettuce,1,Kalimantan Utara,1,K1
+477,leunca,4,Jawa Barat,1,K3
+478,lidah sapi,2,Sumatera Barat,1,K2
+479,lidi tusuk gigi,1,Banten,1,K4
+480,limau ambil airnya,1,Lampung,1,K2
+481,limau kuit,1,Kalimantan Selatan,1,K4
+482,lokcang,1,Kalimantan Selatan,1,K2
+483,lokio bawang medan,1,Sumatera Utara,1,K2
+484,lombok,1,Gorontalo,1,K1
+485,lonjong gambas iris dadu kecil,1,Kalimantan Barat,1,K3
+486,lontong,18,Sulawesi Selatan,4,K3
+487,madu,1,Bali,1,K5
+488,magi ayam,1,Kalimantan Selatan,1,K4
+489,maizena,6,DI Yogyakarta,4,K1
+490,makan garam,1,Jawa Timur,1,K3
+491,mangga,2,Sulawesi Tenggara,2,K3
+492,mangga kweni matang,1,Lampung,1,K2
+493,mangga mengkal,1,Jawa Timur,1,K3
+494,mangga mengkal kurleb serut kasar,1,Lampung,1,K2
+495,mangga muda ukuran kecil,1,Sulawesi Barat,1,K3
+496,manisa,1,Jawa Tengah,1,K1
+497,margarin,25,DI Yogyakarta,11,K1
+498,marinasi,2,Papua Barat,2,K3
+499,masako,2,Sumatera Utara,2,K3
+500,masako rasa ayam,1,Sumatera Barat,1,K2
+501,mata asam jawa biji,1,Jawa Timur,1,K3
+502,mayonnaise,1,DKI Jakarta,1,K5
+503,mecin,1,Lampung,1,K1
+504,medium sized gourami fish,1,Bali,1,K5
+505,memanggang,1,Gorontalo,1,K4
+506,menggoreng minyak goreng,1,Sumatera Selatan,1,K1
+507,mentega,5,DI Yogyakarta,4,K1
+508,mentimun,28,Aceh,7,K3
+509,menumis,2,Jambi,2,K5
+510,merah,2,Aceh,2,K2
+511,merica butiran,2,Kalimantan Selatan,1,K4
+512,merica hitam,2,Papua Barat,2,K2
+513,merica putih,2,Bali,2,K2
+514,mesis,1,Jawa Barat,1,K1
+515,mi,15,Aceh,3,K4
+516,micin,31,Sumatera Selatan,15,K1
+517,minuman serbuk rasa matcha,2,Jawa Tengah,2,K1
+518,minyak,65,Maluku,20,K2
+519,minyak goreng,134,Maluku Utara,27,K1
+520,minyak kelapa,12,Kalimantan Utara,3,K2
+521,minyak sayur,11,Sulawesi Tenggara,6,K1
+522,minyak wijen,8,Kalimantan Barat,6,K5
+523,mozzarella,1,DI Yogyakarta,1,K1
+524,msg,7,Sulawesi Tengah,6,K1
+525,munjung garam halus dolphin,1,Sulawesi Tenggara,1,K3
+526,naga,2,Jawa Barat,1,K1
+527,naga lumatkan,1,DI Yogyakarta,1,K1
+528,nanas,7,Jawa Timur,3,K3
+529,nangka,13,DI Yogyakarta,3,K1
+530,nasi,17,Kalimantan Barat,9,K3
+531,nasi putih,8,Sumatera Selatan,5,K3
+532,nori tabur spicy,1,DKI Jakarta,1,K4
+533,nutrijel plain,1,Jawa Barat,1,K1
+534,nutrijell cincau,2,Jawa Barat,1,K1
+535,nutrijell plain,1,DKI Jakarta,1,K3
+536,olesan,1,Nusa Tenggara Barat,1,K2
+537,otak isi,1,Kepulauan Riau,1,K3
+538,otak otak,1,Kepulauan Riau,1,K3
+539,otak otak ikan shifudo,1,Kepulauan Riau,1,K1
+540,oyster sauce,1,Bali,1,K5
+541,pacar cina,2,Jawa Barat,1,K1
+542,paha,1,Bali,1,K2
+543,paha ayam,6,Nusa Tenggara Barat,5,K2
+544,paha sapi,1,Sulawesi Selatan,1,K4
+545,pakcoy,4,Aceh,2,K4
+546,pakis,1,Sumatera Barat,1,K3
+547,pala,37,Kalimantan Selatan,9,K4
+548,palm sugar,1,Sulawesi Utara,1,K5
+549,pandan,2,Sulawesi Utara,2,K1
+550,papeda,1,Maluku,1,K2
+551,papeda tepung tapioka,1,Maluku,1,K2
+552,paprika,1,DKI Jakarta,1,K4
+553,paru sapi,1,Sumatera Barat,1,K4
+554,parutan kelapa muda,1,Bali,1,K2
+555,pasta cokelat,2,DI Yogyakarta,2,K1
+556,pasta doger,1,Jawa Barat,1,K1
+557,pasta elbows,1,Sumatera Barat,1,K3
+558,pasta es doger,2,Jawa Barat,1,K1
+559,pasta pandan,7,Jawa Barat,4,K1
+560,pasta pink,1,DKI Jakarta,1,K1
+561,pasta red velvet,1,DI Yogyakarta,1,K1
+562,pasta vanilla,1,Jawa Barat,1,K1
+563,pati sagu asli,1,Maluku,1,K2
+564,patin,2,Riau,1,K2
+565,pelepah kecil daun pisang,1,Bali,1,K2
+566,pemasak satai,2,Sumatera Barat,1,K1
+567,pemasak satai pekak,2,Sumatera Barat,1,K1
+568,pencit,1,Jawa Timur,1,K3
+569,pengaruh kuah,1,Kalimantan Selatan,1,K4
+570,penuh bumbu kari bubuk,1,Aceh,1,K4
+571,penyedap,29,Sumatera Selatan,17,K4
+572,penyedap rasa,39,Maluku Utara,21,K2
+573,penyedap rasa sapi,3,Sulawesi Selatan,3,K4
+574,pepaya,1,Jawa Barat,1,K1
+575,pepaya mengkal,1,Jawa Timur,1,K3
+576,perasa es doger,2,Jawa Barat,1,K1
+577,perasa vanilla,1,Jawa Tengah,1,K1
+578,perasan air jeruk nipis,1,Sumatera Utara,1,K2
+579,perasan jeruk nipis,4,Papua Barat,4,K2
+580,peres lada hitam,1,Gorontalo,1,K4
+581,peria udang,1,Jawa Timur,1,K3
+582,perisa vanila,1,DKI Jakarta,1,K1
+583,perkedel,1,Kalimantan Selatan,1,K4
+584,perkedel jagung,1,Kalimantan Timur,1,K4
+585,perkedel kentang,6,Kalimantan Selatan,2,K4
+586,perkedel sayur bawang prei,1,Sulawesi Utara,1,K3
+587,perut ikan patin asin,1,Riau,1,K5
+588,petai,7,Jambi,3,K3
+589,petis,5,Jawa Timur,1,K3
+590,petis udang,7,Jawa Timur,1,K3
+591,pewarna,15,Jawa Tengah,5,K1
+592,pewarna makanan,10,DKI Jakarta,4,K1
+593,pindang patin resep terlampir https cookpad com id resep unlisted token ex r gw q exwma fisdsfbs,1,Lampung,1,K3
+594,pisang batu muda,1,Jawa Timur,1,K3
+595,pisang goreng sepatu,1,Sulawesi Utara,1,K3
+596,pisang keluthuk,1,Jawa Timur,1,K3
+597,pisang klutuk,1,Jawa Timur,1,K3
+598,pisang klutuk muda,1,Jawa Timur,1,K3
+599,plain,2,Jawa Barat,2,K1
+600,potato strach,1,Kalimantan Utara,1,K5
+601,potato strach larutkan dgn air mineral,1,Kalimantan Utara,1,K5
+602,potong,1,DKI Jakarta,1,K4
+603,potong sesuai selera,1,Sulawesi Utara,1,K3
+604,potong tomat merah,1,DKI Jakarta,1,K4
+605,potongan avokad,1,Jawa Barat,1,K1
+606,pucuk daun kemangi,1,Gorontalo,1,K2
+607,pucuk garam,1,Jawa Timur,1,K3
+608,pucuk ubi jalar,1,Jawa Timur,1,K3
+609,pure wortel,1,Jawa Tengah,1,K1
+610,putih telur,9,Kepulauan Riau,5,K1
+611,racca mangga,1,Sulawesi Barat,1,K3
+612,ragi,1,DI Yogyakarta,1,K1
+613,ragi instan,4,DI Yogyakarta,3,K1
+614,rampai,2,Lampung,1,K3
+615,rawit,13,Nusa Tenggara Timur,9,K2
+616,rebon tawar,1,DKI Jakarta,1,K3
+617,rebus,1,Sulawesi Utara,1,K3
+618,rebusan daging,2,Sulawesi Selatan,2,K4
+619,rica,1,Sulawesi Utara,1,K3
+620,roti tawar,3,Jawa Barat,1,K1
+621,royco,5,Maluku Utara,5,K2
+622,ruah lengkuas,1,Maluku,1,K2
+623,ruas jari kelingking jahe,1,Kalimantan Tengah,1,K6
+624,ruku,2,Riau,1,K2
+625,rumput laut,1,Jawa Barat,1,K1
+626,sagu,9,Sulawesi Tenggara,2,K3
+627,sagu mutiara,6,Jawa Barat,1,K1
+628,sagu tani,3,Sumatera Selatan,2,K1
+629,sajiku bumbu gulai,1,Riau,1,K5
+630,sajiku rendang,7,Sumatera Barat,1,K1
+631,salam,4,Sumatera Barat,1,K2
+632,salt,1,Bali,1,K5
+633,sambal,51,Sulawesi Selatan,15,K4
+634,sambal terasi,9,Kalimantan Barat,6,K3
+635,sandung lamur sapi,1,Sulawesi Selatan,1,K4
+636,sangrai kacang tanah,1,Jawa Tengah,1,K1
+637,sangrai kemiri,1,DKI Jakarta,1,K4
+638,santan,112,Kalimantan Timur,14,K1
+639,santan bubuk,5,Sulawesi Selatan,4,K1
+640,santan instan,37,Bengkulu,13,K2
+641,santan kara,7,Riau,7,K2
+642,santan kekentalan sedang,3,Riau,3,K1
+643,sari jeruk nipis,1,Kalimantan Utara,1,K5
+644,satai,2,Sumatera Barat,1,K6
+645,satai bandeng besar,1,Banten,1,K4
+646,saus,1,Jawa Timur,1,K3
+647,saus cabai,3,Kalimantan Utara,3,K5
+648,saus raja rasa,1,Kalimantan Barat,1,K4
+649,saus sambal,8,Bali,4,K5
+650,saus tambahan,1,Bali,1,K5
+651,saus telur asin,1,Kalimantan Utara,1,K5
+652,saus tiram,12,Kalimantan Utara,3,K5
+653,saus tomat,9,Kalimantan Utara,3,K5
+654,sawi caisim,1,Nusa Tenggara Timur,1,K2
+655,sawi putih,2,Aceh,2,K3
+656,sayap ayam,1,Nusa Tenggara Barat,1,K2
+657,sayur,8,Sulawesi Tenggara,5,K3
+658,sayuran bening,1,Sulawesi Barat,1,K3
+659,sckpnya cakalang fufu asap suwir,1,Gorontalo,1,K3
+660,sckpnya sambal ulek sambal tumis,1,Gorontalo,1,K3
+661,sd lengkuas giling,1,Bengkulu,1,K2
+662,sdm minyak,1,Bali,1,K1
+663,sdr kaldyu bubuk,1,Gorontalo,1,K3
+664,sdr pala parut,1,Kalimantan Selatan,1,K4
+665,secukup nya daun melinjo daun so,1,Jawa Tengah,1,K2
+666,secukupnya,1,Sulawesi Barat,1,K3
+667,secukupnya cabai rawit,1,Jawa Timur,1,K4
+668,secukupnya garam,3,Kalimantan Tengah,3,K6
+669,secukupnya kencur,1,DI Yogyakarta,1,K1
+670,secukupnya sambal terasi,1,Sulawesi Utara,1,K3
+671,sedotan menikmati sumsum tulangnya,1,Sulawesi Tengah,1,K5
+672,sedotan utk nyeruput sumsumnya,1,Sulawesi Tengah,1,K4
+673,segar,1,Jawa Tengah,1,K2
+674,sei sapi,9,Nusa Tenggara Timur,1,K2
+675,sejumput garam,2,Jawa Tengah,2,K1
+676,selada,1,Papua Barat,1,K2
+677,selada romaine,1,Kalimantan Utara,1,K5
+678,selai cokelat,2,DI Yogyakarta,1,K1
+679,selai kurma,1,DI Yogyakarta,1,K1
+680,selai sarikaya,1,DI Yogyakarta,1,K1
+681,seledri,22,Kalimantan Selatan,10,K4
+682,sendok teh penyedap rasa,1,DI Yogyakarta,1,K1
+683,sengkel khusus rawon,1,Jawa Timur,1,K1
+684,sentir,1,Jawa Tengah,1,K3
+685,serai,222,Bengkulu,22,K2
+686,serai ambil bagian putihnya,4,Sulawesi Selatan,2,K4
+687,serundeng,2,DKI Jakarta,1,K3
+688,serundeng abon,1,DKI Jakarta,1,K4
+689,serundeng kelapa,4,Kalimantan Timur,3,K1
+690,sesuai selera,2,Papua Barat,2,K1
+691,setengah,1,Banten,1,K4
+692,setengah bagian wortel,1,Sulawesi Utara,1,K3
+693,shallot besar,1,Gorontalo,1,K4
+694,shallots,1,Bali,1,K5
+695,shirataki kering,1,Aceh,1,K3
+696,shoyu sauce,1,Maluku Utara,1,K3
+697,simpel sirop,1,Jawa Barat,1,K1
+698,singkah uhut,1,Kalimantan Tengah,1,K2
+699,singkong,13,Sulawesi Tengah,5,K1
+700,sinonggi,1,Sulawesi Tenggara,1,K1
+701,sirop cocopandan,4,Jawa Barat,1,K1
+702,sirop gula,1,Jawa Barat,1,K1
+703,sirop gula aren,2,Jawa Barat,1,K1
+704,sirop gula merah,1,Jawa Barat,1,K1
+705,sirup rasa cocopandan,1,Jawa Barat,1,K1
+706,sisir gula merah,1,Jawa Tengah,1,K1
+707,siung bawang merah,1,Kalimantan Tengah,1,K6
+708,siung bawang putih,1,Kalimantan Tengah,1,K6
+709,skm,4,Jawa Barat,2,K1
+710,soda kue,4,DI Yogyakarta,2,K2
+711,sohun,2,Kalimantan Selatan,1,K4
+712,sohun rendam hingga lunak,1,Kalimantan Selatan,1,K4
+713,soka,1,Kalimantan Utara,1,K2
+714,sosis,1,Aceh,1,K5
+715,soun,4,Kalimantan Selatan,1,K4
+716,sp ovalett munjung,1,DKI Jakarta,1,K3
+717,spaghetti,5,Aceh,4,K5
+718,spy wangi tambah seledri jgn dipotong,1,Sulawesi Tengah,1,K5
+719,steak tuna,1,Gorontalo,1,K5
+720,steamboat,1,Nusa Tenggara Timur,1,K5
+721,stevia,2,Jawa Barat,2,K1
+722,stik es bambu tipis serai,1,Bali,1,K2
+723,susu,12,DKI Jakarta,5,K4
+724,susu bubuk,6,Kalimantan Selatan,4,K1
+725,susu bubuk full cream,3,Kalimantan Utara,3,K1
+726,susu evaporasi,6,Kalimantan Selatan,3,K4
+727,susu uht,4,DKI Jakarta,2,K1
+728,suwiran ikan roa asap,1,Gorontalo,1,K1
+729,sweet soy sauce,1,Bali,1,K5
+730,taburan,2,Sulawesi Tengah,2,K1
+731,taburan baluran tangan,1,Sumatera Selatan,1,K1
+732,taburan bawang merah goreng,1,Jawa Timur,1,K7
+733,taburan kelapa parut,1,Jawa Timur,1,K1
+734,tahu,28,Riau,12,K3
+735,tamarind paste,1,Bali,1,K5
+736,tambah garam kalau udang rebonnya tawar,1,DKI Jakarta,1,K1
+737,tambahan isian,1,Jawa Barat,1,K1
+738,tambahan sagu utk taburan,1,Sumatera Selatan,1,K1
+739,tambahkan bertahap sesuai kebutuhan air hangat,1,Jawa Tengah,1,K1
+740,taoco,1,Sulawesi Selatan,1,K4
+741,taoge,24,Aceh,5,K3
+742,tapai,1,Jawa Barat,1,K1
+743,tapai ketan,2,Jawa Barat,1,K1
+744,tapai singkong,8,Jawa Barat,1,K1
+745,tapioka,5,Sumatera Selatan,3,K1
+746,teh celup,2,DI Yogyakarta,1,K2
+747,teh hitam,1,DI Yogyakarta,1,K1
+748,teh hitam celup original,1,DI Yogyakarta,1,K2
+749,telunjuk kunyit,1,Sulawesi Utara,1,K2
+750,telur,91,Sumatera Selatan,18,K4
+751,telur asin,5,Kalimantan Utara,2,K7
+752,telur ayam,17,Kalimantan Selatan,11,K4
+753,tempe,26,Jawa Timur,5,K3
+754,tempoyak,13,Jambi,2,K1
+755,tenggiri,1,Kepulauan Riau,1,K1
+756,tepak tahu susu,1,Jawa Timur,1,K4
+757,tepung,13,Kalimantan Utara,7,K1
+758,tepung beras,41,Kalimantan Utara,8,K1
+759,tepung ketan,31,Jawa Tengah,3,K1
+760,tepung maizena,13,Jawa Barat,6,K1
+761,tepung sagu,9,Maluku,4,K2
+762,tepung tapioka,46,Kepulauan Riau,9,K1
+763,tepung tapioka cap pak tani gunung,7,Sumatera Selatan,5,K1
+764,tepung terigu,23,Sumatera Selatan,7,K1
+765,tepung terigu protein sedang,6,DI Yogyakarta,3,K1
+766,terasi,79,Lampung,18,K2
+767,terasi abc,8,Nusa Tenggara Barat,5,K2
+768,teri,5,Jawa Tengah,2,K1
+769,teri medan,3,Jambi,2,K2
+770,teri nasi,3,Jawa Tengah,1,K2
+771,terigu,2,Sumatera Selatan,2,K1
+772,terigu campuran air,1,DKI Jakarta,1,K5
+773,terigu pro sedang,2,Sumatera Selatan,2,K1
+774,terigu pro sedang serbaguna,1,DI Yogyakarta,1,K1
+775,terung,13,Sulawesi Tenggara,6,K3
+776,terung asam,4,Kalimantan Tengah,1,K6
+777,tetelan,1,DKI Jakarta,1,K4
+778,tetelan sapi,1,DI Yogyakarta,1,K1
+779,thinwall sambal tempoyak udang kebetulan dkasih mak q tersayang fermentasi durian,1,Jambi,1,K4
+780,tiga sapi susu evaporasi,5,Kepulauan Riau,4,K1
+781,tomat,83,Lampung,21,K2
+782,totole,1,Sulawesi Utara,1,K3
+783,tp tapioka,1,Banten,1,K2
+784,trasi garang,1,Lampung,1,K4
+785,tulang,1,Sulawesi Tengah,1,K4
+786,tulang kaki sapi,1,Sulawesi Tengah,1,K1
+787,tulang kaki sapi berikut sum nya lah daging nya,1,Sulawesi Tengah,1,K5
+788,tulang kaki sapi yg sum sumnya,1,Sulawesi Tengah,1,K4
+789,tulang kaki sapi yg sumsum,1,Sulawesi Tengah,1,K4
+790,tulangan sapi ayam pakai ceker sayap,1,Kalimantan Tengah,1,K2
+791,tumis ikan sarden,1,Sulawesi Barat,1,K3
+792,tumis kangkung,2,Maluku,2,K3
+793,tumis kangkung buncis,1,Nusa Tenggara Timur,1,K5
+794,tuna,1,Sulawesi Utara,1,K2
+795,tuna sashimi iris,1,Maluku Utara,1,K3
+796,tusuk gigi,1,Banten,1,K2
+797,tusuk satai,2,Bali,2,K1
+798,tusuk satai serai,1,Bali,1,K2
+799,ubi,17,Sulawesi Utara,8,K1
+800,ubi jalar,4,Sulawesi Utara,3,K3
+801,udang,13,Aceh,8,K3
+802,umbut,1,Kalimantan Tengah,1,K6
+803,umbut kelapa,2,Kalimantan Tengah,1,K2
+804,umbut kelapa sawit,1,Kalimantan Tengah,1,K2
+805,umbut latung rotan,1,Kalimantan Tengah,1,K2
+806,umbut rotan,4,Kalimantan Tengah,1,K2
+807,umbut yg disiangi penjual,1,Kalimantan Tengah,1,K5
+808,urat tunjang opsional,1,DKI Jakarta,1,K4
+809,utuh,1,Maluku Utara,1,K1
+810,vanila cair,1,DI Yogyakarta,1,K1
+811,vanila esens,1,Jawa Barat,1,K1
+812,vanili,10,DKI Jakarta,5,K1
+813,vanilie bubuk,1,DKI Jakarta,1,K1
+814,vanilla,1,Jawa Tengah,1,K1
+815,vetsin,1,Kalimantan Tengah,1,K2
+816,vetsin kaldu sapi,1,DKI Jakarta,1,K4
+817,vitsin,1,Sulawesi Tengah,1,K5
+818,water,1,Bali,1,K5
+819,wijen,9,Jawa Timur,2,K1
+820,worcestershire sauce,1,Kalimantan Utara,1,K5
+821,wortel,14,Kalimantan Selatan,8,K4
+822,x cm ukuran loyang,1,DKI Jakarta,1,K1

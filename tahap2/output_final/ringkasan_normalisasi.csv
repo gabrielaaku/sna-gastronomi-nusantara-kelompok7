@@ -1,0 +1,6 @@
+Tahap,Jumlah label bahan
+Label mentah hasil scraping,2201
+1. Stopword Sastrawi + ejaan baku KBBI,1995
+2. Reduksi keterangan (kelas kata KBBI),1487
+3. Sinonim Tesaurus Pusat Bahasa,1484
+4. Entity resolution RapidFuzz,822

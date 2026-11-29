@@ -1,0 +1,44 @@
+{
+  "nama_dataset": "Jaringan Ko-kemunculan Bahan Masakan Nusantara (Kelompok 7)",
+  "versi": "0.2.0 (draf Tahap 2, 30 November 2026)",
+  "domain": "7 - Gastronomi Nusantara",
+  "definisi_simpul": "bahan masakan setelah normalisasi nama (pustaka/leksikon open-source)",
+  "definisi_sisi": "dua bahan muncul dalam resep yang sama",
+  "berarah": false,
+  "berbobot": true,
+  "bobot": "weight = jumlah resep yang memuat pasangan bahan; pmi = log2(weight*N / (frek_a*frek_b)), N = jumlah resep",
+  "jumlah_simpul": 822,
+  "jumlah_sisi": 17638,
+  "jumlah_resep": 625,
+  "jumlah_masakan": 51,
+  "jumlah_provinsi": 32,
+  "rentang_waktu": {
+    "pengumpulan_mulai": "2026-11-13",
+    "pengumpulan_selesai": "2026-11-29",
+    "keterangan": "tanggal pengambilan data; resep sendiri tidak bertanggal sehingga sisi tidak memiliki timestamp"
+  },
+  "sumber": "Cookpad Indonesia (https://cookpad.com/id), halaman pencarian publik per nama masakan",
+  "atribut_simpul": [
+    "id",
+    "label",
+    "frekuensi",
+    "daerah_dominan",
+    "jumlah_daerah",
+    "komunitas_louvain"
+  ],
+  "atribut_sisi": [
+    "source",
+    "target",
+    "weight",
+    "pmi"
+  ],
+  "lisensi_dataset": "CC BY-NC 4.0",
+  "lisensi_kode": "MIT",
+  "pembuat": [
+    "Rosalina Siagian",
+    "Bianka Rosa",
+    "Vito Natael Reinhard Palebangan"
+  ],
+  "institusi": "S1 Informatika, Fakultas Informatika, Universitas Telkom",
+  "status": "draf Tahap 2; atribut kategori bahan dan versi final menyusul di Tahap 3"
+}

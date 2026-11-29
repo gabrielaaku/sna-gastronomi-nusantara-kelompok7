@@ -1,0 +1,6 @@
+kata_1,kata_2,resep_kata_1,resep_kata_2,status,alasan,label_kanonik
+bubuk,tepung,2,4,ditolak,beda bahan dalam konteks kuliner,
+gula jawa,gula kelapa,6,2,diterima,gula dari nira kelapa,gula jawa
+lada,merica,72,67,diterima,nama lain rempah yang sama,lada
+laos,lengkuas,7,125,diterima,nama lain rimpang yang sama,lengkuas
+sagu,tepung,7,4,ditolak,beda bahan dalam konteks kuliner,

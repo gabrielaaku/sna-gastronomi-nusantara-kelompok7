@@ -1,0 +1,11 @@
+peringkat,degree_centrality,betweenness,closeness,eigenvector,pagerank
+1,garam (0.815),garam (0.538),garam (0.844),garam (0.360),garam (0.044)
+2,air (0.713),air (0.216),air (0.777),bawang putih (0.331),bawang putih (0.035)
+3,bawang putih (0.652),bawang putih (0.169),bawang putih (0.742),bawang merah (0.325),air (0.033)
+4,bawang merah (0.604),bawang merah (0.069),bawang merah (0.716),air (0.271),bawang merah (0.032)
+5,cabai rawit (0.497),cabai rawit (0.043),cabai rawit (0.665),serai (0.249),serai (0.023)
+6,gula pasir (0.487),gula pasir (0.032),gula pasir (0.661),daun jeruk (0.216),cabai rawit (0.021)
+7,serai (0.485),santan (0.025),serai (0.660),kemiri (0.210),daun jeruk (0.019)
+8,jahe (0.439),telur (0.023),jahe (0.640),jahe (0.205),jahe (0.019)
+9,kemiri (0.424),serai (0.016),kemiri (0.634),cabai rawit (0.201),kemiri (0.019)
+10,daun jeruk (0.414),jahe (0.015),daun jeruk (0.631),daun salam (0.199),daun salam (0.018)
