@@ -18,6 +18,8 @@ Jaringan tidak berarah dan berbobot. Simpulnya adalah bahan masakan, dan sisinya
 
 Pada Tahap 2, normalisasi nama bahan memakai pustaka dan leksikon open-source: stopword Sastrawi, Daftar Kata Baku-Tidak Baku (merujuk KBBI), kelas kata dan frasa majemuk KBBI, Tesaurus Bahasa Indonesia Pusat Bahasa, dan RapidFuzz. Tidak ada kamus sinonim buatan sendiri. Pemetaan setiap label mentah ada di `tahap2/output_final/mapping_bahan.csv`.
 
+Pada Tahap 3, jaringan disaring menjadi *backbone* (weight ≥ 3 dan PMI ≥ 1) agar pengaruh bahan umum seperti garam dan air hilang. Backbone berisi 238 simpul dan 1.422 sisi. Louvain menghasilkan 5 komunitas dengan modularity 0,443, dan NMI komunitas terhadap daerah adalah 0,304 (label daerah acak: 0,125).
+
 ### Berkas
 | Berkas | Isi |
 |---|---|
@@ -37,12 +39,16 @@ Pada Tahap 2, normalisasi nama bahan memakai pustaka dan leksikon open-source: s
 | `tahap2/output_final/jaringan_tahap2.gexf` | Jaringan untuk dibuka di Gephi |
 | `tahap2/output_final/*.csv` lainnya | Mapping normalisasi, kandidat sinonim, statistik dasar, uji power-law, sentralitas, komunitas |
 | `tahap2/figures/` | Gambar hasil: tahapan normalisasi, jaringan, distribusi derajat, sentralitas, komunitas × provinsi |
+| **Tahap 3** | |
+| `tahap3/notebook_tahap3.ipynb` | Sentralitas, backbone PMI, Louvain, Girvan-Newman, NMI terhadap daerah, dan visualisasi |
+| `tahap3/output_tahap3/` | Tabel hasil Tahap 3 (CSV): sentralitas, perbandingan ambang, komunitas backbone, komunitas × masakan dan provinsi, NMI |
 
 ### Cara menjalankan
 1. Buka `tahap2/notebook_tahap2.ipynb` di Google Colab (tombol **Open in Colab** di sel pertama), lalu pilih *Runtime → Run all*. Notebook mengambil data dari repositori ini, memasang pustaka yang dibutuhkan, dan mengunduh leksikon open-source ke `tahap2/sumber_eksternal/`.
 2. Scraping tidak dijalankan ulang secara default (`JALANKAN_SCRAPING = False`) karena hasil pencarian Cookpad berubah dari waktu ke waktu; notebook memakai snapshot `recipes_penuh.json`. Bila dijalankan ulang, scraping memakai jeda 2 detik per permintaan.
 3. Hasil tersimpan di `tahap2/output_final/` dan `tahap2/figures/`.
 4. Notebook pilot Tahap 1 (`notebook.ipynb`) tetap bisa dijalankan; data pilot yang dipakai di proposal adalah `recipes_raw.json` di repositori ini.
+5. Notebook Tahap 3 (`tahap3/notebook_tahap3.ipynb`) dijalankan dengan cara yang sama. Notebook membaca hasil Tahap 2 dari repositori ini dan menyimpan tabelnya ke `output_tahap3/`.
 
 ### Etika dan lisensi
 - Hanya judul resep dan nama bahan yang diambil. Nama penulis, foto, langkah memasak, komentar, dan lokasi pengguna tidak dikumpulkan.
@@ -61,6 +67,8 @@ Stage 1 (pilot, 13–14 Nov 2026) covered 60 "rendang" recipes from Cookpad Indo
 
 Stage 2 (30 Nov 2026) covers 625 recipes (626 minus 1 duplicate) from 51 dishes across 32 provinces, collected between 13 and 29 November 2026. Ingredient-name normalization reduces 2,201 raw labels to 822 nodes connected by 17,638 edges (density 0.0523, diameter 4, average path length 2.035, one connected component; Louvain finds 7 communities with modularity 0.1445). Normalization relies only on open-source libraries and lexicons: Sastrawi stopwords, a KBBI-based standard/non-standard spelling list, KBBI word classes and compound lemmas, the Pusat Bahasa Indonesian Thesaurus, and RapidFuzz.
 
+Stage 3 filters the network into a backbone (weight ≥ 3 and PMI ≥ 1) to remove the influence of ubiquitous ingredients such as salt and water. The backbone has 238 nodes and 1,422 edges. Louvain finds 5 communities with modularity 0.443, and the NMI between communities and provinces is 0.304 (shuffled province labels: 0.125).
+
 ### Files
 | File | Contents |
 |---|---|
@@ -75,11 +83,15 @@ Stage 2 (30 Nov 2026) covers 625 recipes (626 minus 1 duplicate) from 51 dishes 
 | `tahap2/output_final/datasheet_draft.md` | Draft datasheet (7 sections) |
 | `tahap2/output_final/jaringan_tahap2.gexf` | Network for Gephi |
 | `tahap2/figures/` | Result figures |
+| **Stage 3** | |
+| `tahap3/notebook_tahap3.ipynb` | Centrality, PMI backbone, Louvain, Girvan-Newman, NMI against provinces, and visualization |
+| `tahap3/output_tahap3/` | Stage 3 result tables (CSV) |
 
 ### Usage
 1. Open `tahap2/notebook_tahap2.ipynb` in Google Colab (the **Open in Colab** badge in the first cell) and run all cells. Missing packages are installed and the open-source lexicons are downloaded to `tahap2/sumber_eksternal/`.
 2. Scraping is skipped by default (`JALANKAN_SCRAPING = False`) because Cookpad search results change over time; the notebook uses the `recipes_penuh.json` snapshot. When re-run, scraping waits 2 seconds per request.
 3. Outputs are written to `tahap2/output_final/` and `tahap2/figures/`.
+4. Run the Stage 3 notebook (`tahap3/notebook_tahap3.ipynb`) the same way. It reads the Stage 2 outputs from this repository and writes its tables to `output_tahap3/`.
 
 ### Ethics and license
 - Only recipe titles and ingredient names are collected. Author names, photos, cooking steps, comments and user locations are not.
